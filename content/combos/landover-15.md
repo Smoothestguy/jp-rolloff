@@ -1,6 +1,6 @@
 Most of the renovation work in Landover happens one room at a time. It is the kitchen in a 1960s rambler that finally gets its tired cabinets pulled, the worn roof on a brick split-level that needs a tear-off, a two-bath gut in a mid-century colonial, or a basement cleared out before it gets finished or before the next tenant moves in. That is precisely the kind of job the 15-yard roll-off is built for. It is the in-between size — a clear step up from the small 10-yard, but still compact enough to live on a driveway across most of Landover's older subdivisions — and it is sized for the single-room renovation that defines so much of the work in a community where much of the housing stock dates from roughly 1955 to 1975.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, not a call center, and Landover is close by, so we know how these jobs actually run from the FedExField corridor over to the Glenarden border.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, and Landover is close by, so we know how these jobs actually run from the FedExField corridor over to the Glenarden border.
 
 ## What fits in a 15-yard dumpster
 
@@ -12,7 +12,7 @@ Four feet of wall height is the part people come to appreciate once the work sta
 
 Landover's residential inventory leans heavily on mid-century suburban subdivisions — split-levels, brick ramblers and ranchers, and modest two-story colonials built in the decades after World War II. Spread across neighborhoods like Kentland, Kenmoor, Dodge Park, Palmer Park, Brightseat, and Columbia Park, that aging stock keeps a steady supply of one-room remodels and cleanouts in motion, and most of them land squarely in 15-yard territory.
 
-- **Kitchen remodel.** Pulling original cabinets, countertops, flooring, and drywall from a single kitchen fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Pulling original cabinets, countertops, flooring, and drywall from a single kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on one of these 50-to-70-year-old roofs fits comfortably — shingles are heavy, so tell us it is a roof job when you call and we will quote it accordingly. Heavier or multi-layer tear-offs may need the next size up, and we will tell you straight.
 - **Two-bath gut.** Tile, fixtures, vanities, and subfloor from a pair of bathrooms is a textbook 15-yard load.
 - **Basement cleanout.** Clearing a storage or finished basement before a remodel — or a turnover cleanout between tenants, which is common across Landover's higher share of rental properties.
@@ -29,4 +29,4 @@ The 20785 area in particular sees a lot of turnover and rehab work on aging home
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Landover address and what you are tackling, whether it is a kitchen remodel, a roof tear-off, a two-bath gut, or a basement cleanout, and we will confirm the 15-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Landover address and what you are tackling, whether it is a kitchen remodel, a roof tear-off, a two-bath gut, or a basement cleanout, and we will confirm the 15-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

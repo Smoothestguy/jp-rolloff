@@ -1,6 +1,6 @@
 Overbrook es una de las "secciones O" de Belair at Bowie de Levitt and Sons, y puedes leer su historia directamente en los letreros de las calles: siguiendo la convención de nombres aliterada del desarrollo, cada calle de la sección empieza con la letra O — Overbrook Lane y sus vecinas — y por eso los locales simplemente la llaman la "sección O". Es una comunidad pequeña, de unas siete cuadras metidas en el rincón noreste de Bowie, y fue una de las últimas secciones de casas unifamiliares independientes que Levitt construyó, realizada entre aproximadamente 1964 y 1968. Eso hace que las viviendas de Overbrook tengan ahora de 55 a 60 años, y ese solo hecho impulsa la mayor parte del trabajo de contenedores que hacemos aquí. Estas son casas Levitt originales de mediados de los años 60 que vencen para su segunda o tercera renovación de verdad, y el contenedor roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar, y Overbrook nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, llegas a la familia que es dueña de los camiones — no a un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar, y Overbrook nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, llegas a la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Las viviendas de Overbrook son clásicas Levitt de los años 60: Cape Cods, spli
 
 Estos son los trabajos que surgen una y otra vez en las calles con nombre con "O":
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso le dicen el tamaño de "limpieza de casa completa". Despejar una casa Levitt original de Overbrook entre dueños, o tras años de acumulación en una casa familiar de mucho tiempo, llena un de 20 yardas bastante bien sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso le dicen el tamaño de "limpieza de casa completa". Despejar una casa Levitt original de Overbrook entre dueños, o tras años de acumulación en una casa familiar de mucho tiempo, llena un de 20 yardas bastante bien.
 - **Remodelaciones de varias habitaciones.** Sacar una cocina Levitt original más uno o dos baños, o pasar piso y panel de yeso nuevos por varias habitaciones de un split-level de los años 60, es el trabajo clásico de 20 yardas aquí. Los escombros de panel de yeso, yeso, gabinetería y molduras de una demolición de varias habitaciones son exactamente el volumen para el que se hizo un 20.
 - **Limpiezas de patrimonio.** Como una de las últimas secciones de Belair en llenarse, Overbrook ha conservado a muchas de las mismas familias desde que las casas eran nuevas. Cuando una de esas casas de dueño original cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de una sola capa de asfalto en uno de estos Capes o ranchers de huella modesta cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

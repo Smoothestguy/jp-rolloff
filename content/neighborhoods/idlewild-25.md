@@ -1,12 +1,12 @@
 Idlewild is the "I-section" of Belair at Bowie — one of the later Levitt sections, built and finished between roughly 1964 and 1968 alongside neighbors like Whitehall, Rockledge, Overbrook, Yorktown, and Victoria Heights. Property records along Idlewild Drive put the average build year right around 1965, which means the houses here are now roughly 60 years old. Sixty-year-old houses are exactly where the biggest jobs come from. So when a 25-yard roll-off rolls out headed for an "I-section" address, it is almost always bound for something major: a home addition, a whole-house gut, a large roof tear-off, or a sizable cleanout. The 25-yard is built for the biggest residential jobs, and in a section full of aging original Levitt homes, it earns its keep.
 
-We are JP Roll-Off Service, a family-owned hauler, and Idlewild is an easy run via Route 197 (Collington Road) or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's original Levitt sections to know how the big remodels actually unfold here.
+We are JP Roll-Off Service, a family-owned hauler, and Idlewild is an easy run via Route 197 (Collington Road) or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's original Levitt sections to know how the big remodels actually unfold here.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Idlewild a 25-yard **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote**. Heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, additional days are available for a daily charge, and **pickup is by request — call to schedule it** when you are ready.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The walls stand a full six feet, so the box holds meaningfully more behind those walls than the mid-size containers offer — tall enough that a heavy load fills up fast, so it pays to plan how you stage the debris going in.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The walls stand a full six feet, so the box holds meaningfully more behind those walls than the mid-size containers offer — tall enough that a heavy load fills up fast, so it pays to plan how you stage the debris going in.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. The good news in Idlewild is that the section was laid out for it — Belair homes came with private paved driveways as standard — but it is still worth confirming the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 Idlewild's housing stock is the story here. Belair homes were sold from a small set of repeating Levitt models — the Cape Cod (the Ardsley), the Rancher (the Buckingham), the Colonials (Cambridge and Gladstone), the Country Clubber (Framingham), and the Manor House — and the models still selling in 1968 were essentially the same ones launched in 1960. Because the whole section was built from a handful of repeating floor plans, the big renovation jobs tend to be remarkably predictable in scope from one address to the next. After six decades, those original builds are prime candidates for the work a 25-yard is meant to hold:
 
-- **Home additions.** Bumping out a Rancher or adding onto one of the Colonials throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is built for — more than a smaller box can take without a mid-project swap.
+- **Home additions.** Bumping out a Rancher or adding onto one of the Colonials throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is built for.
 - **Whole-house remodels.** A full gut of an original Idlewild Levitt home — kitchen, baths, flooring, and drywall all coming out at once — is a textbook 25-yard job. When a mid-1960s house gets modernized down to the studs, the debris adds up fast, and one large container beats two trips. The repeating floor plans mean we usually have a good sense of the scope before we even drop the box.
 - **Large roofing tear-offs.** After roughly 60 years, original roofs reach the end of the line. Bigger or multi-layer tear-offs run heavy, so plan for shingle weight — heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial cleanouts.** When a larger property or a business clearout in the area throws off material in bulk, the 25-yard handles it in one go.
 
-If your Idlewild project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage or basement cleanout — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Idlewild project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage or basement cleanout — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -33,4 +33,4 @@ If your Idlewild project is on the smaller side — a single-room redo, a bathro
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Idlewild address and what you are tackling — an addition on one of the I-named streets, a whole-house gut of an original Levitt home, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Idlewild address and what you are tackling — an addition on one of the I-named streets, a whole-house gut of an original Levitt home, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

@@ -1,4 +1,4 @@
-Cuando un proyecto en Laurel solo llena una habitación, no deberías tener que pagar por un contenedor hecho para una casa entera. El contenedor roll-off de 10 yardas es la caja más pequeña que manejamos, y es la que los propietarios de Laurel eligen con más frecuencia cuando el trabajo es un solo garaje, un baño, un fin de semana de jardinería o vaciar la casa de un familiar. Somos JP Roll-Off Service, una empresa familiar, y Laurel nos queda derechito subiendo por la Route 1. Cuando llamas al (301) 252-3586, la familia que opera JP Roll-Off contesta — sin centro de llamadas, sin guiones, solo una respuesta de verdad sobre si este tamaño le queda a tu trabajo y a tu parqueo.
+Cuando un proyecto en Laurel solo llena una habitación, no necesitas un contenedor hecho para una casa entera. El contenedor roll-off de 10 yardas es la caja más pequeña que manejamos, y es la que los propietarios de Laurel eligen con más frecuencia cuando el trabajo es un solo garaje, un baño, un fin de semana de jardinería o vaciar la casa de un familiar. Somos JP Roll-Off Service, una empresa familiar, y Laurel nos queda derechito subiendo por la Route 1. Cuando llamas al (301) 252-3586, la familia que opera JP Roll-Off contesta con una respuesta de verdad sobre si este tamaño le queda a tu trabajo y a tu parqueo.
 
 ## Qué cabe en un contenedor de 10 yardas
 
@@ -10,7 +10,7 @@ Nuestro de 10 yardas se cobra por material — los escombros de construcción se
 
 Este es el tamaño para **limpieza de garaje**, así de simple. Si estás recuperando un espacio en un split-level de South Laurel o en el garaje de un townhome de Russett, tres cargas de camioneta de capacidad normalmente despejan los estantes, las bicicletas viejas, el equipo de jardín roto y las cajas que llevas años esquivando.
 
-También tiene el tamaño justo para una **remodelación de baño**. Una demolición de un solo baño — azulejo, tocador, contorno de tina, accesorios viejos — rara vez llena más que un contenedor pequeño, así que rentar uno de 20 o de 30 solo para demoler una habitación te deja pagando por aire. El de 10 yardas se lleva los escombros de la demolición sin la huella excesiva.
+También tiene el tamaño justo para una **remodelación de baño**. Una demolición de un solo baño — azulejo, tocador, contorno de tina, accesorios viejos — rara vez llena más que un contenedor pequeño. El de 10 yardas se lleva los escombros de la demolición sin la huella excesiva.
 
 El dosel de árboles y los patios más viejos de Laurel también nos mantienen ocupados con **residuos de jardín y trabajo de árboles**. Maleza, ramas, arranque de setos y limpieza después de tormentas se cargan rápido en un contenedor bajo al que puedes aventar los escombros directamente. Solo mantén un ojo en el peso — la madera mojada y la tierra se acumulan rápido, y con gusto lo platicamos antes de dejar la caja.
 

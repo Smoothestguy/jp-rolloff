@@ -12,10 +12,10 @@ The 20-yard is what we call the "whole-house cleanout" size, and in a section of
 
 - **Whole-house cleanouts.** Decades of accumulated belongings in a Levitt home — basement, garage, attic, closets — fit comfortably in 20 yards. This is the most common reason Meadowbrook homeowners call us.
 - **Multi-room remodels.** Updating a kitchen plus a bath, or refinishing several rooms at once in one of the original Levitt layouts, generates more debris than a smaller container can take but rarely more than a 20-yard.
-- **Estate cleanouts.** When a family home in Meadowbrook changes hands, the 20-yard is the workhorse for clearing it out respectfully and in one pass. The family that runs JP Roll-Off answers our phone, so you're working with people, not a call center, during what's often a hard week.
+- **Estate cleanouts.** When a family home in Meadowbrook changes hands, the 20-yard is the workhorse for clearing it out respectfully and in one pass. The family that runs JP Roll-Off answers our phone, so you're working with people during what's often a hard week.
 - **Mid-size roofing.** Re-roofing a single-story Levitt ranch or Cape Cod typically lands right in the 20-yard's wheelhouse; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.
 
-For a quick single-room declutter or a small bathroom, a smaller container is plenty. For a full structural gut or a heavy concrete-and-dirt job, you'd want to size up. But for the broad middle — the projects most Meadowbrook homeowners actually take on — the 20-yard is the one that handles it without a second trip.
+For a quick single-room declutter or a small bathroom, a smaller container is plenty. For a full structural gut or a heavy concrete-and-dirt job, you'd want to size up. But for the broad middle — the projects most Meadowbrook homeowners actually take on — the 20-yard is the one that handles it.
 
 ## Driveway placement keeps you clear of Bowie's permit rule
 
@@ -33,7 +33,7 @@ That familiarity is part of why we turn deliveries around quickly here. We dispa
 
 ## Straightforward pricing
 
-A 20-yard in Meadowbrook for construction debris **includes delivery and a 14-day rental — priced by material, so call for a quote** (other materials priced separately). Pickup is on request, so just call to schedule it when you're done. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick, and shingles are quoted separately because weight matters. Aggregates like concrete and dirt are only accepted in the 10-, 15-, and 20-yard containers. If you're not sure whether your project fits the 20-yard or whether a different size would save you money, just ask. We'd rather steer you to the right container than sell you too much.
+A 20-yard in Meadowbrook for construction debris **includes delivery and a 14-day rental — priced by material, so call for a quote** (other materials priced separately). Pickup is on request, so just call to schedule it when you're done. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick, and shingles are quoted separately because weight matters. Aggregates like concrete and dirt are only accepted in the 10-, 15-, and 20-yard containers. If you're not sure whether your project fits the 20-yard or whether a different size would suit it better, just ask. We'd rather steer you to the right container than sell you too much.
 
 ## Talk to the family that owns the trucks
 

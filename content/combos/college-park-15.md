@@ -29,6 +29,6 @@ As for getting it to you: reaching College Park is a quick run straight down Rou
 
 ## Why neighbors call us
 
-We're family-owned, and when you call, the family that runs JP Roll-Off answers the phone — no call center, no phone tree, no reading your address off to someone three states away. You get a straight answer on pricing, sizing, and placement from the people who'll be running the truck. If you're weighing whether the 15 is right for your kitchen, roof, bathrooms, or cleanout, just ask; we'd rather size you correctly the first time than have you pay for air or run out of room.
+We're family-owned, and when you call, the family that runs JP Roll-Off answers the phone. You get a straight answer on pricing, sizing, and placement from the people who'll be running the truck. If you're weighing whether the 15 is right for your kitchen, roof, bathrooms, or cleanout, just ask; we'd rather size you correctly the first time.
 
 Ready to book a 15-yard roll-off in College Park, or want a second opinion on size? Call us at (301) 252-3586 and we'll get you squared away.

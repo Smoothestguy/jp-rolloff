@@ -1,12 +1,12 @@
 Saddle Brook is not one of Bowie's old Levitt sections. It is a newer subdivision off Race Track Road, in ZIP 20716, where the single-family homes went up largely between 1997 and 2001 — full-size colonials running anywhere from about 2,228 to 4,462 square feet, three to six bedrooms, most of them sitting on full basements. The adjacent Saddlebrook West section is younger still, built roughly 2001 to 2004 as New Traditional homes with brick fronts and Colonial Revival lines, some stretching past 5,000 square feet. That housing stock is exactly why the 25-yard roll-off earns its keep here. When a project involves a whole-house worth of square footage and a basement underneath it, the debris volume climbs fast — and the 25-yard is the size that keeps a single container on site from start to finish.
 
-We are JP Roll-Off Service, a family-owned hauler, and Saddle Brook is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough big containers into Bowie's larger-home neighborhoods to know how these jobs actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Saddle Brook is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough big containers into Bowie's larger-home neighborhoods to know how these jobs actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Saddle Brook a 25-yard is **priced by what you are throwing away, so call for a quote**. Every rental includes delivery, pickup, and a 14-day rental. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container. Pickup is by request, so call to schedule the haul when you are ready.
 
-The jump from a 20-yard is real volume, not just a little more steel. That extra capacity is what keeps one container on site through a project that would otherwise force a second haul partway through — a substantial addition, a whole-house remodel, a large roof, or a full-property cleanout. The walls stand six feet, so this box gets its capacity from height rather than length — meaningfully more room behind the walls than the mid-size containers offer, in a footprint that is no longer than a 20-yard.
+The jump from a 20-yard is real volume, not just a little more steel. That capacity is sized for a substantial addition, a whole-house remodel, a large roof, or a full-property cleanout. The walls stand six feet, so this box gets its capacity from height rather than length — meaningfully more room behind the walls than the mid-size containers offer, in a footprint that is no longer than a 20-yard.
 
 One piece of advice we give every customer on this size: **plan the spot before booking.** Eighteen feet of container, plus clearance for the truck and the rear swing door, still needs a clear run. The good news in Saddle Brook is that the lots and driveways were built for larger homes, so the room is usually there — but it is still worth confirming the spot before delivery day rather than after. Because the height does the work, keep the top accessible and load evenly rather than piling everything at one end.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **plan the spot before 
 
 The neighborhood's housing is the whole story. Unlike Bowie's older ramblers and split-levels, Saddle Brook is a late-1990s-to-early-2000s subdivision of larger custom and New Traditional colonials — 2,000 to 5,000-plus square feet, brick fronts, full basements. Renovate a house that size, or clear one out top to bottom, and you generate the kind of volume the 25-yard is built for. These are the jobs that land on this container:
 
-- **Home additions.** Bumping out a full-size colonial or building onto one of the bigger Saddlebrook West homes throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a mid-project swap.
+- **Home additions.** Bumping out a full-size colonial or building onto one of the bigger Saddlebrook West homes throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** A full gut of a 3,000-plus-square-foot colonial — kitchen, baths, flooring, and drywall all coming out at once, with a finished basement often part of the scope — is a textbook 25-yard job. When a late-'90s house gets modernized down to the studs, one large container beats two trips.
 - **Large roofing tear-offs.** These are big roofs on big houses. A larger or multi-layer tear-off runs heavy, so plan for shingle weight — heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial cleanouts.** When a larger property or a nearby business clears out material in bulk, the 25-yard handles it in one go.
 
-If your Saddle Brook project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage purge — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big, which in this neighborhood it often is.
+If your Saddle Brook project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage purge — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big, which in this neighborhood it often is.
 
 ## Local logistics: placement, permits, and the HOA
 
@@ -33,4 +33,4 @@ If your Saddle Brook project is on the smaller side — a single-room redo, a ba
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Saddle Brook address and what you are tackling — an addition on one of the equestrian-named streets near the old track, a whole-house gut of a full-size colonial, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Saddle Brook address and what you are tackling — an addition on one of the equestrian-named streets near the old track, a whole-house gut of a full-size colonial, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

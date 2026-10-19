@@ -14,7 +14,7 @@ Así que el de 15 encaja por dos motivos: se traga un proyecto contenido de una 
 
 Como el parque habitacional aquí es Levitt original de los años sesenta — Ranchers, Capes y Colonials ahora con más de 60 años — el trabajo que surge es renovación y limpieza de casas que envejecen, no escombros de construcción nueva. Un de 15 yardas tiene el tamaño correcto para los proyectos que atacan una parte de la casa a la vez:
 
-- **Remodelación de cocina.** Demoler los gabinetes originales, encimeras, pisos y una pared de yeso o panel de yeso de una cocina Levitt llena un de 15 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Remodelación de cocina.** Demoler los gabinetes originales, encimeras, pisos y una pared de yeso o panel de yeso de una cocina Levitt llena un de 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de asfalto de una sola capa en un Rancher o Cape de esta huella entra cómodamente en este tamaño — estos son modestos tramos de techo de mediados de siglo, no las extensas líneas de techo de construcción nueva.
 - **Demolición de dos baños.** Retirar azulejo, tocadores, tinas y contrapiso de un par de baños es un trabajo clásico de 15 yardas en una casa en su segunda o tercera ronda de renovación.
 - **Limpieza de sótano.** Muchas de estas casas terminaron sus sótanos hace décadas; despejar paneles viejos, alfombra y 60 años de acumulación cabe pulcramente en un de 15.

@@ -1,6 +1,6 @@
 Upper Marlboro es un pueblo con dos caras, y el tamaño de contenedor que necesitas a menudo depende de cuál de ellas habitas. El pequeño núcleo histórico ha sido la sede del condado de Prince George's desde 1721, con el palacio de justicia y sus emblemáticas columnas jónicas de piedra, el County Administration Building y calles residenciales estrechas que quedan dentro del Upper Marlboro Residential Historic District, listado a nivel federal. Sal de ese núcleo y el resto de 20772 y 20774 se abre hacia un terreno extenso del condado: casas unifamiliares de los años 70 y 80 en lotes grandes, granjas de caballos en funcionamiento dentro del Rural Tier y construcción nueva planificada en Westphalia y Marlton. El contenedor roll-off de 20 yardas es el tamaño que encaja en la franja más amplia de esos proyectos, y es uno de nuestros tamaños más versátiles, y uno del que los clientes rara vez se arrepienten.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y la mayoría de las direcciones de Upper Marlboro nos queda a un trayecto fácil por la Route 4 o el Capital Beltway. Cuando llamas, hablas con la familia dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y la mayoría de las direcciones de Upper Marlboro nos queda a un trayecto fácil por la Route 4 o el Capital Beltway. Cuando llamas, hablas con la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -12,7 +12,7 @@ Esos cuatro pies de altura de pared son la parte que la gente subestima. Es lo b
 
 Este es el tamaño que la gente elige cuando el trabajo es real pero está contenido en una sola casa. Alrededor de Upper Marlboro, eso significa que algunos trabajos aparecen una y otra vez:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Buena parte de 20772 y 20774 se construyó entre 1970 y 1999, así que muchas de estas son casas unifamiliares habitadas durante décadas que se vacían entre dueños o tras años de acumulación — y una limpieza de casa completa llena un 20 yardas justo a la medida, sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Buena parte de 20772 y 20774 se construyó entre 1970 y 1999, así que muchas de estas son casas unifamiliares habitadas durante décadas que se vacían entre dueños o tras años de acumulación — y una limpieza de casa completa llena un 20 yardas justo a la medida.
 - **Remodelaciones de varias habitaciones.** Ese parque de viviendas de los años 70 y 80 está de lleno en su ciclo de renovación, lo que por aquí significa cocinas y baños vaciados, sótanos terminados y series de recámaras con pisos y paneles de yeso nuevos. La remodelación de varias habitaciones es el trabajo clásico de 20 yardas en estas casas.
 - **Limpiezas de patrimonio.** Cuando una casa familiar de toda la vida cambia de manos — en el núcleo histórico o en uno de los lotes grandes y parqueos largos hacia Rosaryville Road — el de 20 yardas maneja muebles, cajas y basura del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de techo de una casa unifamiliar típica cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

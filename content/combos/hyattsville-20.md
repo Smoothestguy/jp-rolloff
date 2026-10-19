@@ -1,6 +1,6 @@
 Hyattsville is one of the original streetcar suburbs of Washington, D.C. — laid out in the 1880s, built up through the early 1940s, and still carrying a housing stock that runs from Queen Anne and Italianate to Second Empire, Colonial Revival, and the Craftsman bungalows that line so many of its blocks. Old houses like these are always in motion: gut renovations, additions, estate handoffs, and tired roofs coming off. For most of that work, the 20-yard roll-off is the size that fits — big enough for a real project, small enough to land in a driveway. It is one of the most versatile sizes we drop in Hyattsville.
 
-We are JP Roll-Off Service, a family-owned hauler, and most Hyattsville addresses are a short run for us. When you call, you reach the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and most Hyattsville addresses are a short run for us. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ The four-foot walls are the part people appreciate. They are low enough that you
 
 This is the size people reach for when the work is real but still contained to one home. Around Hyattsville, a handful of jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Hyattsville's older stock — much of it more than a century old — collects a lifetime of belongings, and clearing one of these homes between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Hyattsville's older stock — much of it more than a century old — collects a lifetime of belongings, and clearing one of these homes between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in these late-1880s-to-1940s frame houses. The Historic District alone holds roughly 600 structures, including mail-order Sears & Roebuck kit bungalows from the 1920s, and that older stock drives a steady stream of renovations and historic restorations.
 - **Estate cleanouts.** When a longtime family home in the Historic District — Downtown, Hyattsville Hills, or Castle Manor — changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical single-family roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

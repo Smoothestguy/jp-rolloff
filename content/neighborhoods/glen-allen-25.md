@@ -1,12 +1,12 @@
 Glen Allen is one of the "new Bowie" neighborhoods, and the 25-yard roll-off is the size most of its big projects actually call for. While the iconic Levitt sections north of Route 50 are small-lot ramblers and split-levels from the 1960s, Glen Allen is something else entirely — a roughly 400-home subdivision built in phases through the 1990s, largely by Drees Homes, of brick colonials and Craftsman-style homes on manicured lawns. These are larger move-up houses, with single-family prices well above the Prince George's County norm. And at 25 to 35 years old, they are now hitting their first or second real renovation cycle: kitchens and baths, roofs and decks, additions and whole-house refreshes. When a 25-yard rolls out bound for a 20715 address, it is rarely headed to a small cosmetic touch-up. It is headed to a major build, and that is exactly what the 25-yard is for.
 
-We are JP Roll-Off Service, a family-owned hauler, and Glen Allen is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's newer sections to understand how the bigger jobs out here actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Glen Allen is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's newer sections to understand how the bigger jobs out here actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Glen Allen the 25-yard is **priced by material for construction debris, so call for a quote (other materials priced separately)**, and that price includes delivery, pickup on request, and a 14-day rental. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a mid-job swap. The walls stand a full six feet, so this is a deeper box than the lower mid-size containers — you get meaningfully more room behind those walls, though the taller sides mean most crews load it from the rear door rather than pitching everything over the top.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for additions and whole-house tear-outs. The walls stand a full six feet, so this is a deeper box than the lower mid-size containers — you get meaningfully more room behind those walls, though the taller sides mean most crews load it from the rear door rather than pitching everything over the top.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint — and in a neighborhood built around cul-de-sacs and court-end lots, where that footprint lands deserves a second look. More on that below.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 Glen Allen's housing stock is the story here. These are larger brick colonials and Craftsman homes — move-up houses that were bigger than the original Levitt models from the start — and at a quarter-century-plus old they get invested in rather than torn down. That is what drives demand for a container this big. These are the jobs the 25-yard is built for:
 
-- **Home additions.** Bumping out the back or side of a larger Drees-built colonial throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a second haul partway through.
+- **Home additions.** Bumping out the back or side of a larger Drees-built colonial throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** When an owner modernizes a 1990s home top to bottom — kitchen, baths, flooring, the works — the debris adds up fast. On homes this size, a single large container beats two trips.
 - **Large roofing tear-offs.** A bigger roof on a substantial Glen Allen colonial runs heavy, and shingle weight is quoted separately because weight matters.
 - **Commercial cleanouts.** When a larger property or business clearout in the area throws off material in bulk, the 25-yard handles it in one go.
 
-If your Glen Allen project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage or basement declutter — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Glen Allen project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage or basement declutter — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -31,4 +31,4 @@ If your Glen Allen project is on the smaller side — a single-room redo, a bath
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Glen Allen address and what you are tackling — an addition behind a brick colonial, a whole-house remodel, a large roof tear-off, or a bigger commercial cleanout — and we will confirm whether the 25-yard is the right size, talk through placement on a cul-de-sac or court-end driveway, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Glen Allen address and what you are tackling — an addition behind a brick colonial, a whole-house remodel, a large roof tear-off, or a bigger commercial cleanout — and we will confirm whether the 25-yard is the right size, talk through placement on a cul-de-sac or court-end driveway, and quote you on the spot. Reach us at **(301) 252-3586**.

@@ -2,11 +2,11 @@ If you've got a garage you can't park in anymore or a back bedroom full of years
 
 ## What fits in a 10-yard
 
-The 10-yard is the smallest footprint we run, and that's exactly the point. It is built for the dense, heavy debris that a single space tends to produce — just mention heavy material when you call, since it is quoted separately. Think of it as three full pickup loads dropped in one place, with no second trips and no borrowing your neighbor's truck.
+The 10-yard is the smallest footprint we run, and that's exactly the point. It is built for the dense, heavy debris that a single space tends to produce — just mention heavy material when you call, since it is quoted separately. Think of it as three full pickup loads dropped in one place, without borrowing your neighbor's truck.
 
 Because it sits low and short, it's the easiest container to place in a tight spot. It needs about the room of one parked car, so most folks set it right on the driveway beside the garage or below the back steps. That low height also means you're not heaving heavy bags up over a tall wall — you can walk debris in over the side or through the rear door.
 
-Pricing is per material, priced by what you're throwing away rather than one rate for everything — so call for a quote rather than expecting one flat rate for everything. Every 10-yard includes delivery, pickup on request and a 14-day rental, with additional days available for a daily charge. Dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, and pickup is on request — you call us to schedule it. When you call, you talk to the family that runs JP Roll-Off — not a call center reading off a script — so you hear the real numbers up front.
+Pricing is per material, priced by what you're throwing away rather than one rate for everything — so call for a quote rather than expecting one flat rate for everything. Every 10-yard includes delivery, pickup on request and a 14-day rental, with additional days available for a daily charge. Dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, and pickup is on request — you call us to schedule it. When you call, you talk to the family that runs JP Roll-Off, so you hear the real numbers up front.
 
 ## Which Lanham jobs suit this size
 
@@ -14,11 +14,11 @@ The 10-yard is best known as the **garage cleanout** size, and Lanham gives it p
 
 A few other projects land squarely in this size:
 
-- **Bathroom remodel.** Pulling out an old vanity, tub, tile and drywall from one bathroom produces heavy but compact debris — a great match for the 10-yard without paying for space you won't use.
+- **Bathroom remodel.** Pulling out an old vanity, tub, tile and drywall from one bathroom produces heavy but compact debris — a great match for the 10-yard.
 - **Yard waste and trees.** Branches, brush, hedge trimmings and storm cleanup from a typical Lanham lot fit well here. The CDP is entirely built-up suburban land with no rural acreage, so most yards are sized for exactly this kind of one-container job.
 - **Estate downsize.** When you're clearing out a parent's longtime home near the old Lanham Station area or sorting a downsizing move, the 10-yard handles a room or two at a time without overwhelming the driveway.
 
-The reason to choose the 10-yard over a bigger box is simple: for a one-room job, you don't want to pay for unused space. If you're gutting a whole house or doing a major roofing tear-off, you'd size up — but for the cleanouts and small remodels above, the 10-yard is the right tool.
+For a one-room job, the 10-yard is the size that fits. If you're gutting a whole house or doing a major roofing tear-off, you'd size up — but for the cleanouts and small remodels above, the 10-yard is the right tool.
 
 ## Local logistics, permits and drive time
 
@@ -31,8 +31,8 @@ The 10-yard's compact footprint actually helps here. Because it only needs about
 
 We dispatch every morning, and Lanham is an easy run by way of Route 450 or the BW Parkway. That short hop covers the whole 20706 area — Seabrook on the east side, the neighborhoods up by the NASA Goddard border to the north, and the homes along the Greenway Center / Annapolis Road corridor near Beltway Exit 20A. Being close by means we can usually work around your schedule for drop-off and pickup, and we're not fighting cross-county traffic to get to you.
 
-Tell us which block you're on and what the project is, and we'll tell you straight whether the 10-yard is enough or whether you'd be better served sizing up. We'd rather get you the right container the first time than have you pay for a second haul.
+Tell us which block you're on and what the project is, and we'll tell you straight whether the 10-yard is enough or whether you'd be better served sizing up. We'd rather get you the right container the first time.
 
 ## Ready when you are
 
-For a garage cleanout, a bathroom remodel, a round of yard and tree work, or an estate downsize anywhere in Lanham or Seabrook, the 10-yard is usually the smart, no-overpay choice. As a family-owned outfit, we keep it simple: honest per-material pricing that includes delivery, pickup and a 14-day rental (heavy materials are quoted separately and pickup is by request), a quick run down Route 450, and a real person on the line who knows the difference between a driveway drop and a street placement in PG County. Call us at **(301) 252-3586** — the family answers the phone — and we'll get a 10-yard on your driveway and the project off your list.
+For a garage cleanout, a bathroom remodel, a round of yard and tree work, or an estate downsize anywhere in Lanham or Seabrook, the 10-yard is usually the right-sized choice. As a family-owned outfit, we keep it simple: honest per-material pricing that includes delivery, pickup and a 14-day rental (heavy materials are quoted separately and pickup is by request), a quick run down Route 450, and a real person on the line who knows the difference between a driveway drop and a street placement in PG County. Call us at **(301) 252-3586** — the family answers the phone — and we'll get a 10-yard on your driveway and the project off your list.

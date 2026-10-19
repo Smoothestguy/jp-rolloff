@@ -1,6 +1,6 @@
 Most home projects in Bowie are not whole-house gut jobs. They are one room at a time: the kitchen that finally gets its 1960s cabinets pulled, the worn-out roof on a Belair rancher, a two-bath remodel, or a basement cleanout before it gets finished. That is precisely where the 15-yard roll-off earns its keep. It is the in-between size — a step up from the small 10-yard, still compact enough to live on a driveway, and sized for the single-room renovation that defines so much of the work happening across Bowie right now.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, not a call center, and we have run enough containers into Bowie to know how these jobs actually unfold across the city's neighborhoods.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, and we have run enough containers into Bowie to know how these jobs actually unfold across the city's neighborhoods.
 
 ## What fits in a 15-yard dumpster
 
@@ -12,7 +12,7 @@ Four feet of wall height is the part people appreciate once the work starts. It 
 
 Bowie, more than any other DMV town, is a Levitt suburb. The core of residential Bowie is Belair at Bowie, roughly 7,500 near-identical mid-century homes the Levitt firm built between about 1960 and 1965 on the old Belair Estate. Those homes were sold as a handful of repeating models — the Cape Cod, the Rancher, the three- and four-bedroom Colonials, and the Country Clubber — and six decades on they are in their second or third round of renovations. That drives a steady, synchronized wave of exactly the projects a 15-yard handles best:
 
-- **Kitchen remodel.** Pulling original cabinets, countertops, flooring, and drywall from a single Belair kitchen fills a 15-yard about right without paying for space you won't use.
+- **Kitchen remodel.** Pulling original cabinets, countertops, flooring, and drywall from a single Belair kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on one of these mid-century roofs fits comfortably — shingles are heavy, so tell us it is a roof job when you call and we will quote it accordingly. Heavier or multi-layer tear-offs may need the next size up, and we will tell you straight.
 - **Two-bath gut.** Tile, fixtures, vanities, and subfloor from a pair of bathrooms is a textbook 15-yard load.
 - **Basement cleanout.** Clearing out a finished or storage basement — in the newer homes that have them — before a remodel or a sale.
@@ -31,4 +31,4 @@ Where the container goes depends on the neighborhood. In the alphabetical Belair
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Bowie address and what you are tackling, whether it is a Foxhill kitchen, a Tulip Grove roof, a two-bath gut in Mitchellville, or a basement cleanout out in Fairwood, and we will confirm the 15-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**. We serve Bowie and the surrounding Prince George's County ZIPs — 20715, 20716, 20720, and 20721.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Bowie address and what you are tackling, whether it is a Foxhill kitchen, a Tulip Grove roof, a two-bath gut in Mitchellville, or a basement cleanout out in Fairwood, and we will confirm the 15-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**. We serve Bowie and the surrounding Prince George's County ZIPs — 20715, 20716, 20720, and 20721.

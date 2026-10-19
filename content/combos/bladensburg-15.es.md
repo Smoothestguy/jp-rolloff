@@ -1,4 +1,4 @@
-Cuando un proyecto de una sola habitación en Bladensburg supera una pila de bolsas de contratista pero no llega a necesitar un contenedor de 20 yardas, el roll-off de 15 yardas es la medida que encaja. Es el tamaño intermedio: más grande que un 10 para que no pagues por un segundo viaje, pero aún lo bastante compacto para asentarse en el tipo de parqueo corto y estrecho que es la norma en un pueblo de una milla cuadrada repleto de casas de mediados de siglo. Somos JP Roll-Off Service, una empresa familiar de acarreo, y el 15 es el contenedor que más dejamos cuando un propietario de Bladensburg está destripando una habitación y quiere terminar en una semana.
+Cuando un proyecto de una sola habitación en Bladensburg supera una pila de bolsas de contratista pero no llega a necesitar un contenedor de 20 yardas, el roll-off de 15 yardas es la medida que encaja. Es el tamaño intermedio: más grande que un 10, pero aún lo bastante compacto para asentarse en el tipo de parqueo corto y estrecho que es la norma en un pueblo de una milla cuadrada repleto de casas de mediados de siglo. Somos JP Roll-Off Service, una empresa familiar de acarreo, y el 15 es el contenedor que más dejamos cuando un propietario de Bladensburg está destripando una habitación y quiere terminar en una semana.
 
 ## Qué cabe en un contenedor de 15 yardas
 
@@ -15,7 +15,7 @@ El parque de viviendas de Bladensburg es lo que impulsa la mayoría de las llama
 - **Destripado de dos baños** — arrancar azulejo, tinas, tocadores y subpiso de dos baños es una carga clásica de 15 yardas.
 - **Limpieza de sótano** — vaciar un sótano terminado o de almacenamiento, el tipo de acumulación de décadas común en estas casas más antiguas.
 
-Las cuadras más antiguas del pueblo, las secciones de Decatur Heights trazadas en 1914 y 1917 sobre la cuadrícula al norte y al sur de Annapolis Road, están llenas de bungalows de principios del siglo XX, y la subdivisión Sunnybrook de 1947 añadió más casas unifamiliares. Esas son las casas donde un 15 suele ser el contenedor más grande que realmente cabe en el parqueo, lo que hace que elegirlo sobre un contenedor más grande sea una decisión práctica, no solo de presupuesto.
+Las cuadras más antiguas del pueblo, las secciones de Decatur Heights trazadas en 1914 y 1917 sobre la cuadrícula al norte y al sur de Annapolis Road, están llenas de bungalows de principios del siglo XX, y la subdivisión Sunnybrook de 1947 añadió más casas unifamiliares. Esas son las casas donde un 15 suele ser el contenedor más grande que realmente cabe en el parqueo, lo que hace que elegirlo sobre un contenedor más grande sea una decisión práctica.
 
 ## Colocación: la verdadera pregunta en Bladensburg
 
@@ -29,7 +29,7 @@ Dos peculiaridades locales determinan dónde puede asentarse realmente el conten
 
 Bladensburg está a un trayecto corto para nosotros, así que llevarte un 15, cambiarlo o acarrearlo el día de la recogida es sencillo. El pueblo se ubica a aproximadamente una milla de la línea de D.C., con Annapolis Road (MD Route 450) como la columna principal y las cuadras residenciales abriéndose hacia el este — una distribución compacta que conocemos bien.
 
-Como somos una empresa familiar, la familia contesta el teléfono. No hay un centro de llamadas entre tú y las personas que realmente conducen el camión y colocan el contenedor. Eso importa en un lote apretado de Bladensburg, donde una conversación de dos minutos sobre el ancho de tu parqueo, la superficie de tu terreno y si estás cerca de la zona inundable puede evitarte un dolor de cabeza el día de la entrega.
+Como somos una empresa familiar, hablas directamente con las personas que realmente conducen el camión y colocan el contenedor. Eso importa en un lote apretado de Bladensburg, donde una conversación de dos minutos sobre el ancho de tu parqueo, la superficie de tu terreno y si estás cerca de la zona inundable puede evitarte un dolor de cabeza el día de la entrega.
 
 ## Listos cuando tú lo estés
 

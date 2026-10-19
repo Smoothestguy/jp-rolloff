@@ -1,6 +1,6 @@
 Overbrook is one of the "O sections" of Levitt and Sons' Belair at Bowie, and you can read its history right off the street signs: in keeping with the development's alliterative naming convention, every street in the section begins with the letter O — Overbrook Lane and its neighbors — which is why locals just call it the "O section." It is a small community, roughly seven blocks tucked into the northeast corner of Bowie, and it was one of the last sections of detached single-family homes Levitt built, realized between about 1964 and 1968. That makes Overbrook's housing stock 55 to 60 years old now, and that single fact drives most of the dumpster work we do here. These are original mid-1960s Levitt homes coming due for their second or third real renovation, and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Overbrook is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Overbrook is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Overbrook's housing stock is classic 1960s Levitt: Cape Cods, split-levels, and 
 
 Here are the jobs that come up again and again on the O-named streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Overbrook Levitt home between owners, or after years of accumulation in a longtime family house, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Overbrook Levitt home between owners, or after years of accumulation in a longtime family house, fills a 20-yard about right.
 - **Multi-room remodels.** Tearing out an original Levitt kitchen plus a bath or two, or running new flooring and drywall through several rooms of a 1960s split-level, is the classic 20-yard job here. The drywall, plaster, cabinetry, and trim debris from a multi-room gut is exactly the volume a 20 was built for.
 - **Estate cleanouts.** As one of the last Belair sections to fill in, Overbrook has held many of the same families since the homes were new. When one of those original-owner houses changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these modest-footprint Capes or ranchers fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

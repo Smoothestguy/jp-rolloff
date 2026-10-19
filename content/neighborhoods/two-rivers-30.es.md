@@ -4,7 +4,7 @@ Hay algo que vale la pena decir desde el principio, porque afecta cómo planeamo
 
 ## Por qué el de 30 yardas es la opción correcta para trabajos grandes en Two Rivers
 
-El de 30 yardas es nuestro tamaño "comercial y de demolición". Es el que pides cuando un contenedor más pequeño significaría un segundo acarreo, y un segundo acarreo significa un segundo cargo por viaje y un trabajo detenido. Para el trabajo que de verdad genera este tipo de volumen, las cuentas casi siempre favorecen ir en grande una sola vez.
+El de 30 yardas es nuestro tamaño "comercial y de demolición". Es el que pides para los trabajos más grandes. Para el trabajo que de verdad genera este tipo de volumen, las cuentas casi siempre favorecen ir en grande una sola vez.
 
 En Two Rivers, eso suele significar un puñado de trabajos específicos:
 
@@ -43,6 +43,6 @@ Si la carga va a ser especialmente pesada — concreto, mampostería, tierra u o
 
 ## Habla con la familia que maneja los camiones
 
-Two Rivers es una comunidad más nueva y bien cuidada, y las personas que viven aquí notan cómo se maneja un trabajo. Cuando llamas a JP Roll-Off Service, te comunicas con la familia que opera JP Roll-Off — no un centro de llamadas, no un despachador leyendo un guion. Te preguntaremos por tu lote, tu calle, tu situación con el HOA y el tipo de material que estás moviendo, y luego te llevaremos un 30 yardas, al día siguiente si ordenas antes de las 12 PM y a veces el mismo día en una llamada temprana, despachado cada mañana.
+Two Rivers es una comunidad más nueva y bien cuidada, y las personas que viven aquí notan cómo se maneja un trabajo. Cuando llamas a JP Roll-Off Service, te comunicas con la familia que opera JP Roll-Off. Te preguntaremos por tu lote, tu calle, tu situación con el HOA y el tipo de material que estás moviendo, y luego te llevaremos un 30 yardas, al día siguiente si ordenas antes de las 12 PM y a veces el mismo día en una llamada temprana, despachado cada mañana.
 
 Si tienes una demolición completa, un sitio comercial, un acarreo a granel o una limpieza multifamiliar próxima en Two Rivers, llámanos al **(301) 252-3586** y pondremos el contenedor correcto en camino.

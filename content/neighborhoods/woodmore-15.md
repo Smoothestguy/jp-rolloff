@@ -6,7 +6,7 @@ We are JP Roll-Off Service, a family-owned hauler, and Woodmore is an easy run b
 
 The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall and holds about seven pickup-truck loads of debris. A Woodmore rental **includes delivery and a 14-day rental, priced by the material going in — so call for a quote** — pickup is on request, so call to schedule. Pricing is per material rather than flat. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters.
 
-We call this the "single-room reno" size, and it is the in-between container — bigger than a 10-yard quick cleanup, but still short and low enough to stay driveway-friendly for most homes. On Woodmore's one-acre estate lots, driveway room is rarely the constraint; these are wide, deep drives that can easily stage a 15 on your own property rather than the street. The reason we still reach for the 15 rather than a larger box on these big lots is the job, not the lot. For a single, contained project — one kitchen, one roofline, a pair of baths, a basement — the 15 swallows the debris without you paying for empty space, and its modest 16-foot footprint also keeps the truck's footprint manageable once it is through the gate and onto your property.
+We call this the "single-room reno" size, and it is the in-between container — bigger than a 10-yard quick cleanup, but still short and low enough to stay driveway-friendly for most homes. On Woodmore's one-acre estate lots, driveway room is rarely the constraint; these are wide, deep drives that can easily stage a 15 on your own property rather than the street. The reason we still reach for the 15 rather than a larger box on these big lots is the job, not the lot. For a single, contained project — one kitchen, one roofline, a pair of baths, a basement — the 15 swallows the debris, and its modest 16-foot footprint also keeps the truck's footprint manageable once it is through the gate and onto your property.
 
 If you are gutting an entire estate at once or clearing a full turnover, you may want to step up to a 20 or larger. For one defined room or system at a time, the 15 is the size we drop most often in Woodmore.
 
@@ -14,12 +14,12 @@ If you are gutting an entire estate at once or clearing a full turnover, you may
 
 Woodmore is one of the most affluent communities in the county, and at this price tier the work tends to be renovation and estate-refresh projects rather than new construction. That is exactly what a 15-yard is built for — larger debris from one part of the house at a time.
 
-- **Kitchen remodel.** Tearing out cabinets, counters, and flooring from a Woodmore kitchen — drywall included — fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out cabinets, counters, and flooring from a Woodmore kitchen — drywall included — fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over one of these large brick Colonials sits comfortably in this size.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms is a classic 15-yard job on an estate home getting its first serious refresh.
 - **Basement cleanout.** Clearing a finished basement or a long-accumulated storage level in a 5,000-square-foot home — old carpet, framing, drywall, furniture — lands neatly in a 15.
 
-If you are not sure whether your project is a 15 or a 20, tell us the room and the scope. We have hauled enough remodel and cleanout loads across Bowie to point you the right way before you commit, so you are not stuck mid-project with a box that is too small or paying for one too big.
+If you are not sure whether your project is a 15 or a 20, tell us the room and the scope. We have hauled enough remodel and cleanout loads across Bowie to point you the right way before you commit.
 
 ## Gate access is the real Woodmore logistics question
 

@@ -1,4 +1,4 @@
-Si vives en una de las calles con nombre de M de Meadowbrook y tienes un solo garaje que vaciar, un baño que desmontar, o un patio trasero lleno de ramas que mover, el roll-off de 10 yardas casi siempre es la opción correcta. Somos JP Roll-Off Service, un transportista de empresa familiar, y Meadowbrook es un trayecto fácil por la Route 197 o la BW Parkway. Cargamos camiones cada mañana, así que la mayoría de las direcciones en 20716 se programan para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana todavía puede lograr una entrega el mismo día. Cuando llamas, contesta la familia que opera JP Roll-Off — no un call center.
+Si vives en una de las calles con nombre de M de Meadowbrook y tienes un solo garaje que vaciar, un baño que desmontar, o un patio trasero lleno de ramas que mover, el roll-off de 10 yardas casi siempre es la opción correcta. Somos JP Roll-Off Service, un transportista de empresa familiar, y Meadowbrook es un trayecto fácil por la Route 197 o la BW Parkway. Cargamos camiones cada mañana, así que la mayoría de las direcciones en 20716 se programan para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana todavía puede lograr una entrega el mismo día. Cuando llamas, contesta la familia que opera JP Roll-Off.
 
 El de 10 yardas es nuestro contenedor más chico, y en un vecindario construido como lo fue Meadowbrook, lo chico suele ser exactamente lo que quieres.
 
@@ -8,7 +8,7 @@ Meadowbrook es una de las secciones más tardías del "Belair at Bowie" de Levit
 
 Lo que eso significa en la práctica: normalmente no hay un patio lateral amplio donde estacionar un contenedor grande, y no quieres un roll-off comiéndose un jardín delantero chico. La huella del de 10 yardas es de unos 12 pies de largo, 8 pies de ancho y 4 pies de alto, y aguanta cerca de tres cargas de camioneta — lo bastante chico para meterse en un solo lugar de auto. En un lote típico de Meadowbrook, eso significa que se coloca limpiamente en el propio parqueo de la casa.
 
-Esa es la verdadera ventaja de irte con el contenedor más chico aquí. Obtienes un contenedor dimensionado para un trabajo de una sola habitación sin pagar por yardas cúbicas que nunca vas a llenar, y cabe donde de verdad tienes espacio para ponerlo.
+Esa es la verdadera ventaja de irte con el contenedor más chico aquí. Obtienes un contenedor dimensionado para un trabajo de una sola habitación, y cabe donde de verdad tienes espacio para ponerlo.
 
 ## La colocación en el parqueo te mantiene fuera del permiso
 
@@ -25,7 +25,7 @@ Le decimos al de 10 yardas el tamaño de "limpieza de garaje" por una razón. Es
 - **Limpieza de garaje.** Seis décadas en una sola familia o entre un par de dueños suman rápido — bicicletas viejas, equipo de jardín roto, cajas que nunca se desempacaron. Un 10 yardas se traga un garaje de un solo auto completo sin dejarte parado junto a un contenedor vacío a medio llenar.
 - **Remodelación de baño.** Las casas de Meadowbrook venían en un puñado de modelos Levitt que se repetían — Cape Cods, ranchers, Coloniales y el "Country Clubber" — la mayoría con las distribuciones de baño modestas y originales de la época. Arranca el tocador viejo, el azulejo, la tina y la tablaroca, y el de 10 yardas aguanta cómodamente los escombros de un solo baño.
 - **Residuos de jardín y árboles.** Estas son calles arboladas, y los árboles maduros significan ramas, tocones y limpieza tras tormentas. El de 10 yardas es buena opción para un fin de semana despejando maleza o tumbando un árbol problemático, aunque la madera mojada y pesada y la tierra suman en peso — más sobre eso abajo.
-- **Reducción de patrimonio.** Con las casas de aquí rozando los 60 años, muchas de nuestras llamadas de Meadowbrook son familias arreglando la casa de un padre. El de 10 yardas tiene el tamaño justo para despejar una o dos habitaciones a la vez sin el costo de un contenedor hecho para un desmonte de casa completa.
+- **Reducción de patrimonio.** Con las casas de aquí rozando los 60 años, muchas de nuestras llamadas de Meadowbrook son familias arreglando la casa de un padre. El de 10 yardas tiene el tamaño justo para despejar una o dos habitaciones a la vez.
 
 Si tu proyecto es más grande que una habitación — una cocina completa, un techo, una limpieza de casa entera — dinos y te orientaremos a un tamaño más grande en vez de venderte el contenedor equivocado.
 

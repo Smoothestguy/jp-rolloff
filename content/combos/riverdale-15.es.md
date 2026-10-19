@@ -15,7 +15,7 @@ Este contenedor brilla en los proyectos que más surgen en el parque de vivienda
 - **Demolición de dos baños.** Azulejo, tocadores, tinas, subpiso y las viejas paredes de yeso detrás de ellos son exactamente el volumen para el que se hizo este contenedor.
 - **Limpieza de sótano.** Vaciar un sótano terminado o de almacenamiento, incluyendo paneles viejos, alfombra y contenido acumulado, le cae perfecto.
 
-Muchas de las casas del Riverdale Park Historic District, inscrito en el National Register en 2002, son casas más grandes de estructura de madera de 2.5 pisos: Queen Annes, Colonial Revivals y casas Craftsman. Esas generan volúmenes de demolición interior más grandes de lo que sospecharías desde la banqueta. Si tu proyecto es uno de esos trabajos de casa completa, vale la pena una conversación rápida sobre si el 15 o el siguiente tamaño es el mejor valor.
+Muchas de las casas del Riverdale Park Historic District, inscrito en el National Register en 2002, son casas más grandes de estructura de madera de 2.5 pisos: Queen Annes, Colonial Revivals y casas Craftsman. Esas generan volúmenes de demolición interior más grandes de lo que sospecharías desde la banqueta. Si tu proyecto es uno de esos trabajos de casa completa, vale la pena una conversación rápida sobre si el 15 o el siguiente tamaño es el que mejor se ajusta.
 
 ## La realidad de la limpieza por inundación aquí
 
@@ -29,7 +29,7 @@ La colocación es lo primero que hay que resolver. Si el contenedor va en tu pro
 
 Vale la pena pensar el espacio del parqueo con anticipación dado cómo está construido el pueblo. Los lotes de las secciones originales tienden a tener frentes estrechos y consistentes y parqueos más cortos, y partes del pueblo cerca de la zona inundable del Anacostia colindan con parques reservados y el Northeast Branch Trail, lo que limita cómo se disponen los lotes. Hemos dejado contenedores por todo Riverdale Park, desde las cuadras históricas alrededor del Riversdale Mansion hasta los townhomes y apartamentos más nuevos cerca del desarrollo The Station at Riverdale Park, junto al Whole Foods y la parada del MARC, así que si no estás seguro de dónde cabrá el contenedor, cuéntanos sobre el lugar y te ayudamos a planearlo.
 
-La buena noticia sobre los tiempos: estamos cerca. Riverdale Park queda justo dentro del Beltway, así que la mayoría de las direcciones se programan para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana puede aún hacer posible una entrega el mismo día. Ser una empresa familiar y local significa que no estamos enrutando tu trabajo a través de un call center regional; estás hablando con las personas que de verdad manejan los camiones.
+La buena noticia sobre los tiempos: estamos cerca. Riverdale Park queda justo dentro del Beltway, así que la mayoría de las direcciones se programan para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana puede aún hacer posible una entrega el mismo día. Ser una empresa familiar y local significa que estás hablando con las personas que de verdad manejan los camiones.
 
 ## Listos cuando tú lo estés
 

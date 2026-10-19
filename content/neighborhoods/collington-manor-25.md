@@ -1,23 +1,23 @@
 When a Collington Manor project gets big enough to need a 25-yard roll-off, it is usually no longer a one-room job — it is an addition, a whole-house remodel, a full roof, or a commercial-scale cleanout. This is the "major construction" size, and Collington Manor is one of the better-suited corners of Bowie for it. The neighborhood sits on the eastern side of the city near Jones Bridge Road and Lottsford Road (ZIP 20721), in the historic Collington area of Prince George's County. Its housing is a mix of large four- and five-plus-bedroom detached homes and townhomes, most of them built from roughly 1990 through the early 2000s. That 25-to-35-year-old stock is right in the window where owners stop patching and start rebuilding — and the bigger the rebuild, the more sense a 25-yard makes.
 
-We are JP Roll-Off Service, a family-owned hauler, and Collington Manor is an easy run via Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, and not a national booking site that hands your job off to whoever is most affordable that week.
+We are JP Roll-Off Service, a family-owned hauler, and Collington Manor is an easy run via Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly ten-and-a-half pickup-truck loads of debris. Pricing is per material: a 25-yard for construction debris is **priced by material, so call for a quote** — and every rental includes delivery, pickup on request, and a 14-day rental (other materials are priced separately). Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container. Pickup is on request — give us a call to schedule it.
 
-The thing to understand about the 25 is that it is genuinely large. With six-foot walls it is the size where you need to measure twice before booking, because it asks for real room: a clear, straight run of driveway with open space at the back for the rear door to swing. In return you get the volume to keep a major job moving without calling for a swap halfway through. That is why it is the size contractors reach for on a build that runs for weeks rather than a weekend.
+The thing to understand about the 25 is that it is genuinely large. With six-foot walls it is the size where you need to measure twice before booking, because it asks for real room: a clear, straight run of driveway with open space at the back for the rear door to swing. In return you get the volume to keep a major job moving. That is why it is the size contractors reach for on a build that runs for weeks rather than a weekend.
 
 ## Which Collington Manor jobs suit the 25-yard
 
 Collington Manor's housing leans large — sizable single-family homes on generous lots, alongside townhomes — and that mix produces exactly the kind of heavy, sustained debris the 25-yard is built for. On a 25-to-35-year-old home, the work has graduated past cosmetic, and these are the jobs that fill this container honestly:
 
-- **Home addition.** Bumping out a family room, adding a primary suite, or building over the garage generates framing scrap, old siding, sheathing, drywall, and packaging in volume — the steady debris stream of a multi-week build. A 25-yard keeps it all in one container instead of forcing repeated swaps.
+- **Home addition.** Bumping out a family room, adding a primary suite, or building over the garage generates framing scrap, old siding, sheathing, drywall, and packaging in volume — the steady debris stream of a multi-week build. A 25-yard keeps it all in one container.
 - **Whole-house remodel.** When a Collington Manor home gets gutted across multiple rooms at once — kitchen, baths, flooring, and trim coming out together — the 25 has the capacity to take it without becoming the bottleneck on the job site.
 - **Large roofing.** These are big homes, and a tear-off on a four- or five-bedroom footprint produces a lot of weight fast. Shingles are heavy, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, so we will talk through the square footage with you before we drop the container.
 - **Commercial cleanout.** For a contractor, property manager, or an estate-scale clearout of one of the neighborhood's larger homes, the 25 swallows furniture, fixtures, and accumulated material in one pull rather than three small ones.
 
-If your job is genuinely smaller — a single bath, a one-room reno, a modest cleanout — a 25 will leave you paying for air, and we will say so. We would rather put the right size on your driveway than the biggest one we can rent you. On the other end, if you are running a tear-down-scale project, we will talk through whether a 30 fits better.
+If your job is genuinely smaller — a single bath, a one-room reno, a modest cleanout — a 25 is more container than you need, and we will say so. We would rather put the right size on your driveway than the biggest one we can rent you. On the other end, if you are running a tear-down-scale project, we will talk through whether a 30 fits better.
 
 ## Placement, permits, and the Collington Manor HOA
 

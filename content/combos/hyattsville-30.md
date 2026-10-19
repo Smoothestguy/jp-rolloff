@@ -1,6 +1,6 @@
-When someone in Hyattsville calls us for the 30-yard, it is almost always because the job is genuinely big — a structure coming down, a commercial space getting gutted, a whole property being cleared at once. This is one of our largest containers, the one most people know as the commercial and demo size, and the rule of thumb is simple: you reach for it when a smaller bin would just mean ordering a second one. That comes up in Hyattsville in a particular way, because this is one of the oldest streetcar suburbs in the DMV. Its housing stock runs from the late 1880s into the early 1940s, and that old fabric drives a steady stream of gut renovations, full teardowns, and historic restorations — exactly the kind of work that fills a big bin. At the same time, the Arts District along Route 1 keeps a flow of commercial build-outs and townhome-scale projects moving through downtown.
+When someone in Hyattsville calls us for the 30-yard, it is almost always because the job is genuinely big — a structure coming down, a commercial space getting gutted, a whole property being cleared at once. This is one of our largest containers, the one most people know as the commercial and demo size, and the rule of thumb is simple: you reach for it on the biggest jobs. That comes up in Hyattsville in a particular way, because this is one of the oldest streetcar suburbs in the DMV. Its housing stock runs from the late 1880s into the early 1940s, and that old fabric drives a steady stream of gut renovations, full teardowns, and historic restorations — exactly the kind of work that fills a big bin. At the same time, the Arts District along Route 1 keeps a flow of commercial build-outs and townhome-scale projects moving through downtown.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off — the same people who run the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off — the same people who run the trucks.
 
 ## What fits in a 30-yard dumpster
 
@@ -10,12 +10,12 @@ Those tall six-foot walls, stretched across the full 22 feet of length, are what
 
 ## Which Hyattsville jobs suit the 30-yard
 
-The 30-yard earns its keep when the volume is large enough that a second haul would cost you more in time and money than one bigger container. The jobs we drop it for most around Hyattsville:
+The 30-yard earns its keep when the volume is genuinely large. The jobs we drop it for most around Hyattsville:
 
 - **Full demolition.** Hyattsville's Historic District holds roughly 600 structures — Queen Anne, Italianate, Second Empire, Colonial Revival, and Craftsman bungalows, including 1920s Sears & Roebuck mail-order kit homes. When one of those goes all the way down to the slab, or a detached garage or rear outbuilding comes off entirely, the debris arrives by the truckload. The 30-yard's fourteen-load capacity is sized for exactly that.
 - **Commercial site work.** The Arts District Hyattsville is a roughly 25-acre mixed-use redevelopment along the Route 1 corridor, mixing restored Italianate storefronts with newer retail and apartments. Tenant fit-outs, build-outs, and commercial demolition there generate debris fast and in bulk — classic 30-yard territory.
 - **Bulk waste hauls.** When a job means clearing a large volume of mixed debris in one shot — a property clear-off, a heavy estate or hoarder cleanout, large-scale junk removal — the 30-yard swallows it in a single container instead of a string of smaller pickups.
-- **Multi-family cleanouts.** Turning over an apartment building or clearing several townhome units at once produces far more than a single-family job. The 30-yard handles a multi-unit cleanout without the back-and-forth of swapping bins mid-project.
+- **Multi-family cleanouts.** Turning over an apartment building or clearing several townhome units at once produces far more than a single-family job. The 30-yard handles a multi-unit cleanout.
 
 A lot of routine Hyattsville work — a kitchen remodel, a roof tear-off, a single-room addition — fits a smaller bin just fine. The 30-yard comes in when a project goes the whole distance: a structure down to the foundation, or a full-property cleanout where everything goes at once. If your job is not quite big enough to need this size, we will tell you straight rather than rent you more bin than you will fill.
 

@@ -1,6 +1,6 @@
 Glenridge is one of the smallest sections of Belair at Bowie — a tucked-away "G section" of only a couple dozen homes off Maryland Route 197, built in 1969 in the later phases of Levitt & Sons' Bowie buildout. You can find your way around it by the streets: Galaxy Lane and Gradys Walk, both starting with G the way every Levitt section gave its streets a single shared letter. Behind those signs sit Levitt colonials — "Spacious Colonial" models and multi-level split colonials — now well past the 55-year mark. That age is the whole story of the dumpster work we do here. When an original Glenridge home finally gets its kitchen, baths, windows, or roof brought into this century, the project tends to be substantial, and the 20-yard roll-off is the size most of those jobs land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Glenridge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, not a national dispatch line.
+We are JP Roll-Off Service, a family-owned hauler, and Glenridge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -16,7 +16,7 @@ And Glenridge has a particular wrinkle: many of these homes were expanded over t
 
 Here are the jobs that come up again and again on the G-named streets:
 
-- **Whole-house cleanouts.** Clearing an original 1969 Levitt colonial between owners, or after a longtime family has held it for decades, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** Clearing an original 1969 Levitt colonial between owners, or after a longtime family has held it for decades, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring, drywall, and those long-overdue replacement windows, is the classic 20-yard job in a 55-year-old home on its second or third renovation.
 - **Estate cleanouts.** Glenridge is a tiny, settled section, and homes here tend to stay in the same hands a long time. When one finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical Belair-era roof tear-off fits comfortably on these modest-footprint colonials; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

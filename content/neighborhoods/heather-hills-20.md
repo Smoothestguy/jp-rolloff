@@ -1,6 +1,6 @@
 Heather Hills is the odd one out among the Belair at Bowie sections, and that quirk shapes every dumpster we deliver here. Built in 1965, it is the only piece of the Levitt and Sons community that sits south of U.S. Route 50 — physically cut off from the rest of Belair, with no road crossing the highway and only a pedestrian bridge linking it on foot to the rest of Bowie. You can read where you are in the street signs: like every Belair section, Heather Hills follows Levitt's convention of giving every street the same first letter as the section, so the "H" streets tell you you've arrived. Those 1965 homes are around 60 years old now, sitting on roughly quarter-acre, oak-shaded lots, and that age is what drives most of the cleanout and remodel work we do here. The 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Heather Hills is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center, and not an answering service.
+We are JP Roll-Off Service, a family-owned hauler, and Heather Hills is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Heather Hills was built on the same handful of Levitt models that defined Belair
 
 Here are the jobs that come up again and again on the H-named streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Heather Hills Levitt home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Heather Hills Levitt home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job in a Levitt home on its second or third renovation. Tearing out an original kitchen plus a bath or two generates exactly the debris volume a 20 was built for.
 - **Estate cleanouts.** Heather Hills has held many of the same families for decades. When one of those longtime homes changes hands, the 20-yard handles furniture, boxes, and household debris in a single container — and on a quarter-acre lot, there's almost always room for it.
 - **Mid-size roofing tear-offs.** A typical Belair-era roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

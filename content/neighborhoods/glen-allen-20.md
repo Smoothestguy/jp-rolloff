@@ -1,6 +1,6 @@
 Glen Allen is not one of Bowie's original Levitt neighborhoods, and that distinction shapes nearly every dumpster we drop here. It is a roughly 400-home subdivision built in phases over a decade starting in the 1990s, largely by Drees Homes, in the "new Bowie" area along Mitchellville Road near U.S. 301. That means the housing stock is mature but only about 25 to 35 years old — bigger brick colonials and Craftsman-style homes that are now hitting their first or second real wave of major renovation rather than the full gut rehabs you see on the 60-year-old ramblers north of Route 50. For those mid-to-large remodels and cleanouts, the 20-yard roll-off is the size most Glen Allen homeowners land on, and rarely regret.
 
-We are JP Roll-Off Service, a family-owned hauler, and Glen Allen is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Glen Allen is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Glen Allen's homes are larger move-up houses — the new sections of Bowie offer
 
 Here are the jobs that come up again and again in Glen Allen:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing one of these larger Drees colonials between owners, or after years of accumulation in a four- or five-bedroom home, fills a 20 about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing one of these larger Drees colonials between owners, or after years of accumulation in a four- or five-bedroom home, fills a 20 about right.
 - **Multi-room remodels.** A kitchen plus a bath or two, or an open-concept reconfiguration across a main floor, generates drywall, cabinetry, flooring, and trim by the truckload. On a move-up Glen Allen home, that is the classic 20-yard load.
 - **Estate cleanouts.** When a longtime Glen Allen home changes hands, the 20-yard handles furniture, boxes, and household debris in a single container rather than stringing out multiple smaller hauls.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

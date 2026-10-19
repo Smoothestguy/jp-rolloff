@@ -1,6 +1,6 @@
 Tulip Grove is Bowie's "T-section," and the street signs give it away: Tulip Grove Drive, Trainor Lane, Tallow Lane, Tarragon Lane. Levitt & Sons gave every street here a name starting with T, the same alphabetized-section trick that produced the B, K and F sections elsewhere in Belair at Bowie. But Tulip Grove was different in one way that still matters for a project today — it was part of the eastward expansion of the community, built with slightly larger homes and lots than Levitt's earliest Bowie sections as the company adapted to what buyers wanted. The earliest sections, Tulip Grove among them, were finished roughly between 1960 and 1964, which makes the housing stock here 60-plus years old and squarely in the window for major renovation. That single fact drives most of the dumpster work we do on the T-named streets, and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Tulip Grove is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Tulip Grove is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Tulip Grove was built on the same handful of repeating Levitt models you see acr
 
 Here are the jobs that come up again and again on the T-named streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Tulip Grove Levitt home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Tulip Grove Levitt home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job in a Levitt home on its second or third renovation. Tearing out an original kitchen and a bath or two generates exactly the debris volume a 20 was built for.
 - **Estate cleanouts.** Tulip Grove has held many of the same families since the homes were new. When one of those longtime, original-owner homes changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical Belair-era roof tear-off on these modest-footprint Ranchers and Capes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

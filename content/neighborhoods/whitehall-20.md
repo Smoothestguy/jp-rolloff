@@ -1,6 +1,6 @@
 Whitehall is the "W section" of Levitt's Belair at Bowie development, and the street signs give it away the moment you turn in — every street here begins with the letter W, from William Lane on out, an alliterative grid that is exactly how locals pin down where they live inside the section. Whitehall holds the last and largest run of Levitt's detached single-family houses, with its homes realized between roughly 1964 and 1968. That puts nearly all of its housing stock in the mid-to-late 1960s, which makes most homes here 55 to 60 years old today — aging roofs, original systems, dated kitchens and baths. That one fact drives most of the dumpster work we do in Whitehall, and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Whitehall is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Whitehall is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -10,11 +10,11 @@ The four-foot wall height is the part people underestimate. It is low enough tha
 
 ## Why the 20-yard fits Whitehall specifically
 
-Whitehall's homes came from the six models Levitt offered across Belair — two Cape Cod variations, two Ranchers, the Colonial, the Country Clubber, and the larger Manor House. In practice that means the section runs from roughly 1,400-square-foot Cape Cods up to about 2,400-square-foot Country Clubbers, sometimes on the very same W-named street. Project debris volumes vary widely as a result, and the 20-yard is the size that comfortably covers the broad middle of that range without leaving you paying for air on a smaller Cape or scrambling for a second haul on a larger Country Clubber.
+Whitehall's homes came from the six models Levitt offered across Belair — two Cape Cod variations, two Ranchers, the Colonial, the Country Clubber, and the larger Manor House. In practice that means the section runs from roughly 1,400-square-foot Cape Cods up to about 2,400-square-foot Country Clubbers, sometimes on the very same W-named street. Project debris volumes vary widely as a result, and the 20-yard is the size that comfortably covers the broad middle of that range.
 
 Because these are established 55-to-60-year-old homes that have been personalized over the decades rather than torn down, Whitehall sees a steady mix of renovation and cleanout work — not the demolition you would size a 30-yard for. Here are the jobs that come up again and again on the W streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Whitehall Levitt home between owners, or after decades of one family living in it, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Whitehall Levitt home between owners, or after decades of one family living in it, fills a 20-yard about right.
 - **Multi-room remodels.** A common Levitt-Bowie project is opening up an original galley kitchen, finishing an attic, or converting an attached carport into living space. Those mid-century updates throw off framing, drywall, and old-finish debris across several rooms — squarely 20-yard territory in a home on its second or third renovation.
 - **Estate cleanouts.** Whitehall has held many original-owner families for decades. When one of those longtime homes finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical Belair-era roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

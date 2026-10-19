@@ -1,12 +1,12 @@
 A 15-yard roll-off in Beltsville is about the most natural call we get. The 15 is the in-between size — bigger than a 10 but still small enough to sit on a normal driveway without taking over the yard — and that profile fits Beltsville almost perfectly. This is an older, modest town: the housing came in hard after World War II, layering Cape Cods, ranchers (ramblers), and split-levels over an earlier railroad-suburb mix of Victorians, Colonial Revivals, and Craftsman bungalows from the 1891-to-1940s era. Houses like that get worked on one room at a time — a kitchen here, a couple of baths there, a roof when it finally gives — and that is exactly the rhythm a 15-yard is built for.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you get the people who own the trucks, not a call center, and we dispatch every morning.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you get the people who own the trucks, and we dispatch every morning.
 
 ## What fits in a 15-yard dumpster
 
 The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall, and it holds roughly seven pickup-truck loads of debris. Pricing is per material: around Beltsville a 15-yard is **priced by material, so call for a quote** (heavy aggregates like dirt, concrete, and asphalt are only offered in the 10-, 15-, and 20-yard sizes). The rate includes delivery, a 14-day rental, and pickup on request when you are ready. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters.
 
-The four-foot wall height is the quiet advantage of this size. The sides are low enough that you can pitch debris over the rail without a ramp or a struggle, which matters on a project where you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to hold a real single-room job from start to finish. That is why we think of the 15 as the "single-room reno" size — it is the one to reach for when a 10-yard feels a touch tight but a 20 would leave you paying for air.
+The four-foot wall height is the quiet advantage of this size. The sides are low enough that you can pitch debris over the rail without a ramp or a struggle, which matters on a project where you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to hold a real single-room job from start to finish. That is why we think of the 15 as the "single-room reno" size — it is the one to reach for when a 10-yard feels a touch tight but a 20 is more than the job needs.
 
 ## Which Beltsville jobs suit the 15-yard
 

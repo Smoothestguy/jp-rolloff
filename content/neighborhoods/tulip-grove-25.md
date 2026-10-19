@@ -4,7 +4,7 @@ When a project in Tulip Grove outgrows a quick weekend cleanout, the 25-yard rol
 
 The 25-yard box measures roughly 18 feet long, 8 feet wide and 6 feet tall. That's about 10.5 pickup-truck loads of debris, and it comes with a 14-day rental included; heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container. We call it the "major construction" size for a reason: it's the one you reach for when a project is going to generate real volume, not a single room's worth of trash.
 
-In Tulip Grove specifically, that means jobs like a **home addition**, a **whole-house remodel**, a **large roofing tear-off**, or a **commercial cleanout**. The neighborhood's housing stock lends itself to this. These are original Levitt models — the kind documented in the Historic American Buildings Survey, like the Rancher example at 12100 Tulip Grove Drive after its 1962 redesign, the four-bedroom Colonial at 12500 Swirl Lane, and the Cape Cods on Stonehaven Lane. When a 60-year-old Rancher gets a full gut, or an original 1960s roof finally comes off down to the deck, the debris adds up fast. A smaller container would have you calling for a swap mid-project. The 25-yard usually carries the whole thing in one drop.
+In Tulip Grove specifically, that means jobs like a **home addition**, a **whole-house remodel**, a **large roofing tear-off**, or a **commercial cleanout**. The neighborhood's housing stock lends itself to this. These are original Levitt models — the kind documented in the Historic American Buildings Survey, like the Rancher example at 12100 Tulip Grove Drive after its 1962 redesign, the four-bedroom Colonial at 12500 Swirl Lane, and the Cape Cods on Stonehaven Lane. When a 60-year-old Rancher gets a full gut, or an original 1960s roof finally comes off down to the deck, the debris adds up fast. The 25-yard usually carries the whole thing in one drop.
 
 ## Measure twice before you book
 
@@ -35,6 +35,6 @@ Pricing on the 25-yard is per material — priced by what you're loading, so cal
 
 ## Talk to the family that owns the trucks
 
-When you call JP Roll-Off Service, you're not working through a call center. You're talking to the people who own the company, dispatch the trucks, and know the difference between Tulip Grove's T-named streets and the rest of Bowie. We'll help you confirm the 25-yard is the right size for your addition, remodel, roofing job, or cleanout, talk through placement, and get a container to your driveway — next-day when you order by 12 PM.
+When you call JP Roll-Off Service, you're talking to the people who own the company, dispatch the trucks, and know the difference between Tulip Grove's T-named streets and the rest of Bowie. We'll help you confirm the 25-yard is the right size for your addition, remodel, roofing job, or cleanout, talk through placement, and get a container to your driveway — next-day when you order by 12 PM.
 
 Ready to book, or just want a straight answer on whether the 25 fits your driveway? Call us at **(301) 252-3586** and we'll take care of you.

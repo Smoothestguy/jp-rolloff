@@ -1,12 +1,12 @@
 If you are gutting a single room of an Idlewild home, the 15-yard roll-off is almost always the right tool. It is the in-between size — bigger than a 10 but still driveway-friendly for most houses — and that profile fits this part of Bowie unusually well. Idlewild is one of the later sections of Levitt's "Belair at Bowie," realized between roughly 1964 and 1968 alongside neighboring sections like Whitehall, Rockledge, Overbrook, Yorktown, and Victoria Heights. Property records along Idlewild Drive show homes averaging a mid-1960s build year, around 1965, which puts the section squarely in the "I-section" of Levitt's identity. That also makes the housing stock close to 60 years old now — right in the renovation cycle where kitchens, baths, roofs, and basements come apart one room at a time. The 15-yard is built for exactly that one-room rhythm.
 
-We are JP Roll-Off Service, a family-owned hauler, and Idlewild is an easy run by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Idlewild is an easy run by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 15-yard dumpster
 
 The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall, and it holds roughly seven pickup-truck loads of debris. It comes, and pricing is per material: the 15-yard **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote**. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters. Pickup is on request — give us a call to schedule it.
 
-The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters when you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to hold a real single-room job from start to finish. That is why the 15 is best known as the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 would leave you paying for air.
+The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters when you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to hold a real single-room job from start to finish. That is why the 15 is best known as the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 is more than the job needs.
 
 ## Which Idlewild jobs suit the 15-yard
 

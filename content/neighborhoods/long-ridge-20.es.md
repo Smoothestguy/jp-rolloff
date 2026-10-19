@@ -1,6 +1,6 @@
 Long Ridge es una de las secciones Levitt más distintivas de Bowie, y la razón está a la vista en sus letreros de calles. Como cada sección de Belair at Bowie, Long Ridge sigue la regla aliterativa que Levitt usó para hacer el desarrollo fácil de recorrer — aquí, cada nombre de calle empieza con la letra L, la señal que los locales usan para saber que han llegado a la sección. Pero Long Ridge es inusual de una forma que importa mucho para un contenedor de proyecto: construida alrededor de 1964–1965 como una de las últimas secciones "L", se levantó casi por completo con el Country Clubber, el modelo más grande y costoso de Levitt en Bowie. Aquí no hay mezcla de pequeños Ranchers y Capes como en las secciones anteriores. Long Ridge es un vecindario de casas Coloniales de dos pisos, uniformemente grandes, en lotes algo más amplios, que dan hacia Collington Road — y ese único dato es lo que empuja la mayoría del trabajo de renovación de aquí hacia el contenedor roll-off de 20 yardas.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar, y Long Ridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones — no un call center, no un despachador leyendo un guion.
+Somos JP Roll-Off Service, un transportista de empresa familiar, y Long Ridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,12 +14,12 @@ Como Long Ridge se construyó por entero con el Country Clubber, el trabajo de r
 
 Estos son los trabajos que aparecen una y otra vez en las calles con nombre de L:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso le dicen el tamaño de "limpieza de casa completa". Vaciar un Country Clubber entre dueños, o después de que una familia de muchos años por fin se muda, llena un 20 yardas más o menos justo sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso le dicen el tamaño de "limpieza de casa completa". Vaciar un Country Clubber entre dueños, o después de que una familia de muchos años por fin se muda, llena un 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Un desmonte de cocina y baños, o una serie de recámaras a las que se les pone piso y tablaroca nuevos, es el trabajo clásico de 20 yardas en una casa de este tamaño. Los Country Clubbers también eran famosos por traer un ático expandible y sin terminar, y convertir ese espacio en recámara, oficina o loft con vigas es uno de los proyectos típicos de Long Ridge — el desecho de tablaroca, aislamiento y armazón de una conversión de ático cae justo en territorio de 20 yardas.
 - **Limpiezas de patrimonio.** Long Ridge ha conservado a muchas de las mismas familias por décadas. Cuando una de esas casas de tantos años cambia de dueño, el de 20 yardas maneja muebles, cajas y la acumulación de toda una casa en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Los Country Clubbers se construyeron con un dormer trasero plano y de baja pendiente, originalmente terminado con techado en rollo — una sección que se desgasta más rápido que el techo principal inclinado. En casas que ahora tienen cerca de 60 años, son comunes las remociones que reemplazan tanto el techo principal como ese dormer de baja pendiente propenso a fallar, y ese pesado desecho de tejas y techado en rollo es justo el tipo de carga que conviene mencionar cuando llames, porque el peso importa.
 
-Si tu proyecto es más chico — un solo baño, una purga de garaje, unas cuantas habitaciones de piso — un 15 yardas podría servirte mejor. Si vas a llevar un Country Clubber hasta los pernos y a ampliarlo, conversamos contigo si un 30 vale la pena. Dinos la dirección y el alcance y te orientaremos bien; preferimos darte el tamaño correcto que venderte de más.
+Si tu proyecto es más chico — un solo baño, una purga de garaje, unas cuantas habitaciones de piso — un 15 yardas podría servirte mejor. Si vas a llevar un Country Clubber hasta los pernos y a ampliarlo, conversamos contigo si un 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos bien; preferimos darte el tamaño correcto que venderte de más.
 
 ## Colocación, permisos y la ventaja de Long Ridge
 

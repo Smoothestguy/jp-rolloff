@@ -1,12 +1,12 @@
 Glenridge is one of the smallest and latest pieces of the Levitt-built "Belair at Bowie" — a G-section of only a couple dozen colonial homes, built in 1969 in the final phases of a roughly 7,500-home buildout that began selling back in October 1960. That makes every house here a genuine 1969 original, now past the 55-year mark, and 55-plus-year-old houses are exactly where the biggest jobs come from. So when one of our larger containers, the 25-yard, rolls out bound for Galaxy Lane or Gradys Walk, it is almost always headed to something major: a rear addition tear-out, a whole-house gut of an original Levitt colonial, a large roof, or a bigger cleanout. In a tiny neighborhood full of aging original homes, the 25-yard earns its keep.
 
-We are JP Roll-Off Service, a family-owned hauler, and Glenridge is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's older Levitt sections to know how the big remodels in these colonials actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Glenridge is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's older Levitt sections to know how the big remodels in these colonials actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Glenridge a 25-yard **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote**. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps one container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The tall six-foot walls mean meaningfully more room behind them than the mid-size containers offer; for the heaviest items a crew may want a wheelbarrow ramp, but that extra height is what lets one container swallow a big job.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The tall six-foot walls mean meaningfully more room behind them than the mid-size containers offer; for the heaviest items a crew may want a wheelbarrow ramp, but that extra height is what lets one container swallow a big job.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is still a substantial footprint. Glenridge driveways are private and the lots are colonial-scale, but they are not infinite — so it is worth confirming the spot before delivery day rather than after.
 
@@ -19,7 +19,7 @@ Glenridge's housing stock is the whole story here. These are predominantly Levit
 - **Large roofing tear-offs.** After more than five decades, original roofs reach the end of the line. Bigger or multi-layer tear-offs run heavy, and the taller box gives more room for shingles than the smaller sizes — shingle weight is quoted separately.
 - **Commercial cleanouts.** When a larger property or business clearout near the section throws off material in bulk, the 25-yard handles it in one go.
 
-A fair word, since Glenridge is a small section of modest-to-mid-size colonials: if your project is a single-room redo, one bath gut, or a kitchen refresh, a 10- or 15-yard usually fits the bill, and a 20-yard covers most addition tear-outs. We will tell you so. The 25-yard pays off when the job is genuinely big — a true whole-house remodel, a large addition, or a major roof.
+A fair word, since Glenridge is a small section of modest-to-mid-size colonials: if your project is a single-room redo, one bath gut, or a kitchen refresh, a 10- or 15-yard usually fits the bill, and a 20-yard covers most addition tear-outs. We will tell you so. The 25-yard is the right size when the job is genuinely big — a true whole-house remodel, a large addition, or a major roof.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -33,4 +33,4 @@ A fair word, since Glenridge is a small section of modest-to-mid-size colonials:
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Glenridge address and what you are tackling — a new addition or a tear-out of an old one, a whole-house gut of a 1969 Levitt colonial, a large roof, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Glenridge address and what you are tackling — a new addition or a tear-out of an old one, a whole-house gut of a 1969 Levitt colonial, a large roof, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

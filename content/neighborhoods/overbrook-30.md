@@ -1,4 +1,4 @@
-When a job in Overbrook gets big enough that a smaller bin would just mean calling for a second haul, the 30-yard roll-off is the box you want in the driveway. It is one of the largest containers we run — the one folks call the "commercial and demo" size — and it is built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Overbrook — the small, tree-shaded mid-1960s "O-section" of Levitt's Belair at Bowie, up in the northeast corner of the city in the 20715 ZIP — is an easy run via Route 197 or the BW Parkway. We dispatch every morning, so most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run.
+When a job in Overbrook gets big enough for one of the largest containers we run, the 30-yard roll-off is the box you want in the driveway. It is one of the largest containers we run — the one folks call the "commercial and demo" size — and it is built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Overbrook — the small, tree-shaded mid-1960s "O-section" of Levitt's Belair at Bowie, up in the northeast corner of the city in the 20715 ZIP — is an easy run via Route 197 or the BW Parkway. We dispatch every morning, so most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run.
 
 ## What the 30-yard holds
 
@@ -14,12 +14,12 @@ Overbrook is easy to find and easy to dispatch to because every street in the se
 
 ## Which Overbrook jobs suit this size
 
-- **Full demolition.** Taking a tired 1960s Cape or split-level down to the studs, pulling a dated addition, or clearing a detached garage generates far more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers.
+- **Full demolition.** Taking a tired 1960s Cape or split-level down to the studs, pulling a dated addition, or clearing a detached garage generates far more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** A build-out or tenant turnover near the Route 50 corridor outside Overbrook throws off a continuous stream of fixtures, ceiling grid, flooring, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** A whole-house cleanout of a long-held, original-owner Overbrook home — decades of belongings, old appliances, and the contents of a 60-year-old basement and garage — piles up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once, with old carpet, mattresses, appliances, and tenant debris, is exactly the volume the 30-yard is built for.
 
-For a single-room remodel, a roof tear-off on one Cape, or a routine basement clear-out, a 10-, 15-, 20-, or 25-yard is almost always the better fit in Overbrook — and on these older, tree-lined lots, the smaller box is also easier to tuck onto a driveway. The 30-yard earns its keep when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For a single-room remodel, a roof tear-off on one Cape, or a routine basement clear-out, a 10-, 15-, 20-, or 25-yard is almost always the better fit in Overbrook — and on these older, tree-lined lots, the smaller box is also easier to tuck onto a driveway. The 30-yard earns its keep when the job calls for that much capacity.
 
 ## Placement and permits in Overbrook
 
@@ -31,6 +31,6 @@ The one thing to plan for is the box itself. The 30-yard is a long container on 
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center. You can describe your demo, your site, or your cleanout and get a straight answer on whether the 30-yard is right for your Overbrook job, what it will cost, and exactly how we will fit it onto your O-section driveway given the run-up your lot allows.
+Because we are family-owned, the people who answer the phone are the family that runs it. You can describe your demo, your site, or your cleanout and get a straight answer on whether the 30-yard is right for your Overbrook job, what it will cost, and exactly how we will fit it onto your O-section driveway given the run-up your lot allows.
 
-If you have a big job in Overbrook and a smaller bin would just mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched.
+If you have a big job in Overbrook, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched.

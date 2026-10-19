@@ -1,6 +1,6 @@
 Glenridge es una de las secciones más pequeñas de Belair at Bowie — una escondida "sección G" de apenas un par de docenas de casas junto a la Maryland Route 197, construida en 1969 en las fases tardías del desarrollo de Levitt & Sons en Bowie. Puedes orientarte por las calles: Galaxy Lane y Gradys Walk, ambas empezando con G del mismo modo en que cada sección Levitt le dio a sus calles una sola letra compartida. Detrás de esos letreros se asientan coloniales Levitt — modelos "Spacious Colonial" y split colonials multinivel — ahora muy pasada la marca de los 55 años. Esa edad es toda la historia del trabajo de contenedores que hacemos aquí. Cuando una casa original de Glenridge por fin lleva su cocina, baños, ventanas o techo a este siglo, el proyecto tiende a ser sustancial, y el roll-off de 20 yardas es el tamaño en el que la mayoría de esos trabajos aterriza.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo, y Glenridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, llegas a la familia dueña de los camiones — no a un centro de llamadas, no a una línea de despacho nacional.
+Somos JP Roll-Off Service, una empresa familiar de acarreo, y Glenridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, llegas a la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -16,7 +16,7 @@ Y Glenridge tiene una particularidad: muchas de estas casas se ampliaron con los
 
 Estos son los trabajos que aparecen una y otra vez en las calles con nombre de G:
 
-- **Limpiezas de casa completa.** Vaciar una colonial Levitt original de 1969 entre dueños, o después de que una familia de mucho tiempo la haya tenido por décadas, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Vaciar una colonial Levitt original de 1969 entre dueños, o después de que una familia de mucho tiempo la haya tenido por décadas, llena un de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Una demolición de cocina y baños, o una serie de habitaciones recibiendo pisos nuevos, panel de yeso y esas tan esperadas ventanas de reemplazo, es el trabajo clásico de 20 yardas en una casa de 55 años en su segunda o tercera renovación.
 - **Limpiezas de patrimonio.** Glenridge es una sección pequeña y asentada, y las casas aquí tienden a quedarse en las mismas manos mucho tiempo. Cuando una por fin cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo medianas.** Una remoción de techo típica de la era Belair cabe cómodamente en estas coloniales de huella modesta; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

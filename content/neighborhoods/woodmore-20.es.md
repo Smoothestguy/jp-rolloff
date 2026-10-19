@@ -1,6 +1,6 @@
 Woodmore no es un vecindario donde simplemente puedes dejar un contenedor. La sección principal de esta comunidad de Bowie es un enclave cerrado y controlado por una caseta de vigilancia, construido alrededor del Country Club at Woodmore, donde el único camino que atraviesa la subdivisión — Pleasant Prospect Road, una herradura que se desprende de Woodmore Road — corre detrás de portones electrónicos y una caseta con personal. Ese solo hecho cambia por completo cómo se hace un trabajo de roll-off aquí. En la mayoría de los vecindarios de Bowie la conversación es "en qué parte del parqueo." En Woodmore, la primera conversación es "cómo llega el camión hasta el parqueo." Para el contenedor de 20 yardas — el tamaño en el que aterrizan la mayoría de los proyectos de casa completa y remodelación — dejar ese acceso resuelto con anticipación lo es todo.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar, y Woodmore nos queda a un trayecto fácil por la Route 197 o el BW Parkway. Cuando llamas, te atiende la familia dueña de los camiones — no un centro de llamadas, ni un despachador que nunca ha oído hablar de Pleasant Prospect Road.
+Somos JP Roll-Off Service, un transportista de empresa familiar, y Woodmore nos queda a un trayecto fácil por la Route 197 o el BW Parkway. Cuando llamas, te atiende la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Woodmore es vivienda de lujo en lotes grandes. Las casas aquí se asientan en lo
 
 Estos son los trabajos que surgen una y otra vez por todo Woodmore:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del 20 yardas — incluso lo apodan el tamaño de "limpieza de casa completa." Vaciar una casa de Woodmore de 5,000 pies cuadrados entre dueños, o antes de una renovación de arriba abajo, llena un 20 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del 20 yardas — incluso lo apodan el tamaño de "limpieza de casa completa." Vaciar una casa de Woodmore de 5,000 pies cuadrados entre dueños, o antes de una renovación de arriba abajo, llena un 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Una renovación a fondo de cocina y baños, o una serie de habitaciones que reciben pisos y carpintería nuevos, es el trabajo clásico de 20 yardas en casas de este nivel donde los dueños actualizan los acabados para igualar el valor de la dirección. Sacar gabinetes, azulejo y uno o dos baños genera exactamente el volumen de escombros para el que fue construido un 20.
 - **Limpiezas de patrimonio.** Cuando una casa de Woodmore de muchos años finalmente cambia de manos, el 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor — un proyecto común en una comunidad establecida y próspera donde las casas pasan entre generaciones y dueños.
 - **Remociones de techo de tamaño medio.** Una remoción de techo de asfalto de una sola capa en uno de estos grandes techos Colonial Revival cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

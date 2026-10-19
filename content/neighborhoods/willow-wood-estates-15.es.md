@@ -14,7 +14,7 @@ Así que el de 15 encaja por dos razones: se traga un proyecto contenido y únic
 
 Como toda la subdivisión se levantó en la misma ventana de finales de los 70 a principios de los 80, el parque de viviendas está alcanzando sus años de reemplazo de gran costo todos a la vez. Techos originales, cocinas originales, baños originales y terrazas originales en un vecindario de edad uniforme tienden a vencer en una línea de tiempo similar — los vecinos a menudo se encuentran atacando el mismo proyecto con una o dos temporadas de diferencia. Eso es exactamente para lo que está hecho un de 15 yardas: los escombros de renovación mayor de una parte de la casa a la vez.
 
-- **Remodelación de cocina.** Arrancar los gabinetes, encimeras y pisos originales de una de estas cocinas de los años 70-80 — panel de yeso incluido — llena un de 15 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Remodelación de cocina.** Arrancar los gabinetes, encimeras y pisos originales de una de estas cocinas de los años 70-80 — panel de yeso incluido — llena un de 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de asfalto de una sola capa sobre una de estas líneas de techo de tamaño mediano se asienta cómodamente en este tamaño. En casas de más de 40 años, el primer o segundo reemplazo de techo es una de las razones más comunes por las que salimos por aquí.
 - **Vaciado de dos baños.** Quitar azulejo, tocadores, tinas y contrapiso de un par de baños originales es un trabajo clásico de 15 yardas en una casa en su primera renovación seria.
 - **Limpieza de sótano.** Despejar décadas de almacenamiento acumulado — alfombra vieja, estructura, paneles y el contenido que se apila a lo largo de 40 años de propiedad — cabe pulcramente en un de 15.

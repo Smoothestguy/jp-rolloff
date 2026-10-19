@@ -1,6 +1,6 @@
 Woodmore is not a neighborhood you can just drop a dumpster into. The flagship section of this Bowie community is a gated, guardhouse-controlled enclave built around the Country Club at Woodmore, where the only road through the subdivision — Pleasant Prospect Road, a horseshoe that branches off Woodmore Road — runs behind electronic gates and a staffed gatehouse. That single fact reshapes how a roll-off job gets done here. In most Bowie neighborhoods the conversation is "where in the driveway." In Woodmore, the first conversation is "how does the truck get to the driveway." For the 20-yard — the size most whole-house and remodel projects land on — getting that access squared away ahead of time is the whole game.
 
-We are JP Roll-Off Service, a family-owned hauler, and Woodmore is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center, and not a dispatcher who has never heard of Pleasant Prospect Road.
+We are JP Roll-Off Service, a family-owned hauler, and Woodmore is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Woodmore is large-lot luxury stock. Homes here sit on generous lots — Woodmore
 
 Here are the jobs that come up again and again across Woodmore:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing a 5,000-square-foot Woodmore home between owners, or before a top-to-bottom refresh, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing a 5,000-square-foot Woodmore home between owners, or before a top-to-bottom refresh, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring and millwork, is the classic 20-yard job in homes at this tier where owners update finishes to match the value of the address. Pulling cabinetry, tile, and a bath or two generates exactly the debris volume a 20 was built for.
 - **Estate cleanouts.** When a longtime Woodmore home finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container — a common project in an established, affluent community where homes pass between generations and owners.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these large Colonial Revival rooflines fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

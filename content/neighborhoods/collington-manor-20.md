@@ -1,6 +1,6 @@
 When a Collington Manor project grows past one room — a whole-house cleanout, a multi-room remodel, an estate that needs emptying — the 20-yard roll-off is almost always the size that fits the job and the lot. Collington Manor is a small residential section on the eastern side of Bowie, near Jones Bridge Road and Lottsford Road in ZIP 20721, and its housing is a mix of large four- and five-bedroom detached homes and three- and four-bedroom townhomes, most of them built from the early 1990s into the early 2000s. That puts the bulk of the neighborhood in the 25-to-35-year window where kitchens, baths, roofs, and basements all start coming due at once — and a 20-yard is built for exactly that kind of full-size, single-house project.
 
-We are JP Roll-Off Service, a family-owned hauler, and Collington Manor is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center, and not a national booking site.
+We are JP Roll-Off Service, a family-owned hauler, and Collington Manor is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,9 +12,9 @@ The four-foot wall height is the part people tend to underestimate. The walls ar
 
 The defining feature of Collington Manor's detached homes is their scale: these are sizable four- and five-bedroom houses, several of them on large lots — listings in and around the section sit on roughly one to two-plus acres, including a five-bedroom property at 14400 Jones Bridge Road on about two acres. Big houses on big lots generate big single-project debris loads, and at 25 to 35 years old, the whole stock is hitting its first major round of remodeling and turnover at the same time. That is squarely 20-yard work:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing out a large Collington Manor detached home between owners, or before a top-to-bottom refresh, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing out a large Collington Manor detached home between owners, or before a top-to-bottom refresh, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in a home reaching the age where 1990s finishes start to date. Pulling original cabinets, countertops, tile, and subfloor across several rooms generates exactly the volume a 20 was built for.
-- **Estate cleanouts.** When a longtime, owner-occupied Collington Manor home finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container — the kind of job a smaller box would have you filling twice.
+- **Estate cleanouts.** When a longtime, owner-occupied Collington Manor home finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these 1990s-into-2000s rooflines fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly. Shingles run heavy, so we will talk through the square footage with you before we drop the container.
 
 If your project is smaller — a single bathroom, a garage purge, a few rooms of flooring — a 15-yard may serve you better. If you are taking a large detached home to the studs or adding on, we will talk through whether a 30 makes more sense. Tell us the address and the scope and we will steer you straight; we would rather size it right than oversell you.

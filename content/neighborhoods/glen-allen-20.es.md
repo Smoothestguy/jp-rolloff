@@ -1,6 +1,6 @@
 Glen Allen no es uno de los vecindarios Levitt originales de Bowie, y esa distinción define casi todos los contenedores que dejamos aquí. Es una subdivisión de aproximadamente 400 casas construida por fases a lo largo de una década a partir de los años noventa, en gran parte por Drees Homes, en la zona del "nuevo Bowie" a lo largo de Mitchellville Road cerca de la U.S. 301. Eso significa que el inventario de viviendas es maduro pero tiene solo unos 25 a 35 años —casas coloniales de ladrillo más grandes y casas de estilo Craftsman que ahora están llegando a su primera o segunda verdadera ola de renovación importante en lugar de las remodelaciones totales que ves en los ramblers de 60 años al norte de la Route 50. Para esas remodelaciones y limpiezas de tamaño mediano a grande, el contenedor roll-off de 20 yardas es el tamaño en el que aterriza la mayoría de los propietarios de Glen Allen, y rara vez se arrepienten.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y Glen Allen nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia que es dueña de los camiones —no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y Glen Allen nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Las casas de Glen Allen son casas de mudanza más grandes —las nuevas seccione
 
 Estos son los trabajos que surgen una y otra vez en Glen Allen:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una de estas casas coloniales de Drees más grandes entre dueños, o después de años de acumulación en una casa de cuatro o cinco recámaras, llena un 20 aproximadamente bien sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una de estas casas coloniales de Drees más grandes entre dueños, o después de años de acumulación en una casa de cuatro o cinco recámaras, llena un 20 aproximadamente bien.
 - **Remodelaciones de varias habitaciones.** Una cocina más uno o dos baños, o una reconfiguración de concepto abierto a lo largo de una planta principal, genera paneles de yeso, gabinetería, pisos y molduras por camionadas. En una casa de mudanza de Glen Allen, esa es la carga clásica de 20 yardas.
 - **Limpiezas de patrimonio.** Cuando una casa de Glen Allen de toda la vida cambia de manos, el de 20 yardas maneja muebles, cajas y basura del hogar en un solo contenedor en lugar de alargar varios viajes más pequeños.
 - **Remociones de techo de tamaño mediano.** Una remoción de asfalto de una sola capa en una de estas casas cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

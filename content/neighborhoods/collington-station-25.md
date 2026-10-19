@@ -1,4 +1,4 @@
-Collington Station is a planned community of 528 single-family homes at the south end of Bowie, laid out along quiet lane-style streets like Jordon Pond Lane and Johnstone Lane that loop through the subdivision rather than carry through-traffic. We're JP Roll-Off Service, a family-owned hauler, and the 25-yard dumpster is the container we bring when the job is a major one — a home addition, a whole-house remodel, a large roof tear-off, or a commercial-scale cleanout. This is our "major construction" size, and on the long brick-colonial driveways out here it's often exactly what a big build needs. When you call, you get the family that runs JP Roll-Off, not a call center.
+Collington Station is a planned community of 528 single-family homes at the south end of Bowie, laid out along quiet lane-style streets like Jordon Pond Lane and Johnstone Lane that loop through the subdivision rather than carry through-traffic. We're JP Roll-Off Service, a family-owned hauler, and the 25-yard dumpster is the container we bring when the job is a major one — a home addition, a whole-house remodel, a large roof tear-off, or a commercial-scale cleanout. This is our "major construction" size, and on the long brick-colonial driveways out here it's often exactly what a big build needs. When you call, you get the family that runs JP Roll-Off.
 
 ## Why the 25-yard fits a major Collington Station project
 
@@ -11,11 +11,11 @@ The 25-yard is built for that volume. It measures 18 feet long, 8 feet wide and 
 We call the 25-yard the "major construction" size because that's where it belongs. On these 30-year-old Collington Station colonials, the projects that actually fill it are the big ones:
 
 - **Home addition.** Adding onto one of these three-level brick colonials — a bumped-out kitchen, a rear family room, a primary suite over the garage — generates framing offcuts, old siding, demo material and packaging at a scale that needs the 25-yard's 18-foot box and 6-foot walls.
-- **Whole-house remodel.** Taking a mid-1990s colonial down to the studs throws off drywall, cabinetry, flooring, tile and trim from every level at once. This is the size that keeps a gut remodel moving instead of waiting on swaps.
+- **Whole-house remodel.** Taking a mid-1990s colonial down to the studs throws off drywall, cabinetry, flooring, tile and trim from every level at once. This is the size for a gut remodel.
 - **Large roofing.** A full tear-off on a three-level colonial puts a lot of heavy shingle weight on the ground in a hurry. The high 6-foot walls are exactly what a big roof job calls for; heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial cleanout.** For a larger-scale clearout — a property turnover, a contractor staging a full job, mixed bulk debris — the 25-yard moves the most material per haul of anything we put on a driveway.
 
-If your project is smaller — one bathroom, a garage, a stretch of yard along the Oak Creek tree line — this is more container than you need, and you'd be paying for cubic yards you'll never fill. Tell us about the job on the phone and we'll size you down honestly. The 25-yard earns its keep only when the work is genuinely big.
+If your project is smaller — one bathroom, a garage, a stretch of yard along the Oak Creek tree line — this is more container than you need. Tell us about the job on the phone and we'll size you down honestly. The 25-yard earns its keep only when the work is genuinely big.
 
 ## Staging a 25-yard on your driveway — and the Bowie permit rule
 
@@ -27,7 +27,7 @@ One placement note that's specific to this community. Collington Station is gove
 
 We dispatch every morning, and Collington Station is an easy run via Route 197 or the BW Parkway. That short, predictable run is why most addresses here are scheduled for next-day delivery when you order by 12 PM — even on a 25-yard, an early call on a project that's ready to go may still make a same-day run. The neighborhood is a quiet suburban subdivision of lane-style residential streets rather than wide arterials, so our trucks take it slow on blocks like Jordon Pond Lane and Johnstone Lane to set a big box cleanly and get out without tearing up your approach.
 
-Being family-owned means the person who answers the phone is the same person making sure the truck shows up with the right container. On a major project we'll talk it through honestly: if the 25-yard is right for your addition, gut remodel, full roof or large cleanout, we'll send it; if a 20-yard or a swap-out would serve you better and cost you less, we'll tell you that instead. We've run these jobs on Collington Station driveways before, and we know what an 18-foot box needs to land safely on one.
+Being family-owned means the person who answers the phone is the same person making sure the truck shows up with the right container. On a major project we'll talk it through honestly: if the 25-yard is right for your addition, gut remodel, full roof or large cleanout, we'll send it; if a 20-yard would fit the job better, we'll tell you that instead. We've run these jobs on Collington Station driveways before, and we know what an 18-foot box needs to land safely on one.
 
 ## Get a 25-yard on your Collington Station driveway
 

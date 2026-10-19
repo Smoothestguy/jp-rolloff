@@ -1,6 +1,6 @@
 Northridge es uno de los vecindarios planificados más recientes de Bowie, un desarrollo contemporáneo en las calles sinuosas del ZIP 20720 con casas construidas en su mayoría entre 1992 y 2001. Eso lo coloca una generación más allá de las secciones de cuadrícula de la era Levitt de la posguerra de Bowie — son casas unifamiliares grandes de estilo contemporáneo, Colonial Revival y Craftsman, muchas con garaje adosado, enhebradas a lo largo de caminos curvos y cul-de-sacs como Northview Drive y Quill Point Drive. Treinta y tantos años después, esas casas están de lleno en su primer gran ciclo de renovación, y el roll-off de 20 yardas es el tamaño en el que se asientan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y Northridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, contactas a la familia que es dueña de los camiones — no un centro de llamadas. La familia que opera JP Roll-Off contesta el teléfono.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y Northridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, contactas a la familia que es dueña de los camiones. La familia que opera JP Roll-Off contesta el teléfono.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Lo que impulsa el trabajo de contenedores en Northridge es el parque de vivienda
 
 Estos son los trabajos que surgen una y otra vez en todo Northridge:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda el tamaño de "limpieza de casa completa". Vaciar una casa de Northridge entre dueños, o antes de una renovación de arriba a abajo, llena un 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda el tamaño de "limpieza de casa completa". Vaciar una casa de Northridge entre dueños, o antes de una renovación de arriba a abajo, llena un 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Un destripado de cocina y baños, o una serie de habitaciones recibiendo piso y drywall nuevos, es el trabajo clásico de 20 yardas en una casa contemporánea de los años noventa que llega a la edad en que los acabados originales empiezan a pasar de moda. Arrancar gabinetes de la época de construcción, encimeras y uno o dos baños genera exactamente el volumen de escombros para el que se hizo un 20.
 - **Limpiezas de patrimonio.** Cuando una casa de Northridge que se ha tenido por mucho tiempo finalmente cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de una sola capa de asfalto en una de estas líneas de techo contemporáneas o Colonial Revival cabe con comodidad; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

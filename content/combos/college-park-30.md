@@ -1,12 +1,12 @@
 College Park runs on a calendar no other town in the DMV shares. The University of Maryland sits right at the heart of the city, the Route 1 corridor is in the middle of a billion-dollar redevelopment wave, and the historic neighborhoods around campus were platted on narrow lots more than a century ago. When a College Park job is big enough to call for a 30-yard roll-off — a full demolition, a commercial site, a multi-family cleanout — the debris is rarely the hard part. The hard part is getting a 22-foot box and the truck behind it into position on a tight Old Town lot or a busy campus-adjacent street. That is the question we work out with you before we roll.
 
-We are JP Roll-Off Service, a family-owned hauler. College Park is a quick run straight down Route 1 for us, and the 30-yard is the container we bring when a smaller bin would only mean a second haul.
+We are JP Roll-Off Service, a family-owned hauler. College Park is a quick run straight down Route 1 for us, and the 30-yard is the container we bring for the biggest jobs.
 
 ## What fits in a 30-yard dumpster
 
 The 30-yard is one of the largest boxes we run and the one most people know as the "commercial and demo" size. It measures 22 ft long by 8 ft wide by 6 ft tall and swallows roughly fourteen pickup-truck loads of debris. Pricing is per material — priced by what you're throwing away, so call for a quote. Every 30-yard **includes delivery, pickup on request, and a 14-day rental**. Additional days are available for a daily charge, heavy material such as shingles is quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, and pickup is on request when you call to schedule.
 
-The reason to reach for a 30 over a 20 or a 25 is plain arithmetic. When you are gutting an entire structure or clearing a multi-unit building, a smaller container fills before the job is half done, and a second drop-and-haul costs more than sizing up once. The 30-yard is high capacity in a single container — you fill it, we take it, you are done.
+The reason to reach for a 30 over a 20 or a 25 is plain arithmetic. When you are gutting an entire structure or clearing a multi-unit building, a smaller container fills fast. The 30-yard is high capacity in a single container — you fill it, we take it, you are done.
 
 The one thing the 30 asks for in return is room. At 22 feet of box plus the truck, it needs a long, straight run-up to set down and pick up cleanly. In a city this constrained, that run-up is the first thing we ask about when you call.
 
@@ -16,10 +16,10 @@ College Park's housing stock skews old and varied — most homes were built betw
 
 - **Full demolition.** Taking a structure down to the slab produces framing, roofing, plaster, and trim all at once. The fourteen-load capacity is built for that volume, where a smaller box would mean hauling in the middle of the job. On the older Calvert Hills and Old Town properties — many of them early-20th-century homes that have been converted to multi-unit rentals — a full interior gut or teardown moves a lot of material fast.
 - **Commercial site work.** The Route 1 / Baltimore Avenue corridor is in the middle of a sustained "Greater College Park" redevelopment wave, with motels and strip-mall sites along the development strip being demolished and rebuilt into student-oriented and affordable apartments. That kind of corridor construction and demolition generates exactly the heavy, mixed debris a 30-yard handles in one container.
-- **Bulk waste hauls.** When a single property has piled up more than a cleanout-sized load, the 30 takes it in one pass instead of two.
+- **Bulk waste hauls.** When a single property has piled up more than a cleanout-sized load, the 30 takes it in one pass.
 - **Multi-family cleanouts.** This is where College Park's calendar shows up. Most off-campus student houses and apartments near the UMD campus corridor run August-to-July leases, so late summer brings a wave of move-out cleanouts, furniture and junk hauling, and landlord turnover work. Clearing several units at once — between tenants, after a sale, or on a turnaround in Berwyn or Hollywood — fills a 30-yard about right and keeps the whole job on one container.
 
-If your project is closer to a single-room remodel, a roof tear-off, or a modest basement cleanout, a smaller box will save you money, and we will tell you so. The 30 is for the heavy, high-volume work.
+If your project is closer to a single-room remodel, a roof tear-off, or a modest basement cleanout, a smaller box is the better fit, and we will tell you so. The 30 is for the heavy, high-volume work.
 
 ## Local logistics: placement, room, and permits
 
@@ -37,4 +37,4 @@ Closer to campus and up in North College Park, the challenge shifts. Many of tho
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your College Park address and what you are tackling, whether it is a full demo in Old Town, a commercial gut on the Route 1 strip, or an August multi-family turnover near campus, and we will confirm the 30-yard is the right call, talk through the placement, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your College Park address and what you are tackling, whether it is a full demo in Old Town, a commercial gut on the Route 1 strip, or an August multi-family turnover near campus, and we will confirm the 30-yard is the right call, talk through the placement, and quote you on the spot. Reach us at **(301) 252-3586**.

@@ -1,6 +1,6 @@
 Long Ridge is one of Bowie's most distinctive Levitt sections, and the reason is hiding in plain sight on its street signs. Like every section of Belair at Bowie, Long Ridge follows the alliterative rule Levitt used to make the development navigable — here, every street name starts with the letter L, the marker locals use to know they have arrived in the section. But Long Ridge is unusual in a way that matters a great deal for a project dumpster: built around 1964–1965 as one of the latest "L" sections, it was constructed almost entirely with the Country Clubber, Levitt's largest and most expensive Bowie model. There is no mix of small Ranchers and Capes here the way there is in the earlier sections. Long Ridge is a neighborhood of uniformly big, two-story Colonial homes on slightly larger lots, backing up toward Collington Road — and that single fact is what pushes most renovation work here toward the 20-yard roll-off.
 
-We are JP Roll-Off Service, a family-owned hauler, and Long Ridge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, not a dispatcher reading from a script.
+We are JP Roll-Off Service, a family-owned hauler, and Long Ridge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,12 +14,12 @@ Because Long Ridge was built out entirely with the Country Clubber, the renovati
 
 Here are the jobs that come up again and again on the L-named streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing a Country Clubber between owners, or after a longtime family finally moves on, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing a Country Clubber between owners, or after a longtime family finally moves on, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job in a home this size. Country Clubbers also famously came with an expandable, unfinished attic, and finishing that space into a bedroom, office, or beam-lined loft is one of the signature Long Ridge projects — the drywall, insulation, and framing scrap from an attic conversion lands squarely in 20-yard territory.
 - **Estate cleanouts.** Long Ridge has held many of the same families for decades. When one of those longtime homes changes hands, the 20-yard handles furniture, boxes, and a full house of accumulation in a single container.
 - **Mid-size roofing tear-offs.** Country Clubbers were built with a flat, low-slope rear dormer originally finished with roll roofing — a section that wears out faster than the main pitched roof. On homes now roughly 60 years old, tear-offs that replace both the main roof and that failure-prone low-slope dormer are common, and that heavy shingle-and-roll-roofing debris is exactly the kind of load to mention when you call, since weight matters.
 
-If your project is smaller — a single bath, a garage purge, a few rooms of flooring — a 15-yard may serve you better. If you are taking a Country Clubber down to the studs and adding on, we will talk through whether a 30 earns its keep. Tell us the address and the scope and we will steer you straight; we would rather size it right than oversell you.
+If your project is smaller — a single bath, a garage purge, a few rooms of flooring — a 15-yard may serve you better. If you are taking a Country Clubber down to the studs and adding on, we will talk through whether a 30 makes more sense. Tell us the address and the scope and we will steer you straight; we would rather size it right than oversell you.
 
 ## Placement, permits, and the Long Ridge advantage
 

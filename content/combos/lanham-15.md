@@ -31,4 +31,4 @@ As for getting there, we're close. Lanham is an easy run via Route 450 or the BW
 
 ## Ready when you are
 
-Because we're family-owned, the person who picks up the phone is part of the family that runs JP Roll-Off — not a call center reading off a script. We'll talk through your project and confirm the 15-yard is the right size. Call us at **(301) 252-3586** to get your Lanham 15-yard scheduled.
+Because we're family-owned, the person who picks up the phone is part of the family that runs JP Roll-Off. We'll talk through your project and confirm the 15-yard is the right size. Call us at **(301) 252-3586** to get your Lanham 15-yard scheduled.

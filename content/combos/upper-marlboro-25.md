@@ -2,7 +2,7 @@ When a project in Upper Marlboro outgrows the smaller cans, the 25-yard roll-off
 
 ## What fits in a 25-yard dumpster
 
-The 25-yard sits between our 20 and our 30, and it's the box people reach for when a 20 feels tight but a 30 feels like paying for air. Picture roughly ten and a half full-size pickup loads of debris dropped into one container. At 6 feet tall with a walk-in door, it's easy to wheelbarrow into and tall enough to hold real volume without towering over a driveway.
+The 25-yard sits between our 20 and our 30, and it's the box people reach for when a 20 feels tight but a 30 is more than the job needs. Picture roughly ten and a half full-size pickup loads of debris dropped into one container. At 6 feet tall with a walk-in door, it's easy to wheelbarrow into and tall enough to hold real volume without towering over a driveway.
 
 Weight is the thing to keep in mind. Light, bulky debris — framing lumber, drywall, cabinetry, roofing tear-off, general remodel waste — is exactly what this size is built for. Heavy material like concrete, dirt, brick, or roofing shingle in large quantities adds up fast, so if your job is mostly masonry or soil, call us first — aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container. Measure twice before you book: the 18-foot footprint needs a clear, firm spot, which is rarely a problem on the long driveways and large lots common around Upper Marlboro, but worth checking on tighter downtown parcels.
 
@@ -10,7 +10,7 @@ Weight is the thing to keep in mind. Light, bulky debris — framing lumber, dry
 
 Upper Marlboro has a true split personality, and the 25-yard fits the bigger projects on both sides of the line.
 
-Out in the county portions of 20772 and 20774 — the large-lot and estate properties, the master-planned stretches of Westphalia and Marlton — this is a natural fit for a **home addition** or a **whole-house remodel**. The area's housing stock leans heavily toward single-family homes built between the 1970s and 1990s, and those are exactly the homes now getting gutted kitchens, finished basements, and rear additions. When you're tearing out and rebuilding a meaningful chunk of a house, a 25-yard keeps the job moving without a mid-project swap.
+Out in the county portions of 20772 and 20774 — the large-lot and estate properties, the master-planned stretches of Westphalia and Marlton — this is a natural fit for a **home addition** or a **whole-house remodel**. The area's housing stock leans heavily toward single-family homes built between the 1970s and 1990s, and those are exactly the homes now getting gutted kitchens, finished basements, and rear additions. When you're tearing out and rebuilding a meaningful chunk of a house, a 25-yard keeps the job moving.
 
 It's also our go-to for **large roofing** jobs. A full tear-off on a big single-family roof generates more weight than people expect, so we'll confirm square footage and layer count with you up front so the quote reflects the weight. And for **commercial cleanouts** — office turnovers, retail resets, larger property clear-outs — the volume and walk-in door make loading straightforward.
 
@@ -30,6 +30,6 @@ A few placement notes that matter for this size specifically: the 18-foot box wa
 
 Upper Marlboro is a straightforward run for us via Route 4 or the Capital Beltway. That's a route we know well, so getting a 25-yard to your address — whether it's a downtown gut job, a Westphalia new-build, or an addition on a five-acre lot off Mill Creek — is routine, not a special trip.
 
-Because we're family-owned, the people who answer the phone are the people who own the trucks. There's no call center and no script. If you're not sure whether the 25-yard is right for your roofing tear-off, just ask — we'd rather get it right before the box hits the ground. For a downtown placement, customers are responsible for determining whether a Town of Upper Marlboro permit is required and obtaining it before delivery.
+Because we're family-owned, the people who answer the phone are the people who own the trucks. If you're not sure whether the 25-yard is right for your roofing tear-off, just ask — we'd rather get it right before the box hits the ground. For a downtown placement, customers are responsible for determining whether a Town of Upper Marlboro permit is required and obtaining it before delivery.
 
 When you're ready to book a 25-yard dumpster for your Upper Marlboro project, call JP Roll-Off Service at **(301) 252-3586**. Tell us the job, tell us which side of the town line you're on, and we'll take care of delivery and pickup.

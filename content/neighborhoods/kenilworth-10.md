@@ -12,7 +12,7 @@ The low 4-foot walls are the quiet advantage on a small job. You can walk right 
 
 This is the size people call the "garage cleanout" container, and that is the call we field most often here. The Levitt models in Belair came standard with an integral garage and a private driveway, so almost every Kenilworth home has a garage to clear and a place to set the box. The four jobs that land squarely in a 10-yard around Kenilworth:
 
-- **Garage cleanouts.** Sixty years in the same Levitt house adds up to a garage full of old bikes, lumber scraps, broken tools, and boxes. A single integral garage empties into a 10-yard about right, without paying for space you will not use.
+- **Garage cleanouts.** Sixty years in the same Levitt house adds up to a garage full of old bikes, lumber scraps, broken tools, and boxes. A single integral garage empties into a 10-yard about right.
 - **Bathroom remodels.** A single-bath gut in one of these early-1960s homes — original tile, the tub, the vanity, drywall, and subfloor — is the textbook 10-yard job. The dense tile and plaster from one bathroom fit comfortably — just mention the heavy material when you call, since it is quoted separately.
 - **Yard waste and trees.** Brush, branches, sod, and a removed tree or two from a mature Kenilworth lot load neatly over the low walls. Green and wet yard debris is heavy, so plan on a single yard's worth.
 - **Estate downsize.** When a longtime Kenilworth home changes hands — and given how many original owners and families have held these Levitt houses, that happens often — a 10-yard handles the furniture, household goods, and accumulated clutter of a measured downsize, rather than a full whole-house clear-out.
@@ -31,4 +31,4 @@ If you are remodeling a whole kitchen, tearing off a roof, or gutting a basement
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center, not a dispatch service three states away. Tell us your Kenilworth address and what you are tackling, whether it is a garage clear-out on one of the K streets, a bathroom gut in an early-1960s Levitt Colonial, or a yard full of brush off a 60-year-old lot, and we will confirm the 10-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586** — same family, same trucks, just up Route 197.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Kenilworth address and what you are tackling, whether it is a garage clear-out on one of the K streets, a bathroom gut in an early-1960s Levitt Colonial, or a yard full of brush off a 60-year-old lot, and we will confirm the 10-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586** — same family, same trucks, just up Route 197.

@@ -6,12 +6,12 @@ The 25-yard box measures about 18 feet long, 8 feet wide, and 6 feet tall — ro
 
 We call it the "major construction" size, and that's the right way to think about it. You reach for the 25-yard when a job is going to throw off real volume rather than a single room's worth of debris. In Meadowbrook specifically, that means:
 
-- **Home additions.** Bumping out the back of a 1960s Levitt house or finishing over a slab generates framing lumber, old siding, and tear-out all at once — more than a smaller box can hold without a mid-project swap.
+- **Home additions.** Bumping out the back of a 1960s Levitt house or finishing over a slab generates framing lumber, old siding, and tear-out all at once.
 - **Whole-house remodels.** A full gut of an original Belair home — kitchen, baths, flooring, and drywall coming out together — is a textbook 25-yard job. When a roughly 60-year-old house gets modernized down to the studs, the debris adds up fast.
 - **Large roofing tear-offs.** After nearly six decades, original roofs reach the end of the line. Bigger or multi-layer tear-offs run heavy, so plan for shingle weight — heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial cleanouts.** When a larger property or business clearout nearby throws off material in bulk, the 25-yard handles it in one drop.
 
-If your Meadowbrook job is smaller — a single-room redo, a bath refresh, a routine garage cleanout — a 20-yard or even a 15-yard is usually the smarter spend, and we'll tell you so. The 25-yard pays off when the project is genuinely big.
+If your Meadowbrook job is smaller — a single-room redo, a bath refresh, a routine garage cleanout — a 20-yard or even a 15-yard is usually the right size, and we'll tell you so. The 25-yard is the right size when the project is genuinely big.
 
 ## Measure twice before you book — Meadowbrook lots are compact
 
@@ -42,4 +42,4 @@ Because we're family-run and dispatching locally, we can talk through timing wit
 
 ## Talk to the family that owns the trucks
 
-When you call JP Roll-Off Service, you're not working through a call center. You're talking to the people who own the company, dispatch the trucks, and know the difference between Meadowbrook's compact Levitt lots and the rest of Bowie. We'll help you confirm the 25-yard is right for your addition, remodel, roofing job, or cleanout, talk through driveway placement, and get a container to your home — next-day when you order by 12 PM, and same-day may be available if you call early. Ready to book, or just want a straight answer on whether the 25 fits your driveway? Call us at **(301) 252-3586** and we'll take care of you.
+When you call JP Roll-Off Service, you're talking to the people who own the company, dispatch the trucks, and know the difference between Meadowbrook's compact Levitt lots and the rest of Bowie. We'll help you confirm the 25-yard is right for your addition, remodel, roofing job, or cleanout, talk through driveway placement, and get a container to your home — next-day when you order by 12 PM, and same-day may be available if you call early. Ready to book, or just want a straight answer on whether the 25 fits your driveway? Call us at **(301) 252-3586** and we'll take care of you.

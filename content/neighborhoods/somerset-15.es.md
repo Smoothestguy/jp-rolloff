@@ -14,7 +14,7 @@ Es el tamaño intermedio: más grande que una limpieza rápida de 10 yardas, per
 
 Como el parque de viviendas de Somerset es Levitt original de los años 60, los trabajos que surgen aquí son de renovación y remodelación, no escombros de obra nueva. Un contenedor de 15 yardas está bien dimensionado para los que atacan una parte de la casa a la vez:
 
-- **Remodelación de cocina.** Sacar los gabinetes originales, las cubiertas, el piso y una pared de yeso o panel de yeso de una cocina Levitt llena un contenedor de 15 yardas más o menos justo, sin pagar por espacio que no vas a usar.
+- **Remodelación de cocina.** Sacar los gabinetes originales, las cubiertas, el piso y una pared de yeso o panel de yeso de una cocina Levitt llena un contenedor de 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de una sola capa de asfalto en un Cape Cod o rancher de este tamaño se queda cómoda en este tamaño: son huellas de techo modestas, no extensiones amplias de obra nueva.
 - **Demolición de dos baños.** Arrancar azulejo, tocadores, tinas y contrapiso de un par de baños es un trabajo clásico de 15 yardas en una casa que va en su segunda o tercera renovación.
 - **Limpieza de sótano.** Muchas de estas casas terminaron sus sótanos hace décadas; sacar el panelado viejo, la alfombra y la acumulación de 60 años cabe limpio en un contenedor de 15 yardas.

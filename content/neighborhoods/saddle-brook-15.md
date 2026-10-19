@@ -14,7 +14,7 @@ So the 15 fits on two counts: it swallows a single defined project inside a full
 
 Because Saddle Brook homes are now a quarter-century old, the work coming up is mid-life modernization and turnover on big colonials — not new-build debris. A 15-yard is sized right for the projects that hit one part of one of these houses at a time:
 
-- **Kitchen remodel.** These colonials were built with late-1990s kitchens, and they are aging out. Tearing out cabinets, counters, flooring, and a wall of dated drywall from one Saddle Brook kitchen fills a 15-yard about right — without paying for space you will not use on a single-room job.
+- **Kitchen remodel.** These colonials were built with late-1990s kitchens, and they are aging out. Tearing out cabinets, counters, flooring, and a wall of dated drywall from one Saddle Brook kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over one roof section of a colonial fits this size well. On the largest brick-front homes in Saddlebrook West, a full multi-layer tear-off can run heavier — if that is your job, tell us the square footage and we will tell you whether the 15 or a step up is the smart weight call.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms in a four- or five-bedroom colonial is a classic 15-yard job. These homes have the bathroom count to make a two-bath remodel common.
 - **Basement cleanout.** Every home in this subdivision has a full basement, and clearing decades of accumulation, old paneling, carpet, and stored furniture from one lower level lands neatly in a 15 — a frequent need as these long-held Saddle Brook homes change hands or get refreshed.

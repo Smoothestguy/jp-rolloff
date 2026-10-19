@@ -1,4 +1,4 @@
-When a Laurel project only fills one room, you shouldn't have to pay for a container built for a whole house. The 10-yard roll-off is the smallest box we run, and it's the one Laurel homeowners reach for most when the job is a single garage, one bathroom, a weekend of yard work, or clearing out a relative's place. We're JP Roll-Off Service, a family-owned hauler, and Laurel is a straight shot up Route 1 for us. When you call (301) 252-3586, the family that runs JP Roll-Off picks up — no call center, no scripts, just a real answer about whether this size fits your job and your driveway.
+When a Laurel project only fills one room, you don't need a container built for a whole house. The 10-yard roll-off is the smallest box we run, and it's the one Laurel homeowners reach for most when the job is a single garage, one bathroom, a weekend of yard work, or clearing out a relative's place. We're JP Roll-Off Service, a family-owned hauler, and Laurel is a straight shot up Route 1 for us. When you call (301) 252-3586, the family that runs JP Roll-Off picks up with a real answer about whether this size fits your job and your driveway.
 
 ## What fits in a 10-yard dumpster
 
@@ -10,7 +10,7 @@ Our 10-yard is priced by material — construction debris is quoted separately f
 
 This is the **garage cleanout** size, plain and simple. If you're reclaiming a bay in a South Laurel split-level or a Russett townhome garage, three truckloads of capacity usually clears the shelving, the old bikes, the broken lawn gear, and the boxes you've been stepping around for years.
 
-It's also right-sized for a **bathroom remodel**. A single bath gut — tile, vanity, tub surround, old fixtures — rarely fills more than a small container, so renting a 20 or 30 just to demo one room leaves you paying for air. The 10-yard takes the demo debris without the oversize footprint.
+It's also right-sized for a **bathroom remodel**. A single bath gut — tile, vanity, tub surround, old fixtures — rarely fills more than a small container. The 10-yard takes the demo debris without the oversize footprint.
 
 Laurel's tree canopy and older yards keep us busy with **yard waste and tree work**, too. Brush, branches, hedge tear-outs, and storm cleanup load fast in a low container you can pitch debris straight into. Just keep an eye on the weight — wet wood and soil add up quickly, and we're happy to talk through it before we drop the box.
 

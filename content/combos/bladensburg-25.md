@@ -6,18 +6,18 @@ Bladensburg is a short run for us, so we know the Port Towns end of the county w
 
 The 25-yard measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material, so call for a quote — what you'll pay depends on what you're throwing away. Every 25-yard includes delivery, pickup on request, and a 14-day rental. Pickup is on request — you call to schedule it. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-It's the step up from our everyday residential containers. Where a 20-yard handles a kitchen-and-two-baths gut, the 25-yard is built for projects that generate debris on a larger or longer timeline — the kind where you'd otherwise be calling for a second smaller box halfway through. The taller, deeper box means real volume in a manageable footprint: at 18 feet of length plus clearance for the truck and an open rear door, it needs more straight room than the shorter sizes, and the 6-foot walls hold a lot. On a narrow Bladensburg lot that footprint is the deciding factor, so measure twice before booking, and let us look at the spot with you.
+It's the step up from our everyday residential containers. Where a 20-yard handles a kitchen-and-two-baths gut, the 25-yard is built for projects that generate debris on a larger or longer timeline. The taller, deeper box means real volume in a manageable footprint: at 18 feet of length plus clearance for the truck and an open rear door, it needs more straight room than the shorter sizes, and the 6-foot walls hold a lot. On a narrow Bladensburg lot that footprint is the deciding factor, so measure twice before booking, and let us look at the spot with you.
 
 ## Which Bladensburg jobs suit the 25-yard
 
 The bulk of Bladensburg's housing is mid-20th-century — ZIP 20710 carries a median build year around 1969, with a heavy share of 1950s and 1960s homes, plus the older Decatur Heights bungalow blocks platted back in 1914 and 1917. That aging stock is exactly what drives the bigger jobs this size is for:
 
-- **Home additions.** Adding a room or bumping out the back of a 1960s house generates framing offcuts, old siding, drywall, and demo debris over weeks. The 25-yard gives you the volume to keep one container on site through the build instead of swapping boxes.
-- **Whole-house remodels.** A full gut of one of these mid-century homes — kitchen, baths, flooring, and walls all coming out — fills the 25-yard's range without paying for a 30-yard you won't top off.
+- **Home additions.** Adding a room or bumping out the back of a 1960s house generates framing offcuts, old siding, drywall, and demo debris over weeks. The 25-yard gives you the volume to keep one container on site through the build.
+- **Whole-house remodels.** A full gut of one of these mid-century homes — kitchen, baths, flooring, and walls all coming out — fills the 25-yard's range.
 - **Large roofing tear-offs.** A bigger or multi-layer roof on an older Bladensburg home runs heavy, and shingle weight is quoted separately because weight matters.
 - **Commercial cleanouts.** Along the Annapolis Road (MD 450) commercial corridor, a storefront or office cleanout produces a lot of mixed debris in a hurry.
 
-If your project is smaller — a single bath, a one-room flooring job — we'll tell you straight that a 20 or even a 15-yard is the better call. The 25-yard earns its keep on the major work, not the quick stuff.
+If your project is smaller — a single bath, a one-room flooring job — we'll tell you straight that a 20 or even a 15-yard is the right size. The 25-yard earns its keep on the major work, not the quick stuff.
 
 ## Local logistics: placement, permits, and ground conditions
 
@@ -31,4 +31,4 @@ If your project is smaller — a single bath, a one-room flooring job — we'll 
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Bladensburg address, what you're building or clearing, and what your driveway surface is, and we'll confirm the 25-yard is the right size, flag any ground-condition concerns, and quote you on the spot. Reach us at **(301) 252-3586** and we'll get a container headed your way.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Bladensburg address, what you're building or clearing, and what your driveway surface is, and we'll confirm the 25-yard is the right size, flag any ground-condition concerns, and quote you on the spot. Reach us at **(301) 252-3586** and we'll get a container headed your way.

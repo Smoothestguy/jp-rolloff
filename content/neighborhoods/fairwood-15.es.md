@@ -14,7 +14,7 @@ Así que el de 15 encaja por dos motivos: se traga un proyecto contenido de una 
 
 Como Fairwood es una comunidad de mediados de los 2000 en lugar de uno de los conjuntos más antiguos de la era Levitt de Bowie, el inventario de casas todavía es relativamente joven —estas son casas de cocina gourmet, sótano completo, terraza y estilo Colonial Revival que ahora llegan a la edad en la que vence la primera ronda de actualizaciones y proyectos de acabado. Eso es exactamente para lo que está hecho un de 15 yardas: escombros de renovación más grandes de una parte de la casa a la vez.
 
-- **Remodelación de cocina.** Sacar los gabinetes, encimeras y pisos originales de mediados de los 2000 de una cocina gourmet de Fairwood —panel de yeso incluido— llena un de 15 yardas justo bien, sin pagar por espacio que no usarás.
+- **Remodelación de cocina.** Sacar los gabinetes, encimeras y pisos originales de mediados de los 2000 de una cocina gourmet de Fairwood —panel de yeso incluido— llena un de 15 yardas justo bien.
 - **Remoción de techo.** Una remoción de una sola capa de asfalto sobre uno de estos contornos de techo contemporáneos cabe cómodamente en este tamaño.
 - **Demolición de dos baños.** Sacar azulejo, lavabos, tinas y contrapiso de un par de baños es un trabajo clásico de 15 yardas en una casa en su primera renovación seria.
 - **Limpieza de sótano.** Este es el motivo característico de Fairwood. Casi todas las casas independientes aquí tienen un sótano completo tipo walk-out o estándar, y terminar o despejar uno —alfombra vieja, estructura, panel de yeso, almacenamiento acumulado— cabe perfectamente en un de 15.

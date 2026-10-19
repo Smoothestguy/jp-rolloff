@@ -6,7 +6,7 @@ Somos JP Roll-Off Service, un transportista que es una empresa familiar, y Woodm
 
 El de 15 yardas mide 16 pies de largo por 8 pies de ancho por 4 pies de alto y carga unas siete cargas de camioneta de escombros. Una renta en Woodmore **incluye entrega y un periodo de renta de 14 días, con precio según el material que entra — así que llámanos para una cotización** — la recogida es a solicitud, así que llama para programarla. El precio es por material y no fijo. Los días adicionales están disponibles por un cargo diario, y los materiales densos o pesados como concreto, tierra, ladrillo y tejas se cotizan por separado porque el peso importa.
 
-Le decimos a este el tamaño "renovación de un cuarto", y es el tamaño intermedio — más grande que una limpieza rápida de 10 yardas, pero aún lo bastante corto y bajo como para quedar amigable con el parqueo en la mayoría de las casas. En los lotes de un acre de Woodmore, el espacio del parqueo rara vez es la limitante; estas son parqueos amplios y profundos que fácilmente pueden alojar un 15 en tu propia propiedad en vez de la calle. La razón por la que aun así elegimos el 15 en lugar de un contenedor más grande en estos lotes amplios es el trabajo, no el lote. Para un proyecto único y contenido — una cocina, una línea de techo, un par de baños, un sótano — el 15 se traga los escombros sin que pagues por espacio vacío, y su huella modesta de 16 pies también mantiene manejable la huella del camión una vez que pasa el portón y llega a tu propiedad.
+Le decimos a este el tamaño "renovación de un cuarto", y es el tamaño intermedio — más grande que una limpieza rápida de 10 yardas, pero aún lo bastante corto y bajo como para quedar amigable con el parqueo en la mayoría de las casas. En los lotes de un acre de Woodmore, el espacio del parqueo rara vez es la limitante; estas son parqueos amplios y profundos que fácilmente pueden alojar un 15 en tu propia propiedad en vez de la calle. La razón por la que aun así elegimos el 15 en lugar de un contenedor más grande en estos lotes amplios es el trabajo, no el lote. Para un proyecto único y contenido — una cocina, una línea de techo, un par de baños, un sótano — el 15 se traga los escombros, y su huella modesta de 16 pies también mantiene manejable la huella del camión una vez que pasa el portón y llega a tu propiedad.
 
 Si estás remodelando a fondo una propiedad entera de una vez o despejando un cambio total, quizá quieras subir a un 20 o más grande. Para un cuarto o sistema definido a la vez, el 15 es el tamaño que más entregamos en Woodmore.
 
@@ -14,12 +14,12 @@ Si estás remodelando a fondo una propiedad entera de una vez o despejando un ca
 
 Woodmore es una de las comunidades más prósperas del condado, y en este nivel de precios el trabajo tiende a ser de renovación y refrescamiento de propiedades en vez de construcción nueva. Eso es exactamente para lo que está hecho un 15 yardas — escombros más grandes de una parte de la casa a la vez.
 
-- **Remodelación de cocina.** Sacar gabinetes, encimeras y pisos de una cocina de Woodmore — tablaroca incluida — llena un 15 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Remodelación de cocina.** Sacar gabinetes, encimeras y pisos de una cocina de Woodmore — tablaroca incluida — llena un 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de asfalto de una sola capa sobre uno de estos grandes Colonials de ladrillo cabe cómodamente en este tamaño.
 - **Remodelación a fondo de dos baños.** Sacar azulejo, tocadores, tinas y contrapiso de un par de baños es un trabajo clásico de 15 yardas en una casa de propiedad que recibe su primer refrescamiento serio.
 - **Limpieza de sótano.** Despejar un sótano terminado o un nivel de almacenamiento acumulado por mucho tiempo en una casa de 5,000 pies cuadrados — alfombra vieja, armazón, tablaroca, muebles — cabe bien en un 15.
 
-Si no estás seguro de si tu proyecto es un 15 o un 20, dinos el cuarto y el alcance. Hemos acarreado suficientes cargas de remodelación y limpieza por todo Bowie como para orientarte bien antes de que te comprometas, para que no te quedes a mitad del proyecto con un contenedor demasiado pequeño ni pagando por uno demasiado grande.
+Si no estás seguro de si tu proyecto es un 15 o un 20, dinos el cuarto y el alcance. Hemos acarreado suficientes cargas de remodelación y limpieza por todo Bowie como para orientarte bien antes de que te comprometas.
 
 ## El acceso por el portón es la verdadera pregunta logística de Woodmore
 

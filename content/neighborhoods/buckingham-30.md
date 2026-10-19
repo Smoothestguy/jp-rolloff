@@ -1,4 +1,4 @@
-When a job in Buckingham is big enough that a smaller bin would just mean a second haul, the 30-yard roll-off is the box you want sitting in the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Buckingham — the "B section" up at the north end of Belair at Bowie, by Whitemarsh Park — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, so most addresses are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day drop.
+When a job in Buckingham is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want sitting in the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Buckingham — the "B section" up at the north end of Belair at Bowie, by Whitemarsh Park — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, so most addresses are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day drop.
 
 ## What the 30-yard holds
 
@@ -10,12 +10,12 @@ One honest word on weight. The 30-yard's volume fills up fastest with bulky, lig
 
 Buckingham is one of the original sections of the Levitt-built Belair at Bowie development, put up in overlapping stages roughly between 1960 and 1964 alongside Somerset and Kenilworth. That makes it some of the oldest housing stock in Bowie — homes now 60-plus years old, sold back then in a handful of Levitt models (the Cape Cod, the Rancher, the three- and four-bedroom Colonials, and the Country Clubber). After six decades, those original builds are dated by today's standards, and Buckingham has become a neighborhood of major renovations and gut jobs. That is the work the 30-yard is made for:
 
-- **Full demolition.** Gutting a Levitt home down to the studs — pulling the original kitchen, taking out interior walls, clearing a finished basement, or removing a long-ago addition — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** Gutting a Levitt home down to the studs — pulling the original kitchen, taking out interior walls, clearing a finished basement, or removing a long-ago addition — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** Contractor tear-outs and tenant turnovers throw off a continuous stream of fixtures, flooring, ceiling material, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** Whole-house clear-outs, estate cleanups, and decades of accumulated material in a long-held family home pile up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once — old appliances, carpet, mattresses, and tenant debris together — is exactly the volume the 30-yard was built to handle.
 
-For a single-room remodel or a routine garage cleanout in Buckingham, a smaller container is almost always the better fit. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For a single-room remodel or a routine garage cleanout in Buckingham, a smaller container is almost always the better fit. The 30-yard shines when the job calls for that much capacity.
 
 ## Placement on Buckingham's driveways
 
@@ -27,6 +27,6 @@ A 30-yard does ask for a longer, clearer run-up than the smaller sizes — it is
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Buckingham project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, and exactly how we will set it on your driveway off one of the B streets.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Buckingham project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, and exactly how we will set it on your driveway off one of the B streets.
 
-If you have a big job in Buckingham and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Buckingham, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.

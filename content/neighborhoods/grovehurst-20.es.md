@@ -1,6 +1,6 @@
 Grovehurst es un pequeño enclave apartado de poco más de 100 casas del lado de Mitchellville en Bowie — un rincón de los años noventa de colonias de cuatro y cinco habitaciones que se siente a un mundo de distancia de las densas secciones Levitt de lotes estrechos que la mayoría imagina cuando piensa en esta ciudad. Las casas de aquí se levantaron principalmente a mediados de los años noventa en estilos Colonial Revival y "New Traditional", acabadas en ladrillo y vinil, y se ubican en generosos lotes de un cuarto a media acre que dan al bosque de árboles de madera dura. Ese entorno es exactamente por qué el roll-off de 20 yardas es la talla que la mayoría de los proyectos en Grovehurst terminan necesitando. Es el contenedor que maneja una renovación real o una limpieza completa en una casa grande, y casi siempre cabe en los parqueos privados amplios con las que se construyeron estas casas.
 
-Somos JP Roll-Off Service, una empresa familiar, y Grovehurst nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, llegas a la familia que es dueña de los camiones — no un centro de llamadas, no un despachador leyendo un guion.
+Somos JP Roll-Off Service, una empresa familiar, y Grovehurst nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, llegas a la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,12 +14,12 @@ Las casas de Grovehurst son grandes. Estas son típicamente colonias de cuatro a
 
 Aquí están los trabajos que surgen una y otra vez en estas cuadras:
 
-- **Limpiezas de casa completa.** Este es el papel insignia del de 20 yardas. Vaciar una de estas grandes colonias entre dueños, o tras años de acumulación en una casa de cuatro o cinco habitaciones con sótano completo y garaje adosado, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás. Muebles, cajas, alfombra vieja y basura del hogar van todos en un solo contenedor.
+- **Limpiezas de casa completa.** Este es el papel insignia del de 20 yardas. Vaciar una de estas grandes colonias entre dueños, o tras años de acumulación en una casa de cuatro o cinco habitaciones con sótano completo y garaje adosado, llena un de 20 yardas más o menos justo. Muebles, cajas, alfombra vieja y basura del hogar van todos en un solo contenedor.
 - **Remodelaciones de varias habitaciones.** Modernizar una casa de mediados de los años noventa usualmente significa atacar la cocina y uno o dos baños de una sola vez. La tablaroca, el azulejo, los gabinetes y los escombros de molduras de un vaciado de varias habitaciones en una colonial de 2,400 a 4,200 pies cuadrados son exactamente el volumen que un de 20 fue hecho para contener.
 - **Limpiezas de patrimonio.** Grovehurst ha conservado a muchas de las mismas familias desde que las casas eran nuevas en los años noventa. Cuando una de esas casas de mucho tiempo cambia de manos, el de 20 yardas maneja un vaciado completo en una sola entrega.
 - **Remociones de techo de tamaño mediano.** Una remoción de asfalto de una sola capa en uno de estos techos coloniales cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde. Los exteriores de ladrillo y vinil y la copa de árboles madura del vecindario también impulsan un flujo constante de proyectos de revestimiento, terraza, solárium y techo.
 
-Si tu proyecto es más pequeño — un solo baño, la purga de un clóset, unas cuantas habitaciones de piso — un de 15 yardas puede servirte mejor y ahorrarte un poco. Si estás combinando una renovación de vaciado con una limpieza de sótano y un techo, conversaremos si un de 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos bien. Preferimos darte la talla correcta que venderte de más.
+Si tu proyecto es más pequeño — un solo baño, la purga de un clóset, unas cuantas habitaciones de piso — un de 15 yardas puede servirte mejor. Si estás combinando una renovación de vaciado con una limpieza de sótano y un techo, conversaremos si un de 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos bien. Preferimos darte la talla correcta que venderte de más.
 
 ## Colocación, permisos y la parte fácil de Grovehurst
 

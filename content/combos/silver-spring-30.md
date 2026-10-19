@@ -1,6 +1,6 @@
-When someone in Silver Spring calls us for one of the biggest containers we run, it is almost never for a quick weekend cleanout — it is because the job is genuinely large and a smaller bin would just mean ordering a second haul. The 30-yard roll-off is our commercial and demolition size, the one you reach for when moving everything in a single drop is the entire point. Silver Spring makes that an interesting size to place, though, because this is not a town of big lots and long driveways. The near-in neighborhoods — Downtown, Four Corners, Forest Glen, Woodside, Kemp Mill, and out toward the Wheaton border — are dense, pre-1960 subdivisions with narrow streets and short driveways, so a 30-yard's footprint is the first thing we work out with you before it ever rolls out.
+When someone in Silver Spring calls us for one of the biggest containers we run, it is almost never for a quick weekend cleanout — it is because the job is genuinely large. The 30-yard roll-off is our commercial and demolition size, the one you reach for when moving everything in a single drop is the entire point. Silver Spring makes that an interesting size to place, though, because this is not a town of big lots and long driveways. The near-in neighborhoods — Downtown, Four Corners, Forest Glen, Woodside, Kemp Mill, and out toward the Wheaton border — are dense, pre-1960 subdivisions with narrow streets and short driveways, so a 30-yard's footprint is the first thing we work out with you before it ever rolls out.
 
-We are JP Roll-Off Service, a family-owned hauler, and when you call you reach the family that runs JP Roll-Off directly — the same people who run the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and when you call you reach the family that runs JP Roll-Off directly — the same people who run the trucks.
 
 ## What fits in a 30-yard dumpster
 
@@ -10,12 +10,12 @@ Those extra two feet of wall height over the 20-yard, stretched across 22 feet o
 
 ## Which Silver Spring jobs suit the 30-yard
 
-The 30-yard earns its keep when the volume is genuinely large and a second haul would cost more in time and money than one bigger container. The jobs we drop it for most around Silver Spring:
+The 30-yard earns its keep when the volume is genuinely large. The jobs we drop it for most around Silver Spring:
 
 - **Full demolition.** Taking a structure down to the slab — a detached garage, an outbuilding, a fully gutted house — produces debris by the truckload. The 30-yard's fourteen-load capacity is sized for exactly that, where smaller bins fill before you have made a dent. Silver Spring's older housing stock feeds this work: Woodside Park, platted in 1922 and built up through the 1950s, is one of the county's best-preserved early-20th-century neighborhoods, and homes of that vintage often drive whole-house remodels and teardown-and-rebuild projects.
 - **Commercial site work.** Downtown Silver Spring's modern core was redeveloped in phases from 2000 through 2013 around Ellsworth Drive, and it is dense with mid- and high-rise mixed-use buildings. Dumpster work down there leans commercial and contractor — tenant fit-outs and build-out debris with tight street access rather than open driveways — which is classic 30-yard territory.
 - **Bulk waste hauls.** When a job means clearing a large volume of mixed debris in one shot — a full property clear-off, a large-scale junk removal — the 30-yard takes it in a single container instead of a string of smaller pickups.
-- **Multi-family cleanouts.** Turning over an apartment building or clearing several units at once generates far more than a single-family job. With downtown's dense residential and mixed-use buildings, a multi-unit cleanout is the kind of bulk work the 30-yard handles without the back-and-forth of swapping bins.
+- **Multi-family cleanouts.** Turning over an apartment building or clearing several units at once generates far more than a single-family job. With downtown's dense residential and mixed-use buildings, a multi-unit cleanout is the kind of bulk work the 30-yard handles.
 
 If your project is a more typical Silver Spring remodel — a Four Corners basement finish, a Kemp Mill kitchen or bath, a roof tear-off — a smaller bin usually fits the volume better and parks more easily on a short driveway. The 30-yard comes in when a job goes all the way: a whole-structure teardown, a commercial build-out, or a full-property cleanout where everything goes at once. If you are not sure your job is big enough to need this size, we will tell you straight rather than rent you more bin than you will fill.
 
@@ -31,4 +31,4 @@ If your project is a more typical Silver Spring remodel — a Four Corners basem
 
 ## Talk to the family that runs the trucks
 
-When you call JP Roll-Off, you reach the people who actually own and operate the company — the same family that loads the trucks and answers the phone, no call center in between. Tell us your Silver Spring address and what you are tackling, whether it is a full teardown in Woodside, a commercial build-out downtown, or a multi-unit cleanout near the Wheaton border, and we will confirm the 30-yard is the right size, check the placement, and quote you on the spot. Call **(301) 252-3586** and we will get a container headed your way.
+When you call JP Roll-Off, you reach the people who actually own and operate the company — the same family that loads the trucks and answers the phone. Tell us your Silver Spring address and what you are tackling, whether it is a full teardown in Woodside, a commercial build-out downtown, or a multi-unit cleanout near the Wheaton border, and we will confirm the 30-yard is the right size, check the placement, and quote you on the spot. Call **(301) 252-3586** and we will get a container headed your way.

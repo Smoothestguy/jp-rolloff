@@ -14,7 +14,7 @@ So the 15 fits on two counts: it swallows a contained, one-room project in a Fai
 
 Because Fairwood is a mid-2000s community rather than one of Bowie's older Levitt-era tracts, the housing stock is still relatively young — these are gourmet-kitchen, full-basement, deck-and-Colonial-Revival homes now hitting the age where the first round of updates and finishing projects comes due. That is exactly what a 15-yard is built for: larger renovation debris from one part of the house at a time.
 
-- **Kitchen remodel.** Tearing out the original mid-2000s cabinets, counters, and flooring from a Fairwood gourmet kitchen — drywall and all — fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original mid-2000s cabinets, counters, and flooring from a Fairwood gourmet kitchen — drywall and all — fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over one of these contemporary rooflines sits comfortably in this size.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms is a classic 15-yard job on a home in its first serious refresh.
 - **Basement cleanout.** This is the signature Fairwood driver. Nearly every detached home here has a full walk-out or standard basement, and finishing or clearing one — old carpet, framing, drywall, accumulated storage — lands neatly in a 15.

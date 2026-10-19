@@ -1,6 +1,6 @@
 College Park es una ciudad construida alrededor de la University of Maryland, y ese solo hecho moldea casi todo sobre la vida de un contenedor aquí. El campus está en el corazón del pueblo, el corredor de la Route 1 que pasa a su lado está en medio de una ola de reurbanización de varios miles de millones de dólares, y los vecindarios que rodean a ambos — Old Town, Berwyn, Hollywood, Calvert Hills — están llenos de casas viejas en lotes estrechos en su segunda, tercera o cuarta ronda de renovación. Para el propietario que vacía una casa entera, demuele unas cuantas habitaciones, liquida un patrimonio o remueve un techo cansado, el roll-off de 20 yardas casi siempre es el tamaño que le queda al trabajo. Es uno de los tamaños más versátiles que dejamos en College Park.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo, y la mayoría de las direcciones de College Park nos queda a un viaje rápido por la Route 1. Cuando llamas, te comunicas con la familia que es dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de acarreo, y la mayoría de las direcciones de College Park nos queda a un viaje rápido por la Route 1. Cuando llamas, te comunicas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -12,7 +12,7 @@ Las paredes de cuatro pies son la parte que la gente subestima. Son lo bastante 
 
 Este es el tamaño que la gente busca cuando el trabajo es de verdad pero todavía está contenido a una sola casa. En College Park, un puñado de trabajos aparecen una y otra vez:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. El parque de viviendas de College Park tiende a ser antiguo y variado — la mayoría de las casas se construyeron entre aproximadamente 1940 y 1969, con Old Town y Berwyn albergando casas de más de un siglo — y vaciar una de esas casas entre dueños, o tras años de acumulación, llena un 20 yardas casi exacto sin pagar por un espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. El parque de viviendas de College Park tiende a ser antiguo y variado — la mayoría de las casas se construyeron entre aproximadamente 1940 y 1969, con Old Town y Berwyn albergando casas de más de un siglo — y vaciar una de esas casas entre dueños, o tras años de acumulación, llena un 20 yardas casi exacto.
 - **Remodelaciones de varias habitaciones.** La demolición de una cocina y dos baños, o una serie de habitaciones a las que les ponen piso y tablaroca nuevos, es el trabajo clásico de 20 yardas en estas casas de marco anteriores a la Segunda Guerra Mundial, Cape Cods de mediados de siglo, ranchos y split-levels que van en su segunda o tercera renovación.
 - **Limpiezas de patrimonio.** Cuando una casa familiar de toda la vida en el distrito histórico de Old Town — casi 300 edificios que van desde Victorianos y Queen Annes de principios de los 1900 hasta Colonial Revivals y bungalós Arts & Crafts — cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño mediano.** La remoción de un techo típico de una sola familia cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

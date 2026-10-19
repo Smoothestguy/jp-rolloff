@@ -1,6 +1,6 @@
 Saddle Brook is a different kind of Bowie neighborhood, and that shows up the moment you start a project here. While much of Bowie is built on Levitt-era ramblers and split-levels, Saddlebrook is a late-1990s-to-early-2000s subdivision of larger custom colonials — full-size homes that ran roughly 2,228 to 4,462 square feet when they were built between about 1997 and 2001, most with three to six bedrooms and full basements. The adjacent Saddlebrook West section, built a little later (around 2001 to 2004), pushed even bigger, with New Traditional homes ranging up to about 5,108 square feet behind their brick fronts and Colonial Revival details. When a house like that gets cleaned out or renovated, the debris adds up fast — and the 20-yard roll-off is the size most of those jobs settle on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Saddle Brook is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center, and not a national broker. The family that runs JP Roll-Off answers the phone.
+We are JP Roll-Off Service, a family-owned hauler, and Saddle Brook is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks. The family that runs JP Roll-Off answers the phone.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Here is the thing about these homes: they are big, but a single one of them is u
 
 The jobs we see most often in Saddle Brook:
 
-- **Whole-house cleanouts.** This is the 20-yard's signature role. When a Saddlebrook colonial turns over, clearing the main floor, the bedrooms, and that full basement fills a 20-yard about right — enough room for the volume these larger homes generate, without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's signature role. When a Saddlebrook colonial turns over, clearing the main floor, the bedrooms, and that full basement fills a 20-yard about right — enough room for the volume these larger homes generate.
 - **Multi-room remodels.** A kitchen-and-baths refresh, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job. These homes are now 20-plus years old, old enough that original kitchens, baths, and finishes are reaching the age where owners want them updated. Tearing those out across several rooms generates exactly the debris a 20 was built for.
 - **Estate cleanouts.** When one of these family homes changes hands, the 20-yard handles furniture, boxes, and a basement's worth of accumulation in a single container — which matters when the house has the square footage Saddlebrook homes carry.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on a home this size fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly. On the very largest Saddlebrook West roofs we may talk through a 30, but the 20 covers the majority.

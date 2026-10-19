@@ -1,12 +1,12 @@
 Overbrook is one of the "O sections" of the Belair at Bowie development — the big Levitt and Sons community built on the old Belair Estate up in the northeast corner of the city. It was one of the last detached single-family sections to go up, realized between roughly 1964 and 1968 alongside neighbors like Meadowbrook, Rockledge, Whitehall, and Yorktown. Locals know it by its street names: following Levitt's alliterative naming habit, every street in the section starts with the letter O — Overbrook Lane and the rest — which is exactly why it gets called the "O section." Those houses are now 55 to 60 years old, and that age is the whole story when a 25-yard roll-off heads this way. It is almost always rolling toward something major: an addition, a whole-house gut, a big roof tear-off, or a sizable cleanout in one of these original Levitt homes.
 
-We are JP Roll-Off Service, a family-owned hauler, and Overbrook is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's older Levitt sections to know how the big jobs on these tree-shaded streets actually play out.
+We are JP Roll-Off Service, a family-owned hauler, and Overbrook is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's older Levitt sections to know how the big jobs on these tree-shaded streets actually play out.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Overbrook a 25-yard is **priced by material for construction debris, so call for a quote (other materials priced separately)**, and every rental includes delivery, pickup on request, and a 14-day rental. Heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, and additional days are available for a daily charge. Pickup is on request, so just call to schedule the haul.
 
-The step up from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a large roof, or a full commercial cleanout. The walls stand a full six feet, so the box holds meaningfully more behind them than the mid-size containers give you; on a tall load it is worth keeping a wheelbarrow ramp or the rear door handy to make loading easier.
+The step up from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full commercial cleanout. The walls stand a full six feet, so the box holds meaningfully more behind them than the mid-size containers give you; on a tall load it is worth keeping a wheelbarrow ramp or the rear door handy to make loading easier.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint — and on Overbrook's narrow residential streets, that footprint matters. The good news is that almost every job here stages on the home's own driveway rather than the roadway, which keeps the long box off the tight pavement entirely. Still, it is worth confirming the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 Overbrook's housing stock is the story here. This is a small, mature section — roughly seven blocks of 1960s Levitt single-family homes: Cape Cods, split-levels, and brick ranch-style houses set along narrow streets under moderate tree cover, on the kind of established lots typical of an older Levitt build. After 55 to 60 years, original-owner homes here are reaching the age that drives the biggest projects, and those are exactly the jobs the 25-yard is built for:
 
-- **Home additions.** Bumping out a brick rancher or building onto a split-level throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a mid-project swap.
+- **Home additions.** Bumping out a brick rancher or building onto a split-level throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** A full gut of an original Levitt home — kitchen, baths, flooring, and drywall all coming out at once — is a textbook 25-yard job. When a mid-1960s house gets modernized down to the studs, the debris stacks up fast, and one large container beats two trips.
 - **Large roofing tear-offs.** Six decades in, original roofs reach the end of the line. Bigger or multi-layer tear-offs run heavy, so plan for shingle weight — heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial cleanouts.** When a larger property or a business clearout near the section throws off material in bulk, the 25-yard handles it in one go.
 
-If your Overbrook project is on the smaller side — a single-room redo, a bathroom refresh, a basement or garage cleanout, an estate clearout of a parent's original-owner home — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Overbrook project is on the smaller side — a single-room redo, a bathroom refresh, a basement or garage cleanout, an estate clearout of a parent's original-owner home — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -33,4 +33,4 @@ If your Overbrook project is on the smaller side — a single-room redo, a bathr
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Overbrook address and what you are tackling — an addition on one of the O-named streets, a whole-house gut of an original Levitt home, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Overbrook address and what you are tackling — an addition on one of the O-named streets, a whole-house gut of an original Levitt home, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

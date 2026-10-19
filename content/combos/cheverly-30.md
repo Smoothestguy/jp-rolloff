@@ -1,4 +1,4 @@
-When a Cheverly project means tearing a house down to the studs, clearing out a property top to bottom, or hauling off the heavy bulk of a commercial job, the 30-yard roll-off is the size that keeps you from paying for a second haul. It is one of the largest containers we run, and on the big jobs it usually works out more affordable and faster than filling two smaller bins. We are JP Roll-Off Service, a family-owned hauler, and Cheverly is a quick run for our trucks. When you call, the family that runs JP Roll-Off picks up the phone, not a call center.
+When a Cheverly project means tearing a house down to the studs, clearing out a property top to bottom, or hauling off the heavy bulk of a commercial job, the 30-yard roll-off is the size for the job. It is one of the largest containers we run. We are JP Roll-Off Service, a family-owned hauler, and Cheverly is a quick run for our trucks. When you call, the family that runs JP Roll-Off picks up the phone.
 
 ## What fits in a 30-yard dumpster
 
@@ -12,12 +12,12 @@ One thing worth knowing up front: a 30-yard box is long, and the truck needs a c
 
 Cheverly's housing stock is dominated by detached single-family homes, much of it built between 1921 and the 1960s, mixing century-old kit houses with Cape Cods, Colonial Revivals, ramblers, and mid-century ranch and split-level homes. Most single-room remodels in these houses fit a smaller bin, but the jobs that call for a 30-yard are the heavy ones, and an older town like this produces plenty of them:
 
-- **Full demolition.** Taking a house, garage, or large addition down to the slab generates a tremendous volume of mixed debris. The 30-yard absorbs framing, sheathing, roofing, and interior materials without forcing you to stage piles and wait on a swap.
+- **Full demolition.** Taking a house, garage, or large addition down to the slab generates a tremendous volume of mixed debris. The 30-yard absorbs framing, sheathing, roofing, and interior materials.
 - **Whole-house gut or estate cleanout.** When an entire home is being emptied or stripped to the studs, a single 30-yard often does in one drop what would take several rounds with a 10- or 15-yard. Cheverly's many longtime, multi-decade family homes are exactly the kind of property that fills a big box quickly.
 - **Commercial and institutional site work.** Cheverly mixes residential streets with light-commercial and institutional properties, and large local sites such as the former hospital campus on Hospital Drive are the kind of context that drives commercial cleanout and demolition debris. For a contractor or property manager, the 30-yard is the workhorse on these jobs.
 - **Bulk waste and multi-family cleanouts.** Clearing out a multi-unit property, a large rental turnover, or a property loaded with years of accumulated bulk is where the capacity pays off. Fourteen truckloads of furniture, fixtures, and general debris go into one container.
 
-If your job is a single bathroom, one room, or a tight kit-house renovation dealing with plaster and lath, a 15- or 20-yard is usually the smarter fit. The 30-yard earns its keep when a smaller bin would mean a second trip.
+If your job is a single bathroom, one room, or a tight kit-house renovation dealing with plaster and lath, a 15- or 20-yard is usually the better fit. The 30-yard earns its keep on the biggest jobs.
 
 ## Local logistics, permits, and drive time
 

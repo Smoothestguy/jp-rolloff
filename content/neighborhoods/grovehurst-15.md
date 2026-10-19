@@ -14,7 +14,7 @@ So the 15 fits on two counts: it swallows a contained, one-room project in a 199
 
 Because the housing stock here dates to the 1990s, the work that comes up is mid-life modernization and exterior upkeep on brick-and-vinyl Colonials — not new-build debris. The HOA's architectural standards and the mature canopy at the back of these lots push a lot of projects toward roofs, decks, siding, and contained interior remodels. A 15-yard is sized right for the jobs that hit one part of one of these homes at a time:
 
-- **Kitchen remodel.** Tearing out original 1990s cabinets, counters, flooring, and a wall of dated drywall from a Grovehurst kitchen fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out original 1990s cabinets, counters, flooring, and a wall of dated drywall from a Grovehurst kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over a typical Colonial roof sits comfortably in this size. On the larger models or a heavier multi-layer roof, call us first and we will talk through whether you want the 15 or a step up.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms in a four-to-five-bedroom Colonial is a classic 15-yard job on a home now in its first real round of updates.
 - **Basement cleanout.** Clearing a finished or storage basement of old carpet, paneling, and decades of accumulation lands neatly in a 15 — a common need as these original-owner homes change hands or get refreshed.

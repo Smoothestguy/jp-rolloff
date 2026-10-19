@@ -1,4 +1,4 @@
-When a Silver Spring project only touches one room or one corner of the yard, you shouldn't have to rent a container built for a whole-house gut. The 10-yard roll-off is the smallest box we run, and it's the one Silver Spring homeowners reach for most when the job is a single garage, one bathroom, a weekend of tree and brush work, or clearing out a relative's place. We're JP Roll-Off Service, a family-owned hauler, and Silver Spring is a direct run for us across the top of the Beltway. When you call (301) 252-3586, the family that runs JP Roll-Off picks up — no call center, no scripts, just a real answer about whether this size fits your job and, just as importantly, your driveway.
+When a Silver Spring project only touches one room or one corner of the yard, you shouldn't have to rent a container built for a whole-house gut. The 10-yard roll-off is the smallest box we run, and it's the one Silver Spring homeowners reach for most when the job is a single garage, one bathroom, a weekend of tree and brush work, or clearing out a relative's place. We're JP Roll-Off Service, a family-owned hauler, and Silver Spring is a direct run for us across the top of the Beltway. When you call (301) 252-3586, the family that runs JP Roll-Off picks up with a real answer about whether this size fits your job and, just as importantly, your driveway.
 
 ## What fits in a 10-yard dumpster
 
@@ -10,7 +10,7 @@ Our 10-yard is priced by material rather than one number for every load, so call
 
 This is the **garage cleanout** size, plain and simple. If you're reclaiming a bay in a Four Corners Cape Cod or a Woodside colonial, three truckloads of capacity usually clears the shelving, the old bikes, the broken lawn gear, and the boxes you've been stepping around for years.
 
-It's also right-sized for a **bathroom remodel**. A single bath gut — tile, vanity, tub surround, old fixtures — rarely fills more than a small container, so renting a 20 or 30 just to demo one room leaves you paying for air. The 10-yard takes the demo debris without the oversize footprint, which matters on the narrow lots common across the near-in neighborhoods.
+It's also right-sized for a **bathroom remodel**. A single bath gut — tile, vanity, tub surround, old fixtures — rarely fills more than a small container. The 10-yard takes the demo debris without the oversize footprint, which matters on the narrow lots common across the near-in neighborhoods.
 
 Silver Spring's older yards and the tree canopy along the Sligo Creek stream valley keep us busy with **yard waste and tree work**, too. Brush, branches, hedge tear-outs, and storm cleanup load fast into a low container you can pitch debris straight into. Just keep an eye on the weight — wet wood and soil add up quickly, and we're happy to talk that through before we drop the box.
 

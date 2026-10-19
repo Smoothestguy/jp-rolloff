@@ -1,4 +1,4 @@
-Collington Manor sits on the eastern side of Bowie, near Jones Bridge Road and Lottsford Road in Prince George's County's 20721 ZIP — a leafy, green-heavy corner of the city anchored by the wooded Collington retirement campus off Lottsford. We're JP Roll-Off Service, a family-owned hauler, and the 10-yard dumpster is the container we bring here when the job is focused on a single room, a single bath, or one corner of the lot. It's the smallest can we run, and on a Collington Manor driveway it's almost always the right fit for a one-area project. When you call, you get the family that runs JP Roll-Off — not a call center.
+Collington Manor sits on the eastern side of Bowie, near Jones Bridge Road and Lottsford Road in Prince George's County's 20721 ZIP — a leafy, green-heavy corner of the city anchored by the wooded Collington retirement campus off Lottsford. We're JP Roll-Off Service, a family-owned hauler, and the 10-yard dumpster is the container we bring here when the job is focused on a single room, a single bath, or one corner of the lot. It's the smallest can we run, and on a Collington Manor driveway it's almost always the right fit for a one-area project. When you call, you get the family that runs JP Roll-Off.
 
 ## Why the 10-yard fits Collington Manor homes
 
@@ -8,14 +8,14 @@ What makes Collington Manor unusual for Bowie is the lots. Listings in and aroun
 
 ## The right jobs for a 10-yard here
 
-We call the 10-yard the "garage cleanout" size for good reason: it's the smallest footprint we offer, so you handle a one-area job without paying for cubic yards you'll never fill. On Collington Manor's 1990s-and-early-2000s homes, the projects that fit it cleanly tend to be these:
+We call the 10-yard the "garage cleanout" size for good reason: it's the smallest footprint we offer, so you handle a one-area job. On Collington Manor's 1990s-and-early-2000s homes, the projects that fit it cleanly tend to be these:
 
 - **Garage cleanout.** Two or three decades of accumulation in a detached-home garage empties neatly into one 10-yard. It's the classic use here, and the compact can sits in a single driveway spot without blocking the rest of your drive.
 - **Bathroom remodel.** Pulling one of these original-era baths — tile, vanity, tub, subfloor — throws off heavy debris but not high volume. That's exactly where the low 4-foot walls earn their keep, since you're loading dense material you don't want to lift over a tall wall — just mention the heavy material when you call, since it is quoted separately.
 - **Yard waste and trees.** This is a green, tree-heavy corridor near the wooded Collington campus, and the large Collington Manor lots come with mature plantings, overgrown beds and limbs. Reclaiming a side or back yard fills a 10-yard quickly.
 - **Estate downsize.** When a long-held home here changes hands and needs clearing room by room, the 10-yard moves the job along at a respectful, manageable pace without parking an oversized can on the drive for weeks.
 
-A quick honest note specific to this section. Because Collington Manor's homes are reaching the 25-to-35-year mark, plenty of owners are planning bigger jobs — a full basement finish, a kitchen-and-bath gut, a roof tear-off, or whole-house siding and deck replacement. Those throw off far more drywall, cabinetry, carpet and shingle debris than a 10-yard holds, and you'll fill it fast. If that's your project, tell us on the phone and we'll steer you to a larger size. The 10-yard is the no-waste choice when the work stays in one room or one corner of the lot.
+A quick honest note specific to this section. Because Collington Manor's homes are reaching the 25-to-35-year mark, plenty of owners are planning bigger jobs — a full basement finish, a kitchen-and-bath gut, a roof tear-off, or whole-house siding and deck replacement. Those throw off far more drywall, cabinetry, carpet and shingle debris than a 10-yard holds, and you'll fill it fast. If that's your project, tell us on the phone and we'll steer you to a larger size. The 10-yard is the right-sized choice when the work stays in one room or one corner of the lot.
 
 ## Staging it on your driveway — and the Bowie permit rule
 
@@ -31,6 +31,6 @@ Being family-owned means the person who answers the phone is the same person mak
 
 ## Get a 10-yard on your Collington Manor driveway
 
-Whether it's a garage that's been filling for two decades, an original bathroom finally getting its remodel, a stretch of overgrown beds and limbs on a large eastern-Bowie lot, or an estate cleanout that needs to move at a respectful pace, the 10-yard dumpster is the no-waste choice for a one-area job in Collington Manor. Construction debris in a 10-yard is priced by material, with other materials priced separately, so call for a quote; delivery, pickup, and a 14-day rental are included. Dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, extra days are available for a daily charge, and pickup is scheduled on request.
+Whether it's a garage that's been filling for two decades, an original bathroom finally getting its remodel, a stretch of overgrown beds and limbs on a large eastern-Bowie lot, or an estate cleanout that needs to move at a respectful pace, the 10-yard dumpster is the right-sized choice for a one-area job in Collington Manor. Construction debris in a 10-yard is priced by material, with other materials priced separately, so call for a quote; delivery, pickup, and a 14-day rental are included. Dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, extra days are available for a daily charge, and pickup is scheduled on request.
 
 Call the family at **(301) 252-3586** and we'll get you scheduled — next-day when you order by 12 PM, and same-day may be available. You'll talk to the family that runs JP Roll-Off, get honest answers about sizing and HOA staging, and have your dumpster set right there on your own Collington Manor driveway.

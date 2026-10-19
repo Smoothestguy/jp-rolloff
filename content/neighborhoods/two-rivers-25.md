@@ -1,12 +1,12 @@
 If you are searching for a 25-yard dumpster for a project in Two Rivers, here is the first thing worth getting straight: Two Rivers is the master-planned community in **Odenton, in Anne Arundel County (ZIP 21113)** — the one named for the way it sits between the Patuxent and Little Patuxent Rivers — not a section of Bowie. It is an easy mix-up, because Two Rivers is only about ten minutes up the road from Bowie, and plenty of search listings file it under the wrong city. We would rather tell you that plainly than print a page pretending it is somewhere it is not. The good news is simple: we run our trucks all over this corridor, and a 25-yard roll-off lands just as easily in Odenton as it does anywhere in Bowie.
 
-We are JP Roll-Off Service, a family-owned hauler. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we know the difference between a true Bowie neighborhood and a newer Odenton community like Two Rivers, which matters more than you might think when you are sizing a container and sorting out where it can sit.
+We are JP Roll-Off Service, a family-owned hauler. The family that runs JP Roll-Off answers the phone and we know the difference between a true Bowie neighborhood and a newer Odenton community like Two Rivers, which matters more than you might think when you are sizing a container and sorting out where it can sit.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material, so the cost depends on what you are throwing away — call for a quote. Every drop includes delivery, pickup, and a **14-day rental**. Pickup is on request, so just call to schedule it. Heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, and additional days are available for a daily charge.
 
-The jump up from a 20-yard is real volume — the taller, six-foot walls hold meaningfully more than a mid-size box, even on a shorter footprint. That capacity is what keeps a single container on site through a project that would otherwise force a second haul partway through — a home addition, a whole-house remodel, a large roof, or a sizable cleanout.
+The jump up from a 20-yard is real volume — the taller, six-foot walls hold meaningfully more than a mid-size box, even on a shorter footprint. That capacity is sized for a home addition, a whole-house remodel, a large roof, or a sizable cleanout.
 
 One piece of advice we give every Two Rivers customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint — and on the newer, sometimes clustered lots in Two Rivers, that footprint is the whole conversation. Confirm the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every Two Rivers customer on this size: **measure tw
 
 Two Rivers is comparatively new construction. The final community plan was approved in 2012 and builders like Classic Group, NVHomes, Ryan Homes, Brookfield Residential, and Winchester Homes are still actively at work here, putting up single-family homes that run up to roughly 5,285 square feet and five bedrooms, alongside 55-and-better villas in sections like The Regency. That modern housing stock changes what a big roll-off is usually doing in this community. You are far less likely to see the gut-rehab of a tired mid-century house that is common in older Bowie subdivisions, and far more likely to see owner-driven projects on homes that are already in good shape. The 25-yard still earns its keep, though, on jobs like these:
 
-- **Home additions.** A bump-out or rear addition on a larger Two Rivers single-family home throws off framing lumber, siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a mid-project swap.
+- **Home additions.** A bump-out or rear addition on a larger Two Rivers single-family home throws off framing lumber, siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** Even newer homes get reworked when a family's needs change. A full interior remodel — kitchen, baths, flooring, and finishing debris coming out at once — across a five-bedroom floor plan is a textbook 25-yard job, and one large container beats two trips.
 - **Large roofing.** On the bigger rooflines this community is built for, a tear-off or re-roof runs heavy, and the taller box gives more room for shingles than the smaller sizes — just keep in mind that shingle weight is quoted separately.
 - **Commercial cleanouts.** A larger property clearout or a build-out near the community that throws off material in bulk is exactly what the 25-yard handles in one go.
 
-If your Two Rivers project is on the smaller side — a single bathroom refresh, a basement or garage finish, one room redone, or a punch-out cleanout on a near-new build — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Two Rivers project is on the smaller side — a single bathroom refresh, a basement or garage finish, one room redone, or a punch-out cleanout on a near-new build — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, parking, and permits
 
@@ -33,4 +33,4 @@ If your Two Rivers project is on the smaller side — a single bathroom refresh,
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Two Rivers address in Odenton and what you are tackling — an addition, a whole-house remodel, a large roof, or a bigger cleanout — and let us know whether you have an HOA-approved spot lined up and whether you are on a single-family lot or one of the villa lots with tighter staging. We will confirm the 25-yard is the right size, help you sort placement, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Two Rivers address in Odenton and what you are tackling — an addition, a whole-house remodel, a large roof, or a bigger cleanout — and let us know whether you have an HOA-approved spot lined up and whether you are on a single-family lot or one of the villa lots with tighter staging. We will confirm the 25-yard is the right size, help you sort placement, and quote you on the spot. Reach us at **(301) 252-3586**.

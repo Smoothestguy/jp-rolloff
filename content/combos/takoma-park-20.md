@@ -1,6 +1,6 @@
 Takoma Park is one of the Washington area's oldest planned streetcar suburbs, founded in 1883, and that history is written into nearly every roll-off job here. The Takoma Park Historic District holds over 600 contributing buildings dating from the 1880s to the 1930s, so projects in this town lean hard toward renovating and adding onto century-old homes rather than building anything new. When someone in Takoma Park is clearing out a whole house, gutting several rooms, settling an estate, or tearing off a tired roof, the 20-yard roll-off is almost always the size that fits the job. It is one of the most versatile sizes we set in driveways here.
 
-We are JP Roll-Off Service, a family-owned hauler, and Takoma Park is a short run for us. When you call, you reach the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Takoma Park is a short run for us. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,9 +12,9 @@ The four-foot walls are the part people appreciate. They are low enough that you
 
 This is the size people reach for when the work is real but still contained to one home. Around Takoma Park, a handful of jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. The town's housing stock is overwhelmingly late-Victorian and early-20th-century — Queen Anne and Stick/Shingle Victorians with ornate woodwork and front porches, Colonial Revival Foursquares, and Craftsman bungalows built in the 1920s or earlier. Clearing one of those homes between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. The town's housing stock is overwhelmingly late-Victorian and early-20th-century — Queen Anne and Stick/Shingle Victorians with ornate woodwork and front porches, Colonial Revival Foursquares, and Craftsman bungalows built in the 1920s or earlier. Clearing one of those homes between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in these older homes. Plaster gut jobs and knob-and-tube tear-outs throw off heavy, bulky debris, and the 20-yard's volume handles that pairing well.
-- **Estate cleanouts.** When a longtime family home in Old Takoma or North Takoma changes hands, the 20-yard handles furniture, boxes, and decades of household contents in a single container — one drop, one pickup, no second trip.
+- **Estate cleanouts.** When a longtime family home in Old Takoma or North Takoma changes hands, the 20-yard handles furniture, boxes, and decades of household contents in a single container — one drop, one pickup.
 - **Mid-size roofing tear-offs.** A typical single-family roof tear-off on one of these century-old homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.
 
 It helps to know that Takoma Park is not all one kind of property, because that changes what size you actually need. The single-family historic-district lots in Old Takoma and the quieter, wooded, larger homes of North Takoma are squarely 20-yard territory. Older subdivisions like Hampshire Knolls fall into the same bracket. The Maple Avenue corridor in ZIP 20912 is a different animal — it is the city's multi-family pocket, with mid-century apartment buildings and condos, where a unit turnover or HOA project often relies on a designated lot space rather than a single-family driveway. If you tell us your address and the project, we will tell you straight whether the 20 is the right call.

@@ -1,6 +1,6 @@
 Buckingham es uno de los vecindarios originales de la "sección B" de Belair at Bowie, y puedes leer su antigüedad en los letreros de las calles: Buckingham Drive, Bradford Lane, Brewster Lane, Briercrest Road, Brunswick Lane — Levitt le dio a cada calle aquí un nombre que empieza con B para que la sección tuviera su propio carácter y fuera fácil orientarse. Las casas detrás de esos letreros se levantaron en etapas superpuestas aproximadamente entre 1960 y 1964, entre las primerísimas secciones de Belair construidas junto a Somerset y Kenilworth. Eso hace que el parque habitacional de Buckingham tenga ahora más de 60 años, y ese solo hecho impulsa la mayor parte del trabajo de contenedores que hacemos aquí. Son casas Levitt originales que están venciendo para su segunda o tercera renovación de verdad, y el roll-off de 20 yardas es la medida en la que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar, y Buckingham nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, obtienes a la familia que es dueña de los camiones — no un call center.
+Somos JP Roll-Off Service, una empresa familiar, y Buckingham nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, obtienes a la familia que es dueña de los camiones.
 
 ## Lo que cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Buckingham se construyó en la era Levitt sobre un puñado de modelos repetidos 
 
 Aquí están los trabajos que surgen una y otra vez en las calles con nombre que empieza con B:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso tiene el apodo de la medida de "limpieza de casa completa". Despejar una casa Levitt original de Buckingham entre dueños, o tras años de acumulación, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso tiene el apodo de la medida de "limpieza de casa completa". Despejar una casa Levitt original de Buckingham entre dueños, o tras años de acumulación, llena un de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Un vaciado de cocina y baños, o una serie de recámaras recibiendo nuevos pisos y drywall, es el trabajo clásico de 20 yardas en una casa Levitt en su segunda o tercera renovación. Arrancar una cocina Levitt original y uno o dos baños genera exactamente el volumen de escombros para el que se construyó el de 20.
 - **Limpiezas de patrimonio.** Buckingham ha albergado a muchas de las mismas familias por décadas. Cuando una de esas casas de muchos años cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una típica remoción de techo de la era Belair cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

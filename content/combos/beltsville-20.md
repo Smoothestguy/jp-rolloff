@@ -12,7 +12,7 @@ The four-foot wall height is the part people underestimate. It is low enough tha
 
 Beltsville's residential stock is heavily mid-20th-century. Intensive development came after World War II — early Cape Cods, then ranchers (ramblers) and split-levels through the late 1950s and 1960s — layered over older Victorian, Colonial Revival, and Craftsman bungalow homes from the town's 1891-to-1940s railroad-suburb days. (Beltsville traces back to a B&O Railroad stop on land owned by tobacco farmer Truman Belt, who gave the town its name.) That older-but-modest housing means the jobs people tackle are exactly the ones a 20-yard is built for:
 
-- **Whole-house cleanouts.** This is the size's best-known job. Clearing a Beltsville rancher between owners, or after years of accumulation, fills a 20-yard about right without paying for space you won't use.
+- **Whole-house cleanouts.** This is the size's best-known job. Clearing a Beltsville rancher between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of rooms getting new drywall and flooring in a 1960s rambler, is the classic 20-yard project.
 - **Estate cleanouts.** When a longtime family home in one of the older sections changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical single-layer asphalt tear-off on a Beltsville home fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.
@@ -31,4 +31,4 @@ Neighborhoods here also differ in driveway reality, and that affects placement m
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Beltsville address and what you are tackling, whether it is a Calverton kitchen gut, a whole-house cleanout off Powder Mill, or an estate clearout in one of the older sections near the BARC corridor, and we will confirm the 20-yard is the right call and quote you on the spot. Reach us at **(301) 252-3586** and we will get you scheduled.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Beltsville address and what you are tackling, whether it is a Calverton kitchen gut, a whole-house cleanout off Powder Mill, or an estate clearout in one of the older sections near the BARC corridor, and we will confirm the 20-yard is the right call and quote you on the spot. Reach us at **(301) 252-3586** and we will get you scheduled.

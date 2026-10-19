@@ -1,4 +1,4 @@
-If you're clearing out one room, one garage, or one stubborn corner of the yard in Hyattsville, the 10-yard roll-off is almost always the right call. It's our smallest box and the one we hand to homeowners more than any other for single-job cleanups. At JP Roll-Off Service, we're a family-owned hauler, and the family that runs JP Roll-Off picks up the phone when you call. No call center, no runaround — just a straight answer about whether this size fits your project and your property.
+If you're clearing out one room, one garage, or one stubborn corner of the yard in Hyattsville, the 10-yard roll-off is almost always the right call. It's our smallest box and the one we hand to homeowners more than any other for single-job cleanups. At JP Roll-Off Service, we're a family-owned hauler, and the family that runs JP Roll-Off picks up the phone when you call. Just a straight answer about whether this size fits your project and your property.
 
 ## What fits in a 10-yard dumpster
 
@@ -18,7 +18,7 @@ The 10-yard shines on contained, single-area projects, and Hyattsville generates
 
 **Yard waste and trees.** Hyattsville's mature, tree-lined streets mean storm cleanup, brush, branches, and the occasional removed tree. The low walls make it easy to pitch limbs and bagged yard waste straight in.
 
-**Estate downsizing.** When a family home changes hands, the 10-yard is sized for clearing one level or one heavily packed room at a time without paying for capacity you'll never use.
+**Estate downsizing.** When a family home changes hands, the 10-yard is sized for clearing one level or one heavily packed room at a time.
 
 Hyattsville's housing stock feeds a steady run of these jobs. The Hyattsville Historic District — added to the National Register in 1982 — holds roughly 600 structures spanning the late 1880s through the early 1940s, including Queen Anne, Italianate, Victorian, Colonial Revival, and the well-known Craftsman bungalows, some of them Sears & Roebuck mail-order kit homes from the 1920s. Older houses like these mean ongoing restorations, additions, and one-room renovations, and that's precisely the work a 10-yard is built for. In the surrounding subdivisions, the mid-century Cape Cods, ranches, and red-brick Colonial Revivals turn over the same way — a bath here, a garage there.
 
@@ -38,4 +38,4 @@ Drive time is on your side. Hyattsville is an easy run for us, so most addresses
 
 ## Ready when you are
 
-For a garage cleanout, a bathroom remodel, a round of yard and tree work, or an estate downsize anywhere in Hyattsville, the 10-yard is the right-sized, no-overpaying choice — and you'll be working with the family that owns the trucks, not a dispatcher reading a script. Call JP Roll-Off Service at (301) 252-3586 and we'll get a 10-yard headed your way, usually the next day.
+For a garage cleanout, a bathroom remodel, a round of yard and tree work, or an estate downsize anywhere in Hyattsville, the 10-yard is the right-sized choice — and you'll be working with the family that owns the trucks. Call JP Roll-Off Service at (301) 252-3586 and we'll get a 10-yard headed your way, usually the next day.

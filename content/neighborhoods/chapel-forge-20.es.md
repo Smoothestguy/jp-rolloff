@@ -1,6 +1,6 @@
 Chapel Forge es una de las últimas secciones del desarrollo Belair at Bowie de Levitt and Sons — la cuarta y final mega-comunidad de Levitt, construida sobre las antiguas tierras de cultivo alrededor de la Belair Mansion del siglo XVIII, justo cuando Bowie se incorporó como ciudad en 1963. Mientras que las secciones originales de Belair eran casas más pequeñas para principiantes, Chapel Forge llegó al final del recorrido, aproximadamente de 1964 a 1968, con ramblers unifamiliares más grandes. Las casas individuales a lo largo de Chapel Forge Drive llevan un año de construcción de 1966, lo que hace que estas viviendas tengan unos 60 años en 2026. Ese solo dato impulsa la mayor parte del trabajo de contenedores que hacemos aquí, y el roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar, y Chapel Forge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia que es dueña de los camiones — no un centro de llamadas.
+Somos JP Roll-Off Service, un transportista de empresa familiar, y Chapel Forge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -16,7 +16,7 @@ La otra cosa que define estas casas es lo que hay dentro de las paredes. Levitt 
 
 Estos son los trabajos que surgen una y otra vez en Chapel Forge:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda el tamaño de "limpieza de casa completa". Vaciar una casa Levitt original de Chapel Forge entre dueños, o tras años de acumulación, llena un 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda el tamaño de "limpieza de casa completa". Vaciar una casa Levitt original de Chapel Forge entre dueños, o tras años de acumulación, llena un 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Arrancar las paredes originales de pintura spatter y la gabinetería de madera Levitt en una cocina y un par de recámaras es el trabajo clásico de 20 yardas aquí. El drywall, el yeso y los escombros de gabinetes de una demolición de varias habitaciones en un rambler de 2,000 pies cuadrados son exactamente el volumen para el que se diseñó un 20.
 - **Limpiezas de patrimonio.** Chapel Forge ha conservado a muchas de las mismas familias desde que las casas eran nuevas a mediados de los años 1960. Cuando una de esas casas de larga data cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño mediano.** Una remoción de techo de asfalto de una sola capa en uno de estos ramblers cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

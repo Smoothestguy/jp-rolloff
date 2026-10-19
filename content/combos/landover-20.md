@@ -1,6 +1,6 @@
 Landover is one of those Prince George's County places that looks straightforward on a map and turns out to be anything but once you start a project. The bulk of it is an unincorporated community — a census-designated place of nearly 26,000 people, stitched together from small mid-century subdivisions like Ardwick Park, Kentland, Kenmoor, Dodge Park, Brightseat, and Palmer Park — and most of those homes went up between roughly 1955 and 1975. Split-levels, brick ramblers, and modest two-story colonials, now 50 to 70 years old and well into their second or third round of renovations. When a Landover homeowner is gutting more than one room, clearing out a family home, or tearing off a mid-size roof, the 20-yard roll-off is the size most of them land on — and rarely regret.
 
-We are JP Roll-Off Service, a family-owned hauler, and Landover is a short hop for us. When you call, you get the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Landover is a short hop for us. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ Four feet of wall height is the part people come to appreciate. It is low enough
 
 This is the size people reach for when the work is real but contained to one home. Around Landover, that means a few jobs come up again and again:
 
-- **Whole-house cleanouts.** The 20-yard's best-known role. Clearing out one of the area's mid-century split-levels or ramblers between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use. Landover's 20785 ZIP carries an unusually high share of rental and investor-owned homes, so turnover and rehab cleanouts are a steady part of what we haul here.
+- **Whole-house cleanouts.** The 20-yard's best-known role. Clearing out one of the area's mid-century split-levels or ramblers between owners, or after years of accumulation, fills a 20-yard about right. Landover's 20785 ZIP carries an unusually high share of rental and investor-owned homes, so turnover and rehab cleanouts are a steady part of what we haul here.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job. In a 1960s rambler on its second or third renovation, that is the typical haul — old plaster, dated cabinets, and worn flooring add up fast.
 - **Estate cleanouts.** When a longtime family home in Kentland, Dodge Park, or Palmer Park changes hands, the 20-yard handles furniture, boxes, and household debris in a single container — a common need in settled subdivisions where homes have stayed in the same family for decades.
 - **Mid-size roofing tear-offs.** A typical single-layer asphalt tear-off on one of these homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

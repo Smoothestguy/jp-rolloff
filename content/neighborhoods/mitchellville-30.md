@@ -1,4 +1,4 @@
-When a Mitchellville project is big enough that a smaller container would just mean a second haul, the 30-yard roll-off is the box you want sitting on the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Mitchellville — the affluent, big-lot side of Bowie in Prince George's County, ZIP 20721 — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, so most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run.
+When a Mitchellville project is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want sitting on the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Mitchellville — the affluent, big-lot side of Bowie in Prince George's County, ZIP 20721 — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, so most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run.
 
 ## What the 30-yard holds
 
@@ -12,12 +12,12 @@ Mitchellville is a different animal from the older Levitt-built sections of Bowi
 
 That profile drives a particular kind of work. Renovations in Mitchellville usually mean updating 1980s, 1990s, and 2000s-era kitchens, baths, and finished basements rather than gutting a 1960s teardown — but on homes this size, even a "single project" produces serious volume. That is the work the 30-yard is made for:
 
-- **Full demolition.** Taking a large Colonial down to the studs, clearing a finished basement, or removing a dated wing throws off far more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** Taking a large Colonial down to the studs, clearing a finished basement, or removing a dated wing throws off far more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** Tenant turnovers and contractor tear-outs near the Woodmore commercial corridor produce a continuous stream of fixtures, flooring, ceiling material, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** Whole-house clear-outs and estate cleanups in a long-held family home on a big lot pile up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once — old appliances, carpet, mattresses, and tenant debris together — is exactly the volume the 30-yard was built to handle.
 
-For a single-bath remodel or a routine garage cleanout, a smaller container is almost always the better fit. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For a single-bath remodel or a routine garage cleanout, a smaller container is almost always the better fit. The 30-yard shines when the job calls for that much capacity.
 
 ## Placement on Mitchellville's big lots
 
@@ -33,6 +33,6 @@ A 30-yard is a big box on a long frame, so the driver needs a clear, straight ru
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Mitchellville project — a full gut job on a big Colonial, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, how the 14-day rental works (with heavy material quoted separately by weight), and exactly how we will set it on your driveway and clear it through the Woodmore gate if you are behind one. Pickup is on request, so just call to schedule the haul when you are done.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Mitchellville project — a full gut job on a big Colonial, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, how the 14-day rental works (with heavy material quoted separately by weight), and exactly how we will set it on your driveway and clear it through the Woodmore gate if you are behind one. Pickup is on request, so just call to schedule the haul when you are done.
 
-If you have a big job in Mitchellville and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Mitchellville, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.

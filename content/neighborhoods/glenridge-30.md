@@ -1,4 +1,4 @@
-When a job in Glenridge is big enough that a smaller bin would just mean calling us back for a second haul, the 30-yard roll-off is the box you want sitting on the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Glenridge — the tiny "G section" of Belair at Bowie, off Maryland Route 197 — is an easy run via Route 197 or the BW Parkway. That keeps it inside our regular morning run — most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day drop.
+When a job in Glenridge is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want sitting on the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Glenridge — the tiny "G section" of Belair at Bowie, off Maryland Route 197 — is an easy run via Route 197 or the BW Parkway. That keeps it inside our regular morning run — most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day drop.
 
 ## What the 30-yard holds
 
@@ -10,12 +10,12 @@ One honest word on weight. The 30-yard fills its volume fastest with bulky, ligh
 
 Glenridge is a small, late-phase corner of the Levitt-built Belair at Bowie development. While Belair started selling back in October 1960, Glenridge's homes went up in 1969 — among the later phases of Levitt & Sons' roughly 7,500-home Bowie buildout — and only a couple dozen houses were ever built here. That puts every Glenridge home well past the 55-year mark, an age where original kitchens and baths, single-pane windows, and aging roofing and HVAC commonly drive renovation work. Most of those jobs are single-room remodels that fit a smaller bin. The 30-yard comes into the picture on the larger end of the spectrum:
 
-- **Full demolition.** Gutting a 1969 Levitt colonial down to the studs — pulling the original kitchen, clearing interior walls, taking out a finished basement, or tearing off old roofing — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** Gutting a 1969 Levitt colonial down to the studs — pulling the original kitchen, clearing interior walls, taking out a finished basement, or tearing off old roofing — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Tear-out of older rear additions.** Many Glenridge homes were expanded over the decades — listings here mention a 17x26 rec room addition, a large sunroom, and slider-to-patio family rooms. Removing or rebuilding one of those decades-old additions throws off framing lumber, drywall, old roofing, and trim all at once, which is exactly the kind of mixed volume a 30-yard absorbs in one drop.
 - **Bulk waste hauls.** A whole-house cleanout of a long-held family home, or an estate clear-out where decades of accumulated material come out at once, piles up fast. Roughly fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family or multi-property cleanouts.** When several units or a cluster of these closely built G-section homes turn over together — old appliances, carpet, mattresses, and general debris combined — that is the volume the 30-yard was built to handle.
 
-To be straight with you: for a single bathroom gut, a window swap, or a one-room remodel in one of these modest 1,583-to-2,063-square-foot houses, a 10- or 15-yard is almost always the better fit, and even a whole-house cleanout often lands comfortably at 20 yards. The 30-yard earns its place when capacity — not budget — is the thing that would otherwise cost you a second trip.
+To be straight with you: for a single bathroom gut, a window swap, or a one-room remodel in one of these modest 1,583-to-2,063-square-foot houses, a 10- or 15-yard is almost always the better fit, and even a whole-house cleanout often lands comfortably at 20 yards. The 30-yard earns its place when the job calls for that much capacity.
 
 ## Placement on Glenridge's driveways
 
@@ -27,6 +27,6 @@ A 30-yard does ask for a longer, clearer run-up than the smaller sizes — it is
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Glenridge project — a full colonial gut job, tearing out a decades-old rear addition, a bulk estate haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is genuinely the right size, what it will cost for your material, and exactly how we will set it on your driveway off one of the G streets.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Glenridge project — a full colonial gut job, tearing out a decades-old rear addition, a bulk estate haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is genuinely the right size, what it will cost for your material, and exactly how we will set it on your driveway off one of the G streets.
 
-If you have a big job in Glenridge and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Glenridge, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.

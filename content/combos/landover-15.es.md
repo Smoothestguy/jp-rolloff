@@ -1,6 +1,6 @@
 La mayor parte del trabajo de renovación en Landover sucede una habitación a la vez. Es la cocina de un rambler de los años 60 a la que por fin le arrancan los gabinetes cansados, el techo desgastado de un split-level de ladrillo que necesita una remoción, una remodelación total de dos baños en una casa colonial de mediados de siglo, o un sótano que se vacía antes de terminarlo o antes de que llegue el siguiente inquilino. Ese es exactamente el tipo de trabajo para el que está hecho el contenedor roll-off de 15 yardas. Es el tamaño intermedio — un claro paso por encima del pequeño de 10 yardas, pero todavía lo bastante compacto para vivir en un parqueo en casi todas las subdivisiones más antiguas de Landover — y está dimensionado para la renovación de una sola habitación que define gran parte del trabajo en una comunidad donde buena parte de las viviendas data aproximadamente de 1955 a 1975.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off, no con un centro de llamadas, y Landover queda cerca, así que sabemos cómo se desarrollan de verdad estos trabajos, desde el corredor de FedExField hasta el límite con Glenarden.
+Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off, y Landover queda cerca, así que sabemos cómo se desarrollan de verdad estos trabajos, desde el corredor de FedExField hasta el límite con Glenarden.
 
 ## Qué cabe en un contenedor de 15 yardas
 
@@ -12,7 +12,7 @@ Cuatro pies de altura de pared es la parte que la gente llega a apreciar una vez
 
 El inventario residencial de Landover se apoya mucho en subdivisiones suburbanas de mediados de siglo — split-levels, ramblers y ranchers de ladrillo, y modestas casas coloniales de dos pisos construidas en las décadas posteriores a la Segunda Guerra Mundial. Repartidas por vecindarios como Kentland, Kenmoor, Dodge Park, Palmer Park, Brightseat y Columbia Park, ese inventario envejecido mantiene en marcha un suministro constante de remodelaciones y limpiezas de una sola habitación, y la mayoría caen de lleno en territorio de 15 yardas.
 
-- **Remodelación de cocina.** Arrancar gabinetes originales, encimeras, pisos y paneles de yeso de una sola cocina llena un contenedor de 15 yardas más o menos a la medida, sin pagar por espacio que no vas a usar.
+- **Remodelación de cocina.** Arrancar gabinetes originales, encimeras, pisos y paneles de yeso de una sola cocina llena un contenedor de 15 yardas más o menos a la medida.
 - **Remoción de techo.** Una remoción de asfalto de una sola capa en uno de estos techos de 50 a 70 años cabe cómodamente — las tejas pesan, así que dinos que es un trabajo de techo cuando llames y lo cotizaremos según corresponda. Las remociones más pesadas o de varias capas pueden necesitar el siguiente tamaño, y te lo diremos con franqueza.
 - **Remodelación total de dos baños.** Azulejo, accesorios, tocadores y subsuelo de un par de baños es una carga de manual para el de 15 yardas.
 - **Limpieza de sótano.** Despejar un sótano de almacenamiento o terminado antes de una remodelación — o una limpieza de cambio entre inquilinos, algo común en la mayor proporción de propiedades de renta de Landover.
@@ -29,4 +29,4 @@ La zona 20785 en particular ve mucho movimiento de inquilinos y trabajo de rehab
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off — no con un centro de llamadas. Cuéntanos tu dirección en Landover y qué estás enfrentando, ya sea una remodelación de cocina, una remoción de techo, una remodelación total de dos baños o una limpieza de sótano, y confirmaremos que el de 15 yardas es el tamaño correcto y te cotizaremos al instante. Contáctanos al **(301) 252-3586**.
+Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off. Cuéntanos tu dirección en Landover y qué estás enfrentando, ya sea una remodelación de cocina, una remoción de techo, una remodelación total de dos baños o una limpieza de sótano, y confirmaremos que el de 15 yardas es el tamaño correcto y te cotizaremos al instante. Contáctanos al **(301) 252-3586**.

@@ -1,4 +1,4 @@
-When a job in Bowie is big enough that a smaller bin would mean a second haul, the 30-yard roll-off is the size you want on site. It is one of the largest containers we run, and around here it earns its keep as the "commercial and demo" box — the one that handles full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Bowie is an easy run via Route 197 or the BW Parkway, so it is well inside our regular run.
+When a job in Bowie is big enough for one of the largest containers we run, the 30-yard roll-off is the size you want on site. It is one of the largest containers we run, and around here it earns its keep as the "commercial and demo" box — the one that handles full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Bowie is an easy run via Route 197 or the BW Parkway, so it is well inside our regular run.
 
 ## What the 30-yard holds
 
@@ -10,12 +10,12 @@ A quick word on weight: 30-yard volume fills up with bulky, lighter material —
 
 Bowie is the largest municipality in Prince George's County, spread across roughly 18.8 square miles at the crossroads of Routes 3/301 and US 50, so the work here ranges from full residential demolition to commercial site cleanup. The 30-yard fits the heavier end of that range.
 
-- **Full demolition.** Gutting a house down to the studs, taking out an addition, or clearing a detached garage or large outbuilding generates more debris than most people expect. The 30-yard keeps a demo crew moving without stopping to swap containers.
+- **Full demolition.** Gutting a house down to the studs, taking out an addition, or clearing a detached garage or large outbuilding generates more debris than most people expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** Tenant build-outs, store turnovers, and renovations along the Bowie Town Center retail corridor off US 50 produce a continuous stream of fixtures, ceiling grid, flooring, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** Estate clear-outs, hoarding cleanups, and whole-property junk removal pile up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over units in a townhome row, an apartment building, or a condo cluster — old appliances, carpet, mattresses, and accumulated tenant debris — is exactly the volume the 30-yard is built for.
 
-For most single-room remodels or a routine garage cleanout, a smaller container is usually the better fit. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For most single-room remodels or a routine garage cleanout, a smaller container is usually the better fit. The 30-yard shines when the job calls for that much capacity.
 
 ## Placement and permits in Bowie
 
@@ -33,6 +33,6 @@ A few neighborhood notes worth raising when you call:
 
 ## Talk to the family before you book
 
-We serve Bowie and the surrounding Prince George's ZIPs — 20715, 20716, 20720, and 20721 — and because we are family-owned, the people who answer the phone are the family that runs it, not a call center. That means you can describe your demo, your site, or your cleanout and get a straight answer on whether the 30-yard is the right size, what it will cost, and how we will place it on your driveway in Belair, Mitchellville, Pointer Ridge, Fairwood, or Old Town. When the box is full, just give us a call to schedule the pickup — we haul it on request.
+We serve Bowie and the surrounding Prince George's ZIPs — 20715, 20716, 20720, and 20721 — and because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your demo, your site, or your cleanout and get a straight answer on whether the 30-yard is the right size, what it will cost, and how we will place it on your driveway in Belair, Mitchellville, Pointer Ridge, Fairwood, or Old Town. When the box is full, just give us a call to schedule the pickup — we haul it on request.
 
-If you have a big job in Bowie and a smaller bin would just mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched.
+If you have a big job in Bowie, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched.

@@ -1,4 +1,4 @@
-Cuando un proyecto en el Town of Riverdale Park crece más allá de una demolición de cocina o una sola habitación, el contenedor roll-off de 25 yardas suele ser la opción correcta. Es nuestro tamaño de construcción mayor: un contenedor de 18 ft por 8 ft por 6 ft que contiene aproximadamente 10.5 cargas de camioneta e incluye un periodo de renta de 14 días. Para una ampliación de casa, una remodelación de casa completa, un techo grande o una limpieza comercial, te da el volumen para seguir trabajando sin amontonar escombros en el jardín ni pedir un segundo cambio. Somos JP Roll-Off Service, una empresa familiar de transporte, y Riverdale Park es un trayecto fácil para nosotros, así que llevarte uno de estos es sencillo.
+Cuando un proyecto en el Town of Riverdale Park crece más allá de una demolición de cocina o una sola habitación, el contenedor roll-off de 25 yardas suele ser la opción correcta. Es nuestro tamaño de construcción mayor: un contenedor de 18 ft por 8 ft por 6 ft que contiene aproximadamente 10.5 cargas de camioneta e incluye un periodo de renta de 14 días. Para una ampliación de casa, una remodelación de casa completa, un techo grande o una limpieza comercial, te da el volumen para seguir trabajando sin amontonar escombros en el jardín. Somos JP Roll-Off Service, una empresa familiar de transporte, y Riverdale Park es un trayecto fácil para nosotros, así que llevarte uno de estos es sencillo.
 
 ## Qué cabe en un contenedor de 25 yardas
 
@@ -19,7 +19,7 @@ Algunos de los trabajos en los que este tamaño se gana su lugar por el pueblo:
 - **Limpiezas comerciales.** Cerca del Town Center y la estación MARC, el desarrollo Station at Riverdale Park trajo aproximadamente 160,000 pies cuadrados de espacio comercial y de oficinas, un edificio de apartamentos de 231 unidades y 119 townhomes al corredor de la Route 1. Las rotaciones de inquilinos y las adecuaciones en ese tipo de espacio necesitan un contenedor de tamaño mayor.
 - **Limpiezas por inundación.** Este es el factor distintivo de Riverdale Park. El Northeast Branch del Anacostia atraviesa el pueblo, y la zona es una de las más propensas a inundaciones en el DMV. Las tormentas fuertes han causado repetidamente inundaciones repentinas y han presionado a los funcionarios del pueblo a exigir mejor infraestructura de aguas pluviales del condado. Cuando un sótano o una planta baja se inunda, la limpieza es voluminosa y pesada: panel de yeso y aislamiento empapados, pisos arruinados, muebles encharcados, electrodomésticos. El de 25 yardas absorbe una seria limpieza por inundación en una sola entrega, que es exactamente lo que quieres cuando corres por secar una casa.
 
-Si tu proyecto se acerca más a una renovación de una sola habitación, uno de nuestros tamaños más pequeños probablemente te servirá mejor y costará menos. El de 25 yardas brilla cuando el volumen es real.
+Si tu proyecto se acerca más a una renovación de una sola habitación, uno de nuestros tamaños más pequeños probablemente se ajustará mejor al trabajo. El de 25 yardas brilla cuando el volumen es real.
 
 ## Logística local, permisos y tiempo de viaje
 
@@ -31,6 +31,6 @@ Riverdale Park es un trayecto fácil para nosotros, ya sea que estés cerca del 
 
 ## Reserva tu 25 yardas con JP Roll-Off
 
-Somos una empresa familiar, y cuando llamas, hablas con la familia que opera JP Roll-Off, no con un centro de llamadas. Eso significa que puedes hacer una pregunta real sobre peso, colocación o el permiso de vía pública y obtener una respuesta directa de alguien que estará involucrado en llevarte tu contenedor. Ya sea que estés ampliando una casa de los años veinte, removiendo un techo grande, vaciando un espacio comercial cerca de la Station, o sacando todo después de que el Anacostia se desborda, el de 25 yardas está listo cuando tú lo estés.
+Somos una empresa familiar, y cuando llamas, hablas con la familia que opera JP Roll-Off. Eso significa que puedes hacer una pregunta real sobre peso, colocación o el permiso de vía pública y obtener una respuesta directa de alguien que estará involucrado en llevarte tu contenedor. Ya sea que estés ampliando una casa de los años veinte, removiendo un techo grande, vaciando un espacio comercial cerca de la Station, o sacando todo después de que el Anacostia se desborda, el de 25 yardas está listo cuando tú lo estés.
 
 Llámanos al (301) 252-3586 para verificar disponibilidad, hablar de tu trabajo y programar la entrega a Riverdale Park. Llevaremos el tamaño correcto al lugar correcto y haremos todo el proceso fácil.

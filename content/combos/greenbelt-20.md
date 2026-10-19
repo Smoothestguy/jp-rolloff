@@ -1,6 +1,6 @@
 Greenbelt is not a town you can read like a typical suburb, and that changes how a roll-off gets placed here. The historic core, Old Greenbelt, is a National Historic Landmark New Deal town — roughly 1,600 cooperative row houses owned by Greenbelt Homes, Inc. (GHI), built by the federal government starting in 1936 and 1937, with another wave of defense-era wood-frame units in 1941 and 1942. They are attached homes set in rows of two to eight, arranged around shared interior "garden side" courts, with the parking lots, trash areas, and services pushed to the outer edge of each grouping. Newer Greenbelt is a different world again — the 1970s-to-1990s condos and townhomes of Greenbelt East and Greenbriar, and the 2010s Ryan Homes townhouses of Greenbelt Station. Across all of it, the 20-yard is the size most whole-home projects end up landing on, and it is one of the most versatile sizes we drop here.
 
-We are JP Roll-Off Service, a family-owned hauler, and Greenbelt is a short run for us, so your dumpster's not far behind. When you call, you reach the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Greenbelt is a short run for us, so your dumpster's not far behind. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ Those four feet of wall height are the part people appreciate. The box is low en
 
 This is the size people reach for when the work is real but contained to one home. Around Greenbelt, that means a few jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing a home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing a home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job — especially in the larger Greenbelt Station townhomes finishing a basement or in a Greenbriar condo getting reworked.
 - **Estate cleanouts.** When a longtime family home changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical single-family or townhome roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

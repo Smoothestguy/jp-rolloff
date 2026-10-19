@@ -1,6 +1,6 @@
 Kenilworth es la sección "K" de Belair at Bowie, de Levitt & Sons: la emblemática comunidad planificada de mediados de siglo donde las calles de cada vecindario comparten una letra inicial, y donde las de Kenilworth todas empiezan con K. Fue una de las primeras secciones en levantarse, construida justo detrás de Somerset y Buckingham después de que Levitt abriera las ventas de Belair en octubre de 1960, así que casi cada casa aquí data de una ventana apretada de 1960 a 1964. Eso hace de Kenilworth uno de los vecindarios más predecibles que atendemos: una cuadra de casas Levitt unifamiliares, ocupadas por sus dueños, de unos 60 años, cada una con su propio garaje integral y parqueo privado. Cuando un propietario de aquí llama por un roll-off de 15 yardas, ya tenemos una buena imagen de la casa antes de salir.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar. Cuando llamas, contactas a las personas que son dueñas de los camiones, no a un centro de llamadas, y nosotros mismos llevamos el contenedor a tu parqueo.
+Somos JP Roll-Off Service, un transportista de empresa familiar. Cuando llamas, contactas a las personas que son dueñas de los camiones, y nosotros mismos llevamos el contenedor a tu parqueo.
 
 ## Por qué el de 15 yardas se ajusta a Kenilworth
 
@@ -8,7 +8,7 @@ El de 15 yardas es el tamaño intermedio: más grande que un 10 pero todavía lo
 
 El contenedor mide 16 pies de largo por 8 pies de ancho por 4 pies de alto y sostiene aproximadamente siete cargas de camioneta de escombros. El precio es por material, así que el de 15 yardas se cotiza: llama y cuéntanos qué va adentro y lo cotizamos según tu material. **Cada 15 yardas incluye entrega, recogida a solicitud y un periodo de renta de 14 días**. Los días adicionales están disponibles por un cargo diario, y los materiales densos o pesados como concreto, tierra, ladrillo y tejas se cotizan por separado porque el peso importa.
 
-La altura de pared de cuatro pies es la ventaja silenciosa de este tamaño. Los costados son lo bastante bajos para arrojar escombros por encima del riel sin rampa, lo que importa en un proyecto donde cargas vuelta tras vuelta sacando cosas de una cocina o subiéndolas desde un sótano. Pero todavía hay suficiente volumen para terminar un verdadero trabajo de una sola habitación. Por eso llamamos al 15 el tamaño de "renovación de una habitación": el indicado cuando un de 10 yardas se siente un poco justo pero un 20 te dejaría pagando por aire.
+La altura de pared de cuatro pies es la ventaja silenciosa de este tamaño. Los costados son lo bastante bajos para arrojar escombros por encima del riel sin rampa, lo que importa en un proyecto donde cargas vuelta tras vuelta sacando cosas de una cocina o subiéndolas desde un sótano. Pero todavía hay suficiente volumen para terminar un verdadero trabajo de una sola habitación. Por eso llamamos al 15 el tamaño de "renovación de una habitación": el indicado cuando un de 10 yardas se siente un poco justo pero un 20 es más de lo que el trabajo necesita.
 
 ## Qué trabajos de Kenilworth se ajustan al de 15 yardas
 

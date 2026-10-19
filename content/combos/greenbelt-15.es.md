@@ -1,6 +1,6 @@
 La mayoría de los proyectos de casa en Greenbelt no son vaciados de casa completa. Son una habitación a la vez: la cocina que por fin pierde sus gabinetes cansados, un techo gastado al que le quitan las tejas, el vaciado de dos baños, o una limpieza de sótano antes de un trabajo de acabado. Ahí es justo donde el roll-off de 15 yardas se gana su lugar. Es el tamaño intermedio — un paso arriba de la pequeña de 10 yardas, todavía compacto para vivir en un parqueo, y dimensionado para la renovación de una sola habitación que define gran parte del trabajo que pasa por todo Greenbelt ahora mismo.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off, no con un centro de llamadas, y Greenbelt es un acarreo corto para nosotros — tu contenedor no anda lejos.
+Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off, y Greenbelt es un acarreo corto para nosotros — tu contenedor no anda lejos.
 
 ## Qué cabe en un contenedor de 15 yardas
 
@@ -12,7 +12,7 @@ Cuatro pies de altura de pared es la parte que la gente agradece una vez que emp
 
 La vivienda de Greenbelt abarca más épocas que casi cualquier otro pueblo de su tamaño, y cada una alimenta el tipo de trabajo de una sola habitación para el que se hizo la de 15 yardas.
 
-- **Remodelación de cocina.** Sacar gabinetes, encimeras, pisos y panel de yeso de una cocina llena una de 15 yardas más o menos justo sin que pagues por espacio que no usarás.
+- **Remodelación de cocina.** Sacar gabinetes, encimeras, pisos y panel de yeso de una cocina llena una de 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de una sola capa de asfalto en una casa típica de Greenbelt cabe con comodidad — las tejas pesan, así que dinos que es un trabajo de techo cuando llames y lo cotizaremos según corresponda. Las remociones más pesadas o de varias capas pueden necesitar el siguiente tamaño, y te lo diremos claro.
 - **Vaciado de dos baños.** Azulejo, accesorios, tocadores y contrapiso de un par de baños es una carga de manual para la de 15 yardas.
 - **Limpieza de sótano.** Despejar un nivel inferior de almacenaje o terminado antes de una remodelación o una venta.
@@ -35,4 +35,4 @@ En **Old Greenbelt**, el núcleo declarado National Historic Landmark, la vivien
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con la gente que de verdad es dueña y opera JP Roll-Off — no con un centro de llamadas. Dinos tu dirección de Greenbelt y qué estás enfrentando, ya sea una cocina de GHI en un patio de Old Greenbelt, una remoción de techo, un vaciado de dos baños en Greenbriar, o una limpieza de sótano por Greenbelt Station, y confirmaremos que la de 15 yardas es el tamaño correcto, hablaremos de la ubicación, y te cotizaremos al instante. Búscanos en **(301) 252-3586**.
+Cuando llamas, hablas con la gente que de verdad es dueña y opera JP Roll-Off. Dinos tu dirección de Greenbelt y qué estás enfrentando, ya sea una cocina de GHI en un patio de Old Greenbelt, una remoción de techo, un vaciado de dos baños en Greenbriar, o una limpieza de sótano por Greenbelt Station, y confirmaremos que la de 15 yardas es el tamaño correcto, hablaremos de la ubicación, y te cotizaremos al instante. Búscanos en **(301) 252-3586**.

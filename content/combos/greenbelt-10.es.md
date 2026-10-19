@@ -1,4 +1,4 @@
-Cuando un proyecto en Greenbelt es del tamaño de una habitación, un garaje o un fin de semana, el roll-off de 10 yardas es el contenedor que le queda sin que rentes más acero del que jamás llenarás. Con unos 12 pies de largo, 8 pies de ancho y 4 pies de alto, se traga cerca de tres cargas de camioneta. Es nuestra huella más pequeña, que es justo por lo que es el que los propietarios de Greenbelt eligen más: cabe en un solo lugar de estacionamiento, se desliza sobre el parqueo de un auto y maneja una limpieza enfocada sin que pagues por aire vacío. Somos JP Roll-Off Service, una empresa familiar de transporte, y cuando llamas, la familia que opera JP Roll-Off contesta.
+Cuando un proyecto en Greenbelt es del tamaño de una habitación, un garaje o un fin de semana, el roll-off de 10 yardas es el contenedor que le queda. Con unos 12 pies de largo, 8 pies de ancho y 4 pies de alto, se traga cerca de tres cargas de camioneta. Es nuestra huella más pequeña, que es justo por lo que es el que los propietarios de Greenbelt eligen más: cabe en un solo lugar de estacionamiento, se desliza sobre el parqueo de un auto y maneja una limpieza enfocada. Somos JP Roll-Off Service, una empresa familiar de transporte, y cuando llamas, la familia que opera JP Roll-Off contesta.
 
 ## Qué cabe en un contenedor de 10 yardas
 
@@ -11,7 +11,7 @@ Se gana su lugar en trabajos como estos:
 - **Desechos de jardín y árboles** — ramas, maleza y limpieza tras una tormenta de un lote típico de Greenbelt.
 - **Reducción de patrimonio** — despejar la casa de un padre o un familiar una habitación a la vez cuando estás clasificando más de lo que estás tirando.
 
-Si tu proyecto es más grande que una o dos habitaciones, un tamaño mayor suele ser la decisión más inteligente. Pero para un trabajo contenido y de un solo enfoque, la de 10 yardas mantiene bajo el costo y aún deja espacio de sobra.
+Si tu proyecto es más grande que una o dos habitaciones, un tamaño mayor suele ajustarse mejor. Para un trabajo contenido y de un solo enfoque, la de 10 yardas aún deja espacio de sobra.
 
 ## Qué trabajos de Greenbelt le van a este tamaño
 
@@ -35,4 +35,4 @@ Una de las ventajas más simples de trabajar con nosotros es la distancia. Despa
 
 ## Listos cuando tú lo estés
 
-Si tienes un garaje que despejar, un baño que rehacer, un jardín lleno de maleza, o una casa que reducir, el roll-off de 10 yardas es casi con certeza el tamaño correcto — y te diremos con honestidad si no lo es. Como empresa familiar, preferimos darte el contenedor que te queda que venderte de más acero que no llenarás. Llámanos al **(301) 252-3586** y la familia que opera JP Roll-Off te ayudará a resolver la colocación y los tiempos de tu trabajo en Greenbelt. Sin centro de llamadas, sin vueltas — solo una conversación rápida y un contenedor en camino.
+Si tienes un garaje que despejar, un baño que rehacer, un jardín lleno de maleza, o una casa que reducir, el roll-off de 10 yardas es casi con certeza el tamaño correcto — y te diremos con honestidad si no lo es. Como empresa familiar, preferimos darte el contenedor que te queda que venderte de más. Llámanos al **(301) 252-3586** y la familia que opera JP Roll-Off te ayudará a resolver la colocación y los tiempos de tu trabajo en Greenbelt. Solo una conversación rápida y un contenedor en camino.

@@ -1,6 +1,6 @@
 Bowie es, más que casi cualquier otro pueblo del DMV, un suburbio de Levitt. El corazón de la ciudad es Belair at Bowie, las aproximadamente 7,500 casas que Levitt and Sons construyeron entre 1960 y 1965 sobre las antiguas 2,280 acres del Belair Estate. Se levantaron en un puñado de modelos que se repetían — el Cape Cod, el Rancher, los Colonials de tres y cuatro recámaras, el Country Clubber — y todas alcanzaron sus hitos al mismo tiempo. Esa es la verdad silenciosa detrás de gran parte del trabajo de renovación en esta ciudad: una ola sincronizada de casas de más de 60 años que ahora están en su segunda o tercera ronda de cocinas, baños, techos, ampliaciones y acabado de sótanos. El contenedor roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos, y es el que más dejamos en Bowie, por encima de cualquier otro.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo, y la mayoría de las direcciones de Bowie nos queda a un trayecto fácil por la Route 197 o el BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de acarreo, y la mayoría de las direcciones de Bowie nos queda a un trayecto fácil por la Route 197 o el BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -12,7 +12,7 @@ Esos cuatro pies de altura de pared son parte de lo que hace tan práctico este 
 
 Este es el tamaño que la gente elige cuando el trabajo es real pero contenido a una sola casa. En Bowie, eso significa que algunos trabajos aparecen una y otra vez:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una casa de Belair entre dueños, o después de años de acumulación, llena un contenedor de 20 yardas justo a la medida sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una casa de Belair entre dueños, o después de años de acumulación, llena un contenedor de 20 yardas justo a la medida.
 - **Remodelaciones de varias habitaciones.** Una cocina y dos baños demolidos por completo, o una serie de recámaras con piso y tablaroca nuevos, es el trabajo clásico de 20 yardas en una casa de Levitt que va por su segunda o tercera renovación.
 - **Limpiezas de patrimonio.** Cuando una casa familiar de toda la vida en una de las primeras secciones de Belair — Somerset, Buckingham, Kenilworth, Foxhill, Tulip Grove — cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de techo típica de Belair cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

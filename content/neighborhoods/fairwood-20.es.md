@@ -1,6 +1,6 @@
 Fairwood es uno de los vecindarios más nuevos de Bowie, una comunidad planificada construida en gran parte entre 2004 y 2010 por constructores como NVHomes, Ryan Homes y Mid-Atlantic Builders sobre la antigua tierra de Fairview que alguna vez perteneció al exgobernador de Maryland Oden Bowie. Esa historia le da a Fairwood una identidad distintiva dentro del condado de Prince George's, pero para nuestros fines, el detalle que más importa es la época de construcción. Estas son casas de mediados de los 2000 con sótanos completos, cocinas gourmet y terrazas, sobre lotes de un cuarto de acre a lo largo de calles bordeadas de banquetas y en cul-de-sac. Veinte años después, esas casas están alcanzando ahora su primera gran ola de acabados de sótano y remodelaciones de toda la casa, y el roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar, y Fairwood nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia que es dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar, y Fairwood nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ El mayor impulsor de trabajo de contenedores en Fairwood es el sótano completo.
 
 Estos son los trabajos que surgen una y otra vez por todo Fairwood:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas: hasta se le apoda el tamaño "limpieza de casa completa". Desocupar una casa de Fairwood entre dueños, o antes de una renovación de arriba abajo, llena un de 20 yardas justo bien sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas: hasta se le apoda el tamaño "limpieza de casa completa". Desocupar una casa de Fairwood entre dueños, o antes de una renovación de arriba abajo, llena un de 20 yardas justo bien.
 - **Remodelaciones de varias habitaciones.** Una demolición de cocina y baños, o una serie de habitaciones que reciben pisos y panel de yeso nuevos, es el trabajo clásico de 20 yardas en una casa de mediados de los 2000 que llega a la edad en que los acabados empiezan a quedar anticuados. Sacar una cocina gourmet de calidad de constructor y uno o dos baños genera exactamente el volumen de escombros para el que se construyó un de 20.
 - **Limpiezas de patrimonio.** Cuando una casa de Fairwood de muchos años finalmente cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor, sótano incluido.
 - **Remociones de techo de tamaño mediano.** Una remoción de una sola capa de asfalto sobre una de estas casas contemporáneas de estilo Colonial Revival cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

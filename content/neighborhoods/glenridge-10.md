@@ -1,6 +1,6 @@
-Glenridge is one of the smallest pockets in all of Belair at Bowie — a late-phase "G-section" Levitt built in 1969, with only a couple dozen colonial homes lining quiet interior streets like Galaxy Lane and Gradys Walk. Every one of those houses is now past the 55-year mark, and that age shows up in the kind of work we get called for here: original kitchens and baths coming out, single-pane windows getting swapped, aging roofs stripped, and decades of garage and attic clutter finally hitting the curb. For a one-room project like that, the 10-yard roll-off is almost always the right call. It is our "garage cleanout" size — the smallest footprint we run — and it fits a single car spot on your driveway without making you pay for empty air you'll never fill.
+Glenridge is one of the smallest pockets in all of Belair at Bowie — a late-phase "G-section" Levitt built in 1969, with only a couple dozen colonial homes lining quiet interior streets like Galaxy Lane and Gradys Walk. Every one of those houses is now past the 55-year mark, and that age shows up in the kind of work we get called for here: original kitchens and baths coming out, single-pane windows getting swapped, aging roofs stripped, and decades of garage and attic clutter finally hitting the curb. For a one-room project like that, the 10-yard roll-off is almost always the right call. It is our "garage cleanout" size — the smallest footprint we run — and it fits a single car spot on your driveway.
 
-We're JP Roll-Off Service, a family-owned hauler. When you call, the family that runs JP Roll-Off answers the phone — not a call center — and Glenridge is an easy run for us up Route 197 or the BW Parkway. We dispatch every morning, so most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run when we have the can available.
+We're JP Roll-Off Service, a family-owned hauler. When you call, the family that runs JP Roll-Off answers the phone, and Glenridge is an easy run for us up Route 197 or the BW Parkway. We dispatch every morning, so most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run when we have the can available.
 
 ## Why the 10-yard fits Glenridge homes
 
@@ -36,7 +36,7 @@ Because we're family-run and dispatch locally, we can talk through timing with y
 
 ## A few honest tips before you book
 
-If your project is genuinely one room — a single bath, one bedroom of furniture, a garage — the 10-yard is the smart, economical pick. If you find yourself thinking "this might be the whole upstairs" or "we're also pulling out that old sunroom addition," call us and describe it; we'll tell you honestly whether to size up. We'd rather right-size the can on the first call than have you renting a second one.
+If your project is genuinely one room — a single bath, one bedroom of furniture, a garage — the 10-yard is the right pick. If you find yourself thinking "this might be the whole upstairs" or "we're also pulling out that old sunroom addition," call us and describe it; we'll tell you honestly whether to size up. We'd rather right-size the can on the first call than have you renting a second one.
 
 Heavy materials are the one thing to watch with the small can. A 10-yard gets heavy quickly with masonry, tile, and shingles, so if your debris is dense, mention it up front and we'll plan accordingly.
 

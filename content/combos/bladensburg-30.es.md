@@ -1,12 +1,12 @@
 Bladensburg concentra alrededor de 9,657 personas en aproximadamente una milla cuadrada de terreno, lo que la convierte en uno de los lugares más densos de este rincón del condado de Prince George's y en uno de los sitios más exigentes para asentar un contenedor grande. Cuando un trabajo en el pueblo es lo bastante grande como para necesitar un roll-off de 30 yardas — una demolición completa, un sitio comercial, una limpieza multifamiliar — la pregunta casi nunca es si los escombros van a caber. Es si el camión puede meter la caja, y si el suelo donde se asienta puede cargar el peso. En un lote apretado de Port Towns en la cabecera del Anacostia, esas son preguntas reales, y son las que resolvemos contigo antes de salir.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo. Bladensburg es un trayecto corto para nosotros, y el de 30 yardas es el contenedor que llevamos cuando una caja más pequeña solo significaría un segundo acarreo.
+Somos JP Roll-Off Service, una empresa familiar de acarreo. Bladensburg es un trayecto corto para nosotros, y el de 30 yardas es el contenedor que llevamos para los trabajos más grandes.
 
 ## Qué cabe en un contenedor de 30 yardas
 
 El de 30 yardas es una de las cajas más grandes que manejamos y la que la mayoría de la gente conoce como el tamaño "comercial y de demolición". Mide 22 pies de largo por 8 de ancho por 6 de alto y se traga aproximadamente 14 cargas de camioneta pickup de escombros. El precio es por material, así que llámanos para una cotización — los agregados pesados como tierra, concreto y asfalto solo se ofrecen en nuestras cajas de 10, 15 y 20 yardas. Cada contenedor de 30 yardas **incluye entrega, recogida a solicitud y un periodo de renta de 14 días**. Los días adicionales están disponibles por un cargo diario, y el material pesado como las tejas se cotiza por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas — así que solo pagas por lo que realmente tiras. La recogida es a solicitud; solo llama para programarla cuando termines.
 
-La razón para optar por un 30 en vez de un 20 es simple aritmética. Cuando estás demoliendo una estructura entera o despejando un edificio de varias unidades, un contenedor más pequeño se llena antes de que el trabajo esté a la mitad, y un segundo deja-y-acarrea cuesta más que subir de tamaño una sola vez. El de 30 yardas es alta capacidad en un solo contenedor — lo llenas, lo retiramos, terminaste.
+La razón para optar por un 30 en vez de un 20 es simple aritmética. Cuando estás demoliendo una estructura entera o despejando un edificio de varias unidades, un contenedor más pequeño se llena rápido. El de 30 yardas es alta capacidad en un solo contenedor — lo llenas, lo retiramos, terminaste.
 
 Lo único que el 30 pide a cambio es espacio. Con 22 pies de caja más el camión, necesita un acceso largo y recto para asentarse y recogerse con limpieza. En un pueblo tan denso, ese acceso es lo primero que preguntamos cuando llamas.
 
@@ -14,12 +14,12 @@ Lo único que el 30 pide a cambio es espacio. Con 22 pies de caja más el camió
 
 El parque habitacional de Bladensburg se inclina hacia mediados de siglo — el código postal 20710 tiene alrededor de 3,800 unidades de vivienda con un año medio de construcción cercano a 1969 y una fuerte proporción levantada en los años 50 y 60. Sobre eso se suman las cuadras más antiguas de Decatur Heights, trazadas en 1914 y 1917 a lo largo de Annapolis Road con sus bungalós de principios del 1900, y las casas unifamiliares Sunnybrook de 1947. Un parque envejecido como este es lo que impulsa el trabajo de gran calado, y estos son los trabajos donde el de 30 yardas se gana su lugar:
 
-- **Demolición completa.** Tirar una estructura hasta la losa produce estructura, techo, yeso y molduras todo a la vez. La capacidad de aproximadamente 14 cargas está hecha para ese volumen, donde una caja más pequeña significaría acarrear a mitad del trabajo.
+- **Demolición completa.** Tirar una estructura hasta la losa produce estructura, techo, yeso y molduras todo a la vez. La capacidad de aproximadamente 14 cargas está hecha para ese volumen.
 - **Obra de sitio comercial.** Annapolis Road (MD 450) es el principal corredor comercial de Bladensburg, y una construcción, demolición o despeje de mobiliario en ese tramo genera el tipo de escombros mixtos que un 30 yardas maneja en un solo contenedor.
 - **Acarreos de desechos a granel.** Cuando una sola propiedad ha acumulado más que una carga de limpieza normal, el 30 lo lleva en una sola pasada.
 - **Limpiezas multifamiliares.** Despejar varias unidades a la vez — entre inquilinos, después de una venta o en una entrega — llena un 30 yardas más o menos justo y mantiene todo el trabajo en un solo contenedor en lugar de preparar varios más pequeños.
 
-Si tu proyecto se parece más a la remodelación de un solo cuarto o a una limpieza modesta, una caja más pequeña te ahorrará dinero, y te lo diremos. El 30 es para los trabajos donde la capacidad es todo el punto.
+Si tu proyecto se parece más a la remodelación de un solo cuarto o a una limpieza modesta, una caja más pequeña es el mejor ajuste, y te lo diremos. El 30 es para los trabajos donde la capacidad es todo el punto.
 
 ## Logística local: ubicación, terreno y permisos
 
@@ -35,4 +35,4 @@ La ubicación es la pregunta central en casi todos los trabajos de Bladensburg, 
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off — no con un centro de llamadas. Dinos tu dirección en Bladensburg y qué estás emprendiendo, ya sea una demolición completa cerca de Port Towns, una demolición comercial en Annapolis Road o una limpieza multifamiliar junto a la frontera con Edmonston, y confirmaremos que el de 30 yardas es la opción correcta, hablaremos contigo sobre la ubicación y el terreno, y te cotizaremos en el momento. Localízanos en el **(301) 252-3586**.
+Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off. Dinos tu dirección en Bladensburg y qué estás emprendiendo, ya sea una demolición completa cerca de Port Towns, una demolición comercial en Annapolis Road o una limpieza multifamiliar junto a la frontera con Edmonston, y confirmaremos que el de 30 yardas es la opción correcta, hablaremos contigo sobre la ubicación y el terreno, y te cotizaremos en el momento. Localízanos en el **(301) 252-3586**.

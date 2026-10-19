@@ -1,12 +1,12 @@
 Mitchellville is not the old Bowie. While the original Levitt-built Belair sections date to the 1960s, Mitchellville's homes are a generation newer — most were built from the late 1970s through the 1990s and into the early 2000s, after Prince George's County rezoned the area's former tobacco and cattle farmland for housing between roughly 1979 and 1995. What grew on that land was big: larger Colonial Revivals, often with front columns, on half-acre to one-acre lots, organized into curving subdivisions like the gated Woodmore community off Enterprise Road. When a 25-yard roll-off rolls out bound for a 20721 address, it is almost always headed to something major on one of those big lots — a home addition, a whole-house remodel, a large roof, or a sizable cleanout. The 25-yard is built for the biggest residential jobs, and Mitchellville's roomy luxury Colonials are exactly the kind of homes that fill it.
 
-We are JP Roll-Off Service, a family-owned hauler, and Mitchellville is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into the Woodmore-area subdivisions to know how the big jobs out here actually unfold, gates and all.
+We are JP Roll-Off Service, a family-owned hauler, and Mitchellville is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into the Woodmore-area subdivisions to know how the big jobs out here actually unfold, gates and all.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Mitchellville a 25-yard for construction debris is **priced by material, so call for a quote (other materials priced separately)**, and that price includes delivery, pickup on request, and a 14-day rental. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The walls stand a full six feet, so the deep box swallows a lot of material, and a crew can still toss debris over the side without a ramp once the lower courses are loaded — there is meaningfully more room behind those walls than the mid-size containers offer.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The walls stand a full six feet, so the deep box swallows a lot of material, and a crew can still toss debris over the side without a ramp once the lower courses are loaded — there is meaningfully more room behind those walls than the mid-size containers offer.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. The good news in Mitchellville is that the long, wide driveways most homes here were built with were practically made for it — but it is still worth confirming the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 The age and scale of the housing stock is the story here. Because most Mitchellville homes were built between the late 1970s and the early 2000s, renovations out here are not 1960s teardowns — they are updates to 1980s, 1990s, and 2000s-era kitchens, baths, and finished basements that are now a couple of decades behind the times. On large Colonials at this price tier, those updates tend to be ambitious. These are the jobs the 25-yard is built for:
 
-- **Home additions.** Adding onto a large Colonial on a half-acre or full-acre lot throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a mid-project swap.
+- **Home additions.** Adding onto a large Colonial on a half-acre or full-acre lot throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** A full reworking of a 1980s-2000s-era home — kitchen, baths, flooring, and finished-basement materials all coming out at once — is a textbook 25-yard job. When a big house gets modernized room by room, the debris adds up fast, and one large container beats two trips.
 - **Large roofing tear-offs.** The bigger footprints of Mitchellville's Colonials mean bigger roofs. A large or multi-layer tear-off runs heavy, and shingle weight is quoted separately because weight matters.
 - **Commercial cleanouts.** When a larger property or a business in the area clears out material in bulk, the 25-yard handles it in one go.
 
-If your Mitchellville project is on the smaller side — a single-room redo, a bathroom refresh, or a routine basement declutter — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Mitchellville project is on the smaller side — a single-room redo, a bathroom refresh, or a routine basement declutter — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and gated access
 
@@ -33,4 +33,4 @@ If your Mitchellville project is on the smaller side — a single-room redo, a b
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Mitchellville address and what you are tackling — an addition on a Woodmore-area lot, a whole-house remodel of an 80s-or-90s-era Colonial, a large roof tear-off, or a bigger cleanout — and let us know if you are behind a gate so we can sort access ahead of time. We will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Mitchellville address and what you are tackling — an addition on a Woodmore-area lot, a whole-house remodel of an 80s-or-90s-era Colonial, a large roof tear-off, or a bigger cleanout — and let us know if you are behind a gate so we can sort access ahead of time. We will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

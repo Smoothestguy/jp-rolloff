@@ -6,7 +6,7 @@ The 25-yard box runs roughly 18 feet long, 8 feet wide and 6 feet tall — about
 
 In Chapel Forge specifically, that means jobs like a **home addition**, a **whole-house remodel**, a **large roofing tear-off**, or a **commercial cleanout**. The neighborhood's housing stock leans this way. Chapel Forge is one of the later, larger-home Levitt sections — ramblers of roughly 1,850 to 2,200-plus square feet rather than the smaller starter models in Bowie's earlier sections. Verified listings on Chapel Forge Drive show homes like the 1,849-square-foot 1966 rambler at 3705, the 1,943-square-foot home at 3804, and the 2,196-square-foot home at 4006. When a home that size gets a full gut, the debris adds up fast.
 
-A lot of that comes from the original Levitt finishes. These homes were built with the signature spatter-paint interiors — flat white walls oversprayed with gold, grey and white speckle to hide drywall imperfections — and the section introduced wood kitchen cabinets. Those original surfaces are exactly what gets torn out in a modernization, and a gut job produces drywall, plaster, cabinetry and trim debris by the truckload. A smaller container would have you calling for a swap halfway through. The 25-yard usually carries the whole job in one drop.
+A lot of that comes from the original Levitt finishes. These homes were built with the signature spatter-paint interiors — flat white walls oversprayed with gold, grey and white speckle to hide drywall imperfections — and the section introduced wood kitchen cabinets. Those original surfaces are exactly what gets torn out in a modernization, and a gut job produces drywall, plaster, cabinetry and trim debris by the truckload. The 25-yard usually carries the whole job in one drop.
 
 ## Measure twice before you book
 
@@ -39,6 +39,6 @@ Pricing on the 25-yard is per material, **priced by material for construction de
 
 ## Talk to the family that owns the trucks
 
-When you call JP Roll-Off Service, you're not working through a call center. You're talking to the people who own the company, dispatch the trucks, and know the difference between Chapel Forge's mid-1960s ramblers and the rest of Bowie. We'll help you confirm the 25-yard is the right size for your addition, remodel, roofing job, or cleanout, talk through placement on those modest Levitt lots, and get a container to your driveway — next-day when you order by 12 PM, and same-day may be available.
+When you call JP Roll-Off Service, you're talking to the people who own the company, dispatch the trucks, and know the difference between Chapel Forge's mid-1960s ramblers and the rest of Bowie. We'll help you confirm the 25-yard is the right size for your addition, remodel, roofing job, or cleanout, talk through placement on those modest Levitt lots, and get a container to your driveway — next-day when you order by 12 PM, and same-day may be available.
 
 Ready to book, or just want a straight answer on whether the 25 fits your driveway? Call us at **(301) 252-3586** and we'll take care of you.

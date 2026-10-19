@@ -14,7 +14,7 @@ So the 15 is a fit on two counts: it swallows a contained, one-room project in a
 
 Because the housing stock here is original mid-1960s Levitt — ramblers now 60-plus years old — the work that comes up is aging-home modernization and cleanout, not new-build debris. Chapel Forge was the section where Levitt introduced wood kitchen cabinets and finished interiors with the signature spatter paint (flat white walls oversprayed with gold, grey and white speckle to hide drywall seams). Those original finishes are exactly what people pull out today, and they fill a container in predictable ways. A 15-yard is sized right for projects that hit one part of the house at a time:
 
-- **Kitchen remodel.** Tearing out the original Levitt wood cabinets, counters, flooring and a wall of spatter-painted plaster or drywall from a Chapel Forge kitchen fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original Levitt wood cabinets, counters, flooring and a wall of spatter-painted plaster or drywall from a Chapel Forge kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on a rambler of this footprint sits comfortably in this size — these are modest mid-century roof spans, not sprawling new-construction rooflines.
 - **Two-bath gut.** Pulling tile, vanities, tubs and subfloor from a pair of bathrooms is a classic 15-yard job in a home on its second or third round of renovation.
 - **Basement cleanout.** Many of these homes finished their lower levels decades ago; clearing old paneling, carpet and 60 years of accumulation lands neatly in a 15.

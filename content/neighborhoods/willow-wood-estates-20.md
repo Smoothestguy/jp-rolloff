@@ -1,6 +1,6 @@
 Willow Wood Estates is one of Bowie's more discrete pockets — a compact subdivision of midsize single-family homes built in a tight window from roughly 1977 through 1983, with the broader area filling in through the 1970s and 1980s. That matters more than it sounds. Unlike the sprawling 1960s Levitt grid of "Belair at Bowie" that defines most of the city, Willow Wood is a later, smaller cohort of detached homes that all went up around the same time — and that are all hitting the 40-plus-year renovation cycle at once. When a uniform-age neighborhood ages together, it remodels together, and the 20-yard roll-off is the size most of that work lands on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Willow Wood Estates is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center, not an answering service. The family that runs JP Roll-Off answers the phone.
+We are JP Roll-Off Service, a family-owned hauler, and Willow Wood Estates is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks. The family that runs JP Roll-Off answers the phone.
 
 ## What fits in a 20-yard dumpster
 
@@ -16,7 +16,7 @@ A home built in 1977 or 1980 is squarely in the replacement cycle now. Original 
 
 Here are the jobs that come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing one of these midsize homes between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing one of these midsize homes between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** Tearing out an original late-'70s kitchen plus a bath or a couple of bedrooms is the classic 20-yard job here. The drywall, cabinetry, flooring, and trim debris from a multi-room gut on a 1,800-to-2,500-square-foot home is exactly the volume a 20 was built for.
 - **Estate cleanouts.** Many of these homes have held the same families since they were new. When one of those longtime homes changes hands, the 20-yard handles furniture, boxes, and a lifetime of household goods in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these midsize homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

@@ -14,7 +14,7 @@ So the 15 fits on two counts here: it swallows a contained, one-room project, an
 
 Two Rivers is recent construction — the final plan was approved around 2012 and builders like Classic Group, NVHomes, Ryan Homes, Brookfield, and Winchester were still putting up homes well after that. That shapes the work that comes up. You do not see many mid-century gut-rehabs out here; instead the demand skews toward owner-driven upgrades, basement and garage finishes, and finishing touches on newer homes. That is squarely 15-yard territory — larger debris from one part of the house at a time.
 
-- **Kitchen remodel.** Even on a newer Two Rivers home, the first owner-driven kitchen refresh — pulling the builder-grade cabinets, counters, and flooring, drywall and all — fills a 15-yard about right without paying for space you will not use.
+- **Kitchen remodel.** Even on a newer Two Rivers home, the first owner-driven kitchen refresh — pulling the builder-grade cabinets, counters, and flooring, drywall and all — fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on one of these contemporary rooflines sits comfortably in this size.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms is a classic 15-yard job, common as these homes hit the age for their first real refresh.
 - **Basement cleanout.** This is the signature driver in Two Rivers. Many of the single-family homes were sold with unfinished basements, and finishing one — or clearing out years of stored boxes, framing, and old carpet — lands neatly in a 15.

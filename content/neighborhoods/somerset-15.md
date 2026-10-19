@@ -14,7 +14,7 @@ It is the in-between size — bigger than a 10-yard quick cleanup, but still dri
 
 Because Somerset's housing stock is original 1960s Levitt, the jobs that come up here are renovation and remodel work, not new-build debris. A 15-yard is sized right for the ones that hit one part of the house at a time:
 
-- **Kitchen remodel.** Tearing out the original cabinets, counters, flooring, and a wall of plaster or drywall from a Levitt kitchen fills a 15-yard about right without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original cabinets, counters, flooring, and a wall of plaster or drywall from a Levitt kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on a Cape Cod or rancher of this size sits comfortably in this size — these are modest roof footprints, not sprawling new-construction spans.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms is a classic 15-yard job in a home that is on its second or third renovation.
 - **Basement cleanout.** Many of these homes finished their basements decades ago; clearing out old paneling, carpet, and the accumulation of 60 years lands neatly in a 15.

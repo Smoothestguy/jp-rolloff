@@ -1,12 +1,12 @@
 Jericho Park sits at the north end of Bowie, built around a 60-plus-acre city park and tucked between the suburbs and the natural areas along the Patuxent River about three miles from downtown. It is the city's large-lot, semi-rural edge — midcentury single-family homes mixed with newer contemporary farmhouse builds, custom houses, and multi-acre parcels near Bowie State University. That housing stock is exactly where the biggest jobs come from. So when a 25-yard roll-off rolls out bound for an address off Jericho Park Road, it is almost always headed to something major: a home addition, a whole-house remodel, a large roof tear-off, or a sizable cleanout. The 25-yard is built for the biggest residential jobs, and on Jericho Park's bigger lots and older custom-and-midcentury homes, it earns its keep.
 
-We are JP Roll-Off Service, a family-owned hauler, and Jericho Park is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's larger-lot edges to know how the big renovations actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Jericho Park is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's larger-lot edges to know how the big renovations actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material — construction debris and other materials are quoted separately, so call for a quote; every drop includes delivery, pickup on request, and a 14-day rental. Need it longer? Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The walls stand a full 6 feet here, taller than the mid-size containers, so there is meaningfully more room behind them — though on a box this deep a crew will often load from the rear door rather than tossing everything over the side.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The walls stand a full 6 feet here, taller than the mid-size containers, so there is meaningfully more room behind them — though on a box this deep a crew will often load from the rear door rather than tossing everything over the side.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. The good news in Jericho Park is that the lots were built for it — the long private driveways here swallow that length easily — but it is still worth confirming the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 The housing stock is the story here. Jericho Park runs to midcentury single-family homes alongside contemporary farmhouse-style new builds, with custom-built houses and multi-acre parcels in the mix. Listings in the area have included half-acre, 1.18-acre, 1.25-acre, and 1.5-acre lots — even a rare 8-acre parcel within walking distance of Bowie State University. Older midcentury homes age into heavy renovation work, the custom and new builds drive additions and ground-up debris, and the big parcels generate land and lot cleanouts. Those are the jobs the 25-yard is built for:
 
-- **Home additions.** Bumping out a midcentury rancher or adding onto a custom home throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a mid-project swap.
+- **Home additions.** Bumping out a midcentury rancher or adding onto a custom home throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** A full gut of an older Jericho Park home — kitchen, baths, flooring, and drywall all coming out at once — is a textbook 25-yard job. When a midcentury house gets modernized down to the studs, the debris adds up fast, and one large container beats two trips.
 - **Large roofing tear-offs.** Midcentury roofs reach the end of the line after enough decades, and the larger custom homes carry a lot of roof. Bigger or multi-layer tear-offs run heavy, so plan for shingle weight — heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial and large cleanouts.** When a bigger property, an estate on a multi-acre lot, or a business clearout near the university throws off material in bulk, the 25-yard handles it in one go.
 
-If your Jericho Park project is on the smaller side — a single-room redo, a bathroom refresh, or a routine garage cleanout — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Jericho Park project is on the smaller side — a single-room redo, a bathroom refresh, or a routine garage cleanout — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -33,4 +33,4 @@ If your Jericho Park project is on the smaller side — a single-room redo, a ba
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Jericho Park address and what you are tackling — an addition on a custom home, a whole-house gut of a midcentury rancher, a large roof tear-off, or a bigger cleanout on a multi-acre lot — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Jericho Park address and what you are tackling — an addition on a custom home, a whole-house gut of a midcentury rancher, a large roof tear-off, or a bigger cleanout on a multi-acre lot — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

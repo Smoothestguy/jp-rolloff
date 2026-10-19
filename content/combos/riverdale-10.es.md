@@ -1,4 +1,4 @@
-Cuando tienes un proyecto de una sola habitación en Riverdale Park y no quieres pagar por un contenedor que nunca vas a llenar, el roll-off de 10 yardas es el tamaño que hay que pedir. Es el contenedor más chico que manejamos en JP Roll-Off Service, y está hecho exactamente para el tipo de trabajo que más surge en este pueblo: vaciar una habitación, demoler un baño, llevarse escombro de jardín o reducir la casa de un padre. Somos una empresa familiar de transporte de escombros, y cuando llamas, te contesta la familia que opera JP Roll-Off. Sin call center, sin vueltas. Riverdale Park es un trayecto fácil para nosotros, y conocemos bien estas calles y estos parqueos.
+Cuando tienes un proyecto de una sola habitación en Riverdale Park, el roll-off de 10 yardas es el tamaño que hay que pedir. Es el contenedor más chico que manejamos en JP Roll-Off Service, y está hecho exactamente para el tipo de trabajo que más surge en este pueblo: vaciar una habitación, demoler un baño, llevarse escombro de jardín o reducir la casa de un padre. Somos una empresa familiar de transporte de escombros, y cuando llamas, te contesta la familia que opera JP Roll-Off. Riverdale Park es un trayecto fácil para nosotros, y conocemos bien estas calles y estos parqueos.
 
 ## Qué cabe en un contenedor de 10 yardas
 
@@ -8,7 +8,7 @@ El precio es por material, así que llámanos para una cotización según tu car
 
 ## Qué trabajos de Riverdale Park le quedan a este tamaño
 
-Por aquí a la gente le llama al de 10 yardas el tamaño de "limpieza de cochera", y no es casualidad. Está dimensionado para los cuatro trabajos que lo llenan sin dejarte con espacio vacío que pagaste:
+Por aquí a la gente le llama al de 10 yardas el tamaño de "limpieza de cochera", y no es casualidad. Está dimensionado para los cuatro trabajos que lo llenan:
 
 - **Limpieza de cochera.** Décadas de cajas guardadas, bicicletas viejas, muebles rotos y equipo de jardín caben cómodamente en un 10 yardas, y las paredes bajas significan que no andas levantando artículos pesados por encima de la cabeza.
 - **Remodelación de baño.** El parque de vivienda de Riverdale Park es genuinamente antiguo, con un año medio de construcción de 1943 y casas que se remontan a la década de 1890. Eso significa que la mayoría de los proyectos aquí son renovaciones más que obra nueva, y una demolición de un solo baño —azulejo viejo, tocador, tina y yeso arrancado— le cae justo al punto fuerte del de 10 yardas.
@@ -17,7 +17,7 @@ Por aquí a la gente le llama al de 10 yardas el tamaño de "limpieza de cochera
 
 Hay un trabajo más que surge aquí más que en la mayoría de los pueblos: la limpieza por inundación. Riverdale Park es una de las comunidades más propensas a inundarse del área. El Northeast Branch del río Anacostia lo cruza de lado a lado, y las tormentas fuertes han metido agua repetidamente a sótanos y plantas bajas. Cuando eso pasa, de repente estás lidiando con tablaroca empapada, pisos arruinados y muebles y electrodomésticos dañados por el agua que tienen que salir rápido. Un 10 yardas suele ser la opción correcta para vaciar un solo sótano o una habitación de planta baja inundados, manteniendo la limpieza en marcha para que el secado y la reconstrucción puedan empezar.
 
-Como tantas de estas casas son de estructura de madera anteriores a la Segunda Guerra Mundial, el trabajo de renovación aquí tiende a significar demolición: yeso viejo, materiales de la era knob-and-tube, listón y accesorios originales que salen antes de que entre nada nuevo. Si tu proyecto es más grande que una habitación, un 20 yardas podría servirte mejor, y con gusto lo platicamos en lugar de venderte de más. Pero para un alcance contenido, de una sola habitación, el de 10 yardas mantiene tu costo abajo y tu parqueo despejado.
+Como tantas de estas casas son de estructura de madera anteriores a la Segunda Guerra Mundial, el trabajo de renovación aquí tiende a significar demolición: yeso viejo, materiales de la era knob-and-tube, listón y accesorios originales que salen antes de que entre nada nuevo. Si tu proyecto es más grande que una habitación, un 20 yardas podría servirte mejor, y con gusto lo platicamos en lugar de venderte de más. Pero para un alcance contenido, de una sola habitación, el de 10 yardas mantiene tu parqueo despejado.
 
 ## Logística local, permisos y tiempo de traslado
 
@@ -29,6 +29,6 @@ Un par de notas prácticas para estas cuadras antiguas. Vamos a necesitar un lug
 
 ## Listos cuando tú lo estés
 
-Ya sea una cochera que llevas años queriendo despejar, un baño que por fin estás rehaciendo en una de las casas centenarias de Riverdale Park, un jardín lleno de escombro de tormenta o un sótano que tomó agua tras la última lluvia fuerte, el roll-off de 10 yardas es una forma directa y económica de llevártelo. Te diremos honestamente si es el tamaño correcto para tu carga y te llevaremos el contenedor rápido.
+Ya sea una cochera que llevas años queriendo despejar, un baño que por fin estás rehaciendo en una de las casas centenarias de Riverdale Park, un jardín lleno de escombro de tormenta o un sótano que tomó agua tras la última lluvia fuerte, el roll-off de 10 yardas es una forma directa de llevártelo. Te diremos honestamente si es el tamaño correcto para tu carga y te llevaremos el contenedor rápido.
 
 Llámanos al (301) 252-3586. Llegarás a la familia que maneja los camiones, no a un servicio de mensajes, y programaremos tu 10 yardas de Riverdale Park.

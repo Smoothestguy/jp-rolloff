@@ -1,4 +1,4 @@
-Cuando un proyecto en College Park es lo bastante pequeño como para caber en el ancho de un solo carro en el parqueo, el contenedor roll-off de 10 yardas casi siempre es la opción correcta. Es la caja más pequeña que manejamos — 12 pies de largo, 8 pies de ancho y apenas 4 pies de alto — y carga aproximadamente tres cargas de camioneta. Para la mayoría de las limpiezas de una sola habitación y los trabajos de demolición ligera, ese es justo el contenedor que necesitas sin pagar por aire vacío. Somos JP Roll-Off Service, una empresa familiar de acarreo, y el de 10 yardas es el tamaño que más dejamos para propietarios alrededor del campus de UMD, Berwyn, Old Town, Hollywood y Calvert Hills.
+Cuando un proyecto en College Park es lo bastante pequeño como para caber en el ancho de un solo carro en el parqueo, el contenedor roll-off de 10 yardas casi siempre es la opción correcta. Es la caja más pequeña que manejamos — 12 pies de largo, 8 pies de ancho y apenas 4 pies de alto — y carga aproximadamente tres cargas de camioneta. Para la mayoría de las limpiezas de una sola habitación y los trabajos de demolición ligera, ese es justo el contenedor que necesitas. Somos JP Roll-Off Service, una empresa familiar de acarreo, y el de 10 yardas es el tamaño que más dejamos para propietarios alrededor del campus de UMD, Berwyn, Old Town, Hollywood y Calvert Hills.
 
 ## Qué cabe en un contenedor de 10 yardas
 
@@ -29,6 +29,6 @@ En cuanto a llegar hasta ti: una entrega en College Park es un viaje rápido dir
 
 ## Por qué llamar a JP Roll-Off
 
-Somos una operación familiar, lo que significa que cuando llamas, contesta la familia que opera JP Roll-Off — sin centro de llamadas, sin guion, sin que te pasen de un lado a otro. Te ayudamos a averiguar si el de 10 yardas es de verdad el tamaño correcto para tu cochera, baño, jardín o proyecto de patrimonio, o si una caja diferente te ahorraría dinero o un segundo acarreo.
+Somos una operación familiar, lo que significa que cuando llamas, contesta la familia que opera JP Roll-Off. Te ayudamos a averiguar si el de 10 yardas es de verdad el tamaño correcto para tu cochera, baño, jardín o proyecto de patrimonio.
 
 Si estás despejando una cochera en Hollywood, demoliendo un baño en Berwyn, acarreando maleza de un lote de Old Town, o reduciendo una casa familiar cerca del corredor del campus, el de 10 yardas suele ser donde empieza la conversación. Llámanos al **(301) 252-3586** y bajaremos un contenedor por la Route 1 hasta tu parqueo — tu renta incluye entrega, recogida y un periodo de renta de 14 días, con los materiales pesados cotizados por separado y la recogida programada cuando nos llames.

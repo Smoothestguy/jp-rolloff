@@ -1,6 +1,6 @@
 Rockledge is the "R-section" of Bowie's Levitt-built Belair community — the neighborhood where, by the developer's old wayfinding scheme, every street name starts with the letter R. Rockledge Drive and Reston Lane are the confirmed examples, and longtime residents still identify their part of Bowie by that alliterative quirk. The section was built as one of Belair-at-Bowie's later phases, alongside Whitehall, Overbrook, and Yorktown, during the mid-to-late-1960s stretch of the broad Levitt buildout that ran roughly 1964 to 1968. That makes these detached single-family homes about 60 years old in 2026 — and that age is what drives most of the dumpster work we do here. The 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Rockledge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Rockledge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Rockledge is a uniform tract of 1960s Levitt detached single-family homes, and t
 
 Here are the jobs that come up again and again in Rockledge:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Rockledge Levitt home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing an original Rockledge Levitt home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** Tearing out original 1960s kitchen cabinetry, bathroom fixtures, and finishes across a couple of rooms at once is the classic 20-yard job here. The drywall, plaster, cabinet, and tile debris from a multi-room gut on a detached Levitt home is exactly the volume a 20 was built for.
 - **Estate cleanouts.** Rockledge has held many of the same families since the homes were new. When one of those longtime houses changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

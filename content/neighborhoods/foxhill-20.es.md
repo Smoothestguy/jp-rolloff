@@ -1,6 +1,6 @@
 Foxhill es la "sección F" de Belair at Bowie, y los letreros de las calles te lo dicen apenas entras: aquí cada calle empieza con la letra F, desde Foxhill Lane en adelante, que es justo como los vecinos ubican dónde viven dentro de la sección. Es uno de los primeros vecindarios que Levitt and Sons construyó en todo el desarrollo de Belair, con sus casas levantándose a principios de los años 60 y la sección terminada hacia 1964. Eso significa que estas casas tienen ya más de 60 años, y ese solo dato impulsa la mayor parte del trabajo de contenedores que hacemos aquí. Foxhill es un vecindario de casas Levitt originales que están listas para su segunda o tercera renovación de verdad, y el contenedor roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo, y Foxhill nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones, no con un call center.
+Somos JP Roll-Off Service, una empresa familiar de acarreo, y Foxhill nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Las casas de Foxhill salieron del puñado de modelos unifamiliares independiente
 
 Estos son los trabajos que aparecen una y otra vez en las calles con nombre de F:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas; hasta lo apodan el tamaño "whole-house cleanout". Vaciar una casa Levitt original de Foxhill entre dueños, o después de décadas de una sola familia viviendo en ella, llena un de 20 yardas justo a la medida sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas; hasta lo apodan el tamaño "whole-house cleanout". Vaciar una casa Levitt original de Foxhill entre dueños, o después de décadas de una sola familia viviendo en ella, llena un de 20 yardas justo a la medida.
 - **Remodelaciones de varios cuartos.** Un gut de cocina y baños, o una serie de recámaras a las que les ponen piso y tablaroca nuevos, es el trabajo clásico de 20 yardas en una casa Levitt de 60 años en su segunda o tercera renovación. Sacar una cocina Levitt original y uno o dos baños genera justo el volumen de escombros para el que se hizo un de 20.
 - **Limpiezas de patrimonio.** Foxhill ha conservado por décadas a muchas de sus familias dueñas originales. Cuando una de esas casas de toda la vida por fin cambia de manos, el de 20 yardas maneja muebles, cajas y basura del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de techo típica de la era Belair cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

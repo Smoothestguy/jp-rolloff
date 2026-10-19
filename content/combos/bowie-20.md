@@ -1,6 +1,6 @@
 Bowie is, more than just about any town in the DMV, a Levitt suburb. The heart of it is Belair at Bowie, the roughly 7,500 homes that Levitt and Sons built between 1960 and 1965 on the old 2,280-acre Belair Estate. They went up in a handful of repeating models — the Cape Cod, the Rancher, the three- and four-bedroom Colonials, the Country Clubber — and they all hit their milestones together. That is the quiet truth behind so much of the renovation work in this city: a synchronized wave of 60-plus-year-old homes now in their second or third round of kitchens, baths, roofs, additions, and basement finishing. The 20-yard roll-off is the size most of those projects land on, and it is one of the most versatile sizes we drop in Bowie.
 
-We are JP Roll-Off Service, a family-owned hauler, and most Bowie addresses are an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and most Bowie addresses are an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ Those four feet of wall height are part of what makes this size so workable. It 
 
 This is the size people reach for when the work is real but contained to one home. Around Bowie, that means a few jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing a Belair home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing a Belair home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job in a Levitt home that is on its second or third renovation.
 - **Estate cleanouts.** When a longtime family home in one of the early Belair sections — Somerset, Buckingham, Kenilworth, Foxhill, Tulip Grove — changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical Belair roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

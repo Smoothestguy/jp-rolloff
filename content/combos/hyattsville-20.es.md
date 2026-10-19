@@ -1,6 +1,6 @@
 Hyattsville es uno de los suburbios originales del tranvía de Washington, D.C. — trazado en la década de 1880, urbanizado hasta principios de los años 1940 y todavía con un parque de viviendas que va del estilo Queen Anne e italianizante al Second Empire, el Colonial Revival y los bungalows Craftsman que llenan tantas de sus calles. Las casas viejas como estas siempre están en movimiento: renovaciones completas, ampliaciones, traspasos de patrimonio y techos cansados que se desmontan. Para la mayor parte de ese trabajo, el contenedor roll-off de 20 yardas es el tamaño que encaja — lo bastante grande para un proyecto de verdad, lo bastante pequeño para caber en un parqueo. Es una de las cajas más versátiles que dejamos en Hyattsville.
 
-Somos JP Roll-Off Service, una empresa familiar, y la mayoría de las direcciones de Hyattsville nos queda a un recorrido corto. Cuando llamas, hablas con la familia que es dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar, y la mayoría de las direcciones de Hyattsville nos queda a un recorrido corto. Cuando llamas, hablas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -12,7 +12,7 @@ Las paredes de cuatro pies son la parte que la gente agradece. Son lo bastante b
 
 Este es el tamaño que la gente busca cuando el trabajo es de verdad pero todavía está contenido a una sola casa. En Hyattsville, un puñado de trabajos aparece una y otra vez:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. El parque antiguo de Hyattsville — buena parte de él de más de un siglo — acumula toda una vida de pertenencias, y vaciar una de estas casas entre dueños, o tras años de acumulación, llena un 20 yardas justo como debe ser sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. El parque antiguo de Hyattsville — buena parte de él de más de un siglo — acumula toda una vida de pertenencias, y vaciar una de estas casas entre dueños, o tras años de acumulación, llena un 20 yardas justo como debe ser.
 - **Remodelaciones de varias habitaciones.** Una renovación completa de cocina y dos baños, o una serie de habitaciones con piso y tablaroca nuevos, es el trabajo clásico de 20 yardas en estas casas de madera de finales de los 1880 a los 1940. El Distrito Histórico por sí solo alberga alrededor de 600 estructuras, incluyendo bungalows kit de Sears & Roebuck por catálogo de los años 1920, y ese parque más antiguo impulsa un flujo constante de renovaciones y restauraciones históricas.
 - **Limpiezas de patrimonio.** Cuando una casa familiar de toda la vida en el Distrito Histórico — Downtown, Hyattsville Hills o Castle Manor — cambia de manos, el de 20 yardas se encarga de muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción típica de techo de una casa unifamiliar cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

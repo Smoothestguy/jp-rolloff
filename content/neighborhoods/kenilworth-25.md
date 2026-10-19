@@ -6,7 +6,7 @@ Kenilworth is not a hard neighborhood to read, and that is exactly what makes th
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Kenilworth a 25-yard for construction debris includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, so just call to schedule your pickup when the load is ready.
 
-The jump up from a 20-yard is real volume. That capacity is what keeps a single container on site through a project that would otherwise need a second haul — a whole-house remodel, a home addition, a large roof, or a full commercial cleanout. The six-foot walls are tall, so plan to load through the rear swing door rather than tossing everything over the side, but there is meaningfully more room behind those walls.
+The jump up from a 20-yard is real volume. That capacity is sized for a whole-house remodel, a home addition, a large roof, or a full commercial cleanout. The six-foot walls are tall, so plan to load through the rear swing door rather than tossing everything over the side, but there is meaningfully more room behind those walls.
 
 The one piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. The good news in Kenilworth is that the neighborhood was built for it.
 
@@ -20,10 +20,10 @@ That standard private driveway is the whole game for a container this long. A 25
 
 Because the housing stock is now 60-plus years old and almost identical in age and model, the big projects here cluster around the same aging original features, house after house. These are the jobs that genuinely call for a 25-yard rather than something smaller:
 
-- **Home additions.** Adding a family room off the back of a Rancher or bumping out a Colonial on a "K" street throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is built to hold without a mid-project swap.
+- **Home additions.** Adding a family room off the back of a Rancher or bumping out a Colonial on a "K" street throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is built to hold.
 - **Whole-house remodels.** Taking an original Levitt model down to the studs — kitchen, baths, flooring, drywall, and decades of dated finishes all at once — is the textbook 25-yard job in Kenilworth, where so many homes are due for exactly this kind of comprehensive update.
 - **Large roofing tear-offs.** Bigger or multi-layer roofs run heavy, and asphalt shingle weight adds up fast. Heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, and that comes into play when an aging Levitt roof finally comes all the way off.
-- **Commercial cleanouts.** When a larger property changes hands or undergoes a full clear-out, the 25-yard swallows furniture, fixtures, and accumulated material in one container instead of forcing a second trip.
+- **Commercial cleanouts.** When a larger property changes hands or undergoes a full clear-out, the 25-yard swallows furniture, fixtures, and accumulated material in one container.
 
 If your project is a single-room remodel, a one-bath gut, or a focused garage cleanout, that is a smaller container's work, and we will tell you so up front rather than rent you more dumpster than the job needs. The 25-yard earns its keep on the major builds — the additions, the whole-house gut jobs, and the big roofs.
 

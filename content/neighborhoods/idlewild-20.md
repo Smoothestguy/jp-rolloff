@@ -1,6 +1,6 @@
 Idlewild is the "I-section" of Belair at Bowie, and like every Levitt section here it follows the alphabetical street-naming quirk the whole city is known for — addresses cluster around Idlewild Drive, where neighbors will tell you flat out that they live in the I-section. The homes behind those signs went up in the later Levitt wave between roughly 1964 and 1968, the same stretch that built neighboring sections like Whitehall, Rockledge, Overbrook, Yorktown and Victoria Heights. Property records along Idlewild Drive average a mid-1960s build year, right around 1965, which puts this housing stock near 60 years old. That single fact drives most of the dumpster work we do here, and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Idlewild is an easy run for us by way of Route 197 (Collington Road) or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Idlewild is an easy run for us by way of Route 197 (Collington Road) or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Idlewild was built in the Levitt era from a small set of repeating models — th
 
 Sixty years on, those original builds feel dated: standardized kitchens, original baths, layouts today's buyers want opened up. When an Idlewild home turns over or a longtime owner finally commits to modernizing, the work tends to be substantial but contained to one house — exactly the 20-yard's wheelhouse. Here are the jobs that come up again and again on the I-named streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Idlewild Levitt home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Idlewild Levitt home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job in a Levitt home on its second or third renovation. Because Idlewild homes come from a handful of repeating floor plans, tearing out an original kitchen and a bath or two generates a debris volume a 20 was built for.
 - **Estate cleanouts.** Idlewild has held many of the same families since the homes were new. When one of those longtime houses changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical Belair-era roof tear-off on these modest-footprint detached homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

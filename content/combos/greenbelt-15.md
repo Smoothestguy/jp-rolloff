@@ -1,6 +1,6 @@
 Most home projects in Greenbelt are not whole-house gut jobs. They are one room at a time: the kitchen that finally loses its tired cabinets, a worn roof getting torn off, a two-bath gut, or a basement cleanout before a finish job. That is exactly where the 15-yard roll-off earns its keep. It is the in-between size — a step up from the small 10-yard, still compact enough to live on a driveway, and sized for the single-room renovation that defines so much of the work happening across Greenbelt right now.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, not a call center, and Greenbelt is a short haul for us — your dumpster's not far behind.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, and Greenbelt is a short haul for us — your dumpster's not far behind.
 
 ## What fits in a 15-yard dumpster
 
@@ -12,7 +12,7 @@ Four feet of wall height is the part people appreciate once the work starts. It 
 
 Greenbelt's housing covers more eras than almost any other town its size, and each one feeds the kind of single-room work the 15-yard is built for.
 
-- **Kitchen remodel.** Pulling cabinets, countertops, flooring, and drywall from one kitchen fills a 15-yard about right without paying for space you won't use.
+- **Kitchen remodel.** Pulling cabinets, countertops, flooring, and drywall from one kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on a typical Greenbelt home fits comfortably — shingles are heavy, so tell us it is a roof job when you call and we will quote it accordingly. Heavier or multi-layer tear-offs may need the next size up, and we will tell you straight.
 - **Two-bath gut.** Tile, fixtures, vanities, and subfloor from a pair of bathrooms is a textbook 15-yard load.
 - **Basement cleanout.** Clearing a storage or finished lower level before a remodel or a sale.
@@ -35,4 +35,4 @@ In **Old Greenbelt**, the National Historic Landmark core, the housing is someth
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Greenbelt address and what you are tackling, whether it is a GHI kitchen in an Old Greenbelt court, a roof tear-off, a two-bath gut in Greenbriar, or a basement cleanout over at Greenbelt Station, and we will confirm the 15-yard is the right size, talk through staging, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Greenbelt address and what you are tackling, whether it is a GHI kitchen in an Old Greenbelt court, a roof tear-off, a two-bath gut in Greenbriar, or a basement cleanout over at Greenbelt Station, and we will confirm the 15-yard is the right size, talk through staging, and quote you on the spot. Reach us at **(301) 252-3586**.

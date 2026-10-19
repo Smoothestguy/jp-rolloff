@@ -1,4 +1,4 @@
-When a Greenbelt project is the size of one room, one garage, or one weekend, the 10-yard roll-off is the container that fits it without renting more steel than you'll ever fill. At roughly 12 feet long, 8 feet wide, and 4 feet tall, it swallows about three pickup-truck loads. It's our smallest footprint, which is exactly why it's the one Greenbelt homeowners reach for most: it tucks into a single car spot, slides onto a driveway apron, and handles a focused cleanout without you paying for empty air. We're JP Roll-Off Service, a family-owned hauler, and when you call, the family that runs JP Roll-Off picks up the phone.
+When a Greenbelt project is the size of one room, one garage, or one weekend, the 10-yard roll-off is the container that fits it. At roughly 12 feet long, 8 feet wide, and 4 feet tall, it swallows about three pickup-truck loads. It's our smallest footprint, which is exactly why it's the one Greenbelt homeowners reach for most: it tucks into a single car spot, slides onto a driveway apron, and handles a focused cleanout. We're JP Roll-Off Service, a family-owned hauler, and when you call, the family that runs JP Roll-Off picks up the phone.
 
 ## What fits in a 10-yard container
 
@@ -11,7 +11,7 @@ It earns its keep on jobs like these:
 - **Yard waste and trees** — branches, brush, and storm cleanup from a typical Greenbelt lot.
 - **Estate downsize** — clearing a parent's or relative's home one room at a time when you're sorting more than you're tossing.
 
-If your project is bigger than a room or two, a larger size is usually the smarter call. But for a contained, single-focus job, the 10-yard keeps the cost down and still leaves plenty of room.
+If your project is bigger than a room or two, a larger size is usually the better fit. For a contained, single-focus job, the 10-yard still leaves plenty of room.
 
 ## Which Greenbelt jobs suit this size
 
@@ -35,4 +35,4 @@ One of the simplest advantages of working with us is distance. We dispatch every
 
 ## Ready when you are
 
-If you've got a garage to clear, a bathroom to redo, a yard full of brush, or a home to downsize, the 10-yard roll-off is almost certainly the right size — and we'll tell you honestly if it isn't. As a family-owned business, we'd rather get you the container that fits than upsell you into steel you won't fill. Call us at **(301) 252-3586** and the family that runs JP Roll-Off will help you sort out placement and timing for your Greenbelt job. No call center, no runaround — just a quick conversation and a dumpster on its way.
+If you've got a garage to clear, a bathroom to redo, a yard full of brush, or a home to downsize, the 10-yard roll-off is almost certainly the right size — and we'll tell you honestly if it isn't. As a family-owned business, we'd rather get you the container that fits than upsell you. Call us at **(301) 252-3586** and the family that runs JP Roll-Off will help you sort out placement and timing for your Greenbelt job. Just a quick conversation and a dumpster on its way.

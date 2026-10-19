@@ -1,4 +1,4 @@
-When a job in Rockledge is big enough that a smaller bin would just mean a second haul, the 30-yard roll-off is the box you want sitting in the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Rockledge — the "R section" of Bowie's Levitt-built Belair community, where every street name starts with the letter R — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run — most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run.
+When a job in Rockledge is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want sitting in the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Rockledge — the "R section" of Bowie's Levitt-built Belair community, where every street name starts with the letter R — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run — most addresses here are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run.
 
 ## What the 30-yard holds
 
@@ -10,12 +10,12 @@ One honest word on weight. The 30-yard's volume fills up fastest with bulky, lig
 
 Rockledge is one of the later sections of the Levitt-built Belair at Bowie development, put up during the neighborhood's mid-to-late-1960s growth alongside Whitehall, Overbrook, and Yorktown. That makes the housing here a uniform tract of 1960s detached single-family homes — practical mid-century builds that came standard with natural gas heat, copper plumbing, and central air. Six decades on, those original layouts and finishes are dated, and the work that fills a 30-yard in Rockledge is almost always a modernization of an aging Levitt house rather than new construction. The big jobs break down like this:
 
-- **Full demolition.** Gutting one of these 60-year-old homes down to the studs — pulling the original kitchen, taking out interior walls, clearing a long-finished basement, or removing an old addition — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** Gutting one of these 60-year-old homes down to the studs — pulling the original kitchen, taking out interior walls, clearing a long-finished basement, or removing an old addition — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** Contractor tear-outs and tenant turnovers throw off a continuous stream of fixtures, flooring, ceiling material, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** Whole-house clear-outs, estate cleanups, and decades of accumulated material in a long-held family home pile up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once — old appliances, carpet, mattresses, and tenant debris together — is exactly the volume the 30-yard was built to handle.
 
-For a single-room remodel or a routine garage cleanout in Rockledge, a smaller container is almost always the better fit. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For a single-room remodel or a routine garage cleanout in Rockledge, a smaller container is almost always the better fit. The 30-yard shines when the job calls for that much capacity.
 
 ## Placement on Rockledge's driveways
 
@@ -27,6 +27,6 @@ A 30-yard does ask for a longer, clearer run-up than the smaller sizes — it is
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Rockledge project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, how the 14-day rental works (additional days are available for a daily charge, and heavy material is quoted separately by weight), and exactly how we will set it on your driveway off one of the R streets.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Rockledge project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, how the 14-day rental works (additional days are available for a daily charge, and heavy material is quoted separately by weight), and exactly how we will set it on your driveway off one of the R streets.
 
-If you have a big job in Rockledge and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Rockledge, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.

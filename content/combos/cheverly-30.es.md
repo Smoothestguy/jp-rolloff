@@ -1,4 +1,4 @@
-Cuando un proyecto en Cheverly significa derribar una casa hasta los montantes, vaciar una propiedad de arriba abajo, o acarrear el bulto pesado de un trabajo comercial, el contenedor roll-off de 30 yardas es el tamaño que te evita pagar por un segundo acarreo. Es uno de los contenedores más grandes que manejamos, y en los trabajos grandes normalmente sale más asequible y más rápido que llenar dos contenedores más pequeños. Somos JP Roll-Off Service, una empresa familiar de transporte, y Cheverly es un trayecto rápido para nuestros camiones. Cuando llamas, la familia que opera JP Roll-Off contesta, no un centro de llamadas.
+Cuando un proyecto en Cheverly significa derribar una casa hasta los montantes, vaciar una propiedad de arriba abajo, o acarrear el bulto pesado de un trabajo comercial, el contenedor roll-off de 30 yardas es el tamaño para el trabajo. Es uno de los contenedores más grandes que manejamos. Somos JP Roll-Off Service, una empresa familiar de transporte, y Cheverly es un trayecto rápido para nuestros camiones. Cuando llamas, la familia que opera JP Roll-Off contesta.
 
 ## Qué cabe en un contenedor de 30 yardas
 
@@ -12,12 +12,12 @@ Algo que vale la pena saber de parqueo: una caja de 30 yardas es larga, y el cam
 
 El parque de viviendas de Cheverly está dominado por casas unifamiliares independientes, gran parte construido entre 1921 y los años 60, mezclando casas kit centenarias con Cape Cods, Colonial Revivals, ramblers, y casas ranch y split-level de mediados de siglo. La mayoría de las remodelaciones de un solo cuarto en estas casas caben en un contenedor más pequeño, pero los trabajos que requieren un 30 yardas son los pesados, y un pueblo viejo como este produce muchos de ellos:
 
-- **Demolición completa.** Bajar una casa, una cochera o una ampliación grande hasta la losa genera un volumen tremendo de escombros mixtos. El de 30 yardas absorbe armazón, revestimiento estructural, techo y materiales interiores sin obligarte a apilar montones y esperar un cambio.
+- **Demolición completa.** Bajar una casa, una cochera o una ampliación grande hasta la losa genera un volumen tremendo de escombros mixtos. El de 30 yardas absorbe armazón, revestimiento estructural, techo y materiales interiores.
 - **Demolición de casa completa o limpieza de patrimonio.** Cuando se vacía una casa entera o se desnuda hasta los montantes, un solo contenedor de 30 yardas a menudo hace en una entrega lo que llevaría varias rondas con un 10 o 15 yardas. Las muchas casas familiares de mucho tiempo y de varias décadas de Cheverly son exactamente el tipo de propiedad que llena una caja grande rápido.
 - **Trabajo en sitios comerciales e institucionales.** Cheverly mezcla calles residenciales con propiedades de comercio ligero e institucionales, y grandes sitios locales como el antiguo campus del hospital en Hospital Drive son el tipo de contexto que genera escombros de limpieza comercial y demolición. Para un contratista o administrador de propiedades, el de 30 yardas es el caballo de batalla en estos trabajos.
 - **Residuos a granel y limpiezas de varias unidades.** Vaciar una propiedad de varias unidades, una rotación grande de renta, o una propiedad cargada con años de bulto acumulado es donde la capacidad rinde. Catorce cargas de camioneta de muebles, accesorios y escombros generales entran en un solo contenedor.
 
-Si tu trabajo es un solo baño, un cuarto, o una renovación apretada de casa kit lidiando con yeso y listones, un 15 o 20 yardas suele ser el ajuste más inteligente. El de 30 yardas se gana su lugar cuando un contenedor más pequeño significaría un segundo viaje.
+Si tu trabajo es un solo baño, un cuarto, o una renovación apretada de casa kit lidiando con yeso y listones, un 15 o 20 yardas suele ser el mejor ajuste. El de 30 yardas se gana su lugar en los trabajos más grandes.
 
 ## Logística local, permisos y tiempo de trayecto
 

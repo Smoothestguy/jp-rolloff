@@ -1,6 +1,6 @@
 Most of the work that fills a roll-off in Takoma Park is not new construction — it is one room at a time inside a century-old house. The kitchen that finally loses its 1980s cabinets, a worn roof getting torn off down to the deck, a pair of dated bathrooms gutted to the studs, or a basement cleared out before a finish job. That is exactly where the 15-yard earns its keep. It is the in-between size: a step up from the small 10-yard, still compact enough to live on a driveway, and sized for the single-room renovation that defines so much of the work happening across this old streetcar suburb.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, not a call center, and Takoma Park is a short run for us — your dumpster's not far behind.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, and Takoma Park is a short run for us — your dumpster's not far behind.
 
 ## What fits in a 15-yard dumpster
 
@@ -12,7 +12,7 @@ Four feet of wall height is the part people appreciate once the work starts. It 
 
 Takoma Park is one of the Washington area's oldest planned streetcar suburbs, founded in 1883, and its historic district holds more than 600 contributing buildings dating from the 1880s to the 1930s. The practical result is that roll-off projects here are disproportionately renovations and additions to century-old homes rather than ground-up builds. The dominant stock is late-Victorian and early-20th-century — Queen Anne and Stick/Shingle Victorians with ornate woodwork and front porches, Colonial Revival Foursquares, and Craftsman bungalows largely built in the 1920s or earlier. Those older houses drive exactly the single-room work the 15-yard is built for.
 
-- **Kitchen remodel.** Pulling cabinets, countertops, flooring, and plaster or drywall from one kitchen fills a 15-yard about right without paying for space you won't use.
+- **Kitchen remodel.** Pulling cabinets, countertops, flooring, and plaster or drywall from one kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on a typical Takoma Park home fits comfortably — shingles are heavy, so tell us it is a roof job when you call and we will quote it accordingly. Heavier or multi-layer tear-offs may need the next size up, and we will tell you straight.
 - **Two-bath gut.** Tile, fixtures, vanities, and subfloor from a pair of bathrooms is a textbook 15-yard load — and common in homes where knob-and-tube and old plaster are coming out at the same time.
 - **Basement cleanout.** Clearing a storage or finished lower level before a remodel or a sale.
@@ -35,4 +35,4 @@ In **Old Takoma**, the historic commercial heart along Carroll and Laurel Avenue
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Takoma Park address and what you are tackling, whether it is a kitchen remodel in Old Takoma, a roof tear-off on a North Takoma Victorian, a two-bath gut in Hampshire Knolls, or a basement cleanout near the Maple Avenue corridor, and we will confirm the 15-yard is the right size, talk through a tree-safe placement, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Takoma Park address and what you are tackling, whether it is a kitchen remodel in Old Takoma, a roof tear-off on a North Takoma Victorian, a two-bath gut in Hampshire Knolls, or a basement cleanout near the Maple Avenue corridor, and we will confirm the 15-yard is the right size, talk through a tree-safe placement, and quote you on the spot. Reach us at **(301) 252-3586**.

@@ -1,6 +1,6 @@
 La mayoría de los proyectos en Cheverly llegan de un cuarto a la vez, no como demoliciones de casa completa. Es la cocina a la que por fin le sacan sus gabinetes anticuados, la remoción de techo en una Cape Cod que ya desgastó otro techo, la demolición de dos baños en un rambler de los años 50, o un sótano vaciado antes de terminarlo. Ahí es exactamente donde el contenedor roll-off de 15 yardas se gana su lugar. Es el tamaño intermedio: un paso arriba del pequeño de 10 yardas, todavía compacto para vivir en un parqueo, y dimensionado para la renovación de un solo cuarto que define gran parte del trabajo que sucede en esta pequeña comunidad residencial arbolada de casas unifamiliares históricas.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off, no con un centro de llamadas, y Cheverly nos queda a un corto trayecto de 20 minutos, así que sabemos cómo se desarrollan estos trabajos en las calles sinuosas y arboladas del pueblo.
+Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off, y Cheverly nos queda a un corto trayecto de 20 minutos, así que sabemos cómo se desarrollan estos trabajos en las calles sinuosas y arboladas del pueblo.
 
 ## Qué cabe en un contenedor de 15 yardas
 
@@ -12,7 +12,7 @@ Los cuatro pies de altura de pared son la parte que la gente llega a apreciar un
 
 El parque de viviendas de Cheverly está dominado por casas unifamiliares independientes construidas en gran parte entre 1921 y los años 60: comenzando con 34 casas construidas por el desarrollador de 1921 a 1925, y luego completándose con Cape Cods, Colonial Revivals, ramblers, y casas ranch y split-level de mediados de siglo. Esa mezcla coloca gran parte del trabajo de renovación del pueblo justo en territorio de 15 yardas: no la demolición de casa completa, sino el solo cuarto o el solo sistema que se rehace en una casa que tiene décadas, a veces un siglo, de antigüedad.
 
-- **Remodelación de cocina.** Sacar gabinetes originales, encimeras, pisos y panel de yeso de una sola cocina llena un contenedor de 15 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Remodelación de cocina.** Sacar gabinetes originales, encimeras, pisos y panel de yeso de una sola cocina llena un contenedor de 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de asfalto de una sola capa en uno de estos techos viejos cabe cómodamente — las tejas pesan, así que dinos que es un trabajo de techo cuando llames y lo cotizaremos según corresponda. Las remociones más pesadas o de varias capas pueden necesitar el siguiente tamaño, y te lo diremos de frente.
 - **Demolición de dos baños.** Azulejo, accesorios, tocadores y subsuelo de un par de baños es una carga de 15 yardas de manual.
 - **Limpieza de sótano.** Vaciar un sótano de almacenamiento o terminado antes de una remodelación o una venta.
@@ -29,4 +29,4 @@ Cheverly también alberga la mayor colección documentada del condado de Prince 
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off, no con un centro de llamadas. Dinos tu dirección en Cheverly y lo que estás enfrentando, ya sea una remodelación de cocina, una remoción de techo, una demolición de dos baños, o una limpieza de sótano en una de las casas históricas del pueblo, y confirmaremos que el de 15 yardas es el tamaño correcto, conversaremos sobre el despeje de árboles y la pendiente del parqueo, y te cotizaremos en el momento. Comunícate con nosotros al **(301) 252-3586**.
+Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off. Dinos tu dirección en Cheverly y lo que estás enfrentando, ya sea una remodelación de cocina, una remoción de techo, una demolición de dos baños, o una limpieza de sótano en una de las casas históricas del pueblo, y confirmaremos que el de 15 yardas es el tamaño correcto, conversaremos sobre el despeje de árboles y la pendiente del parqueo, y te cotizaremos en el momento. Comunícate con nosotros al **(301) 252-3586**.

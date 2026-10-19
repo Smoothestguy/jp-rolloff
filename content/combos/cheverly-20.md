@@ -1,6 +1,6 @@
 Cheverly is one of the more distinctive towns we serve — a small, tree-lined bedroom community of historic single-family homes, deliberately planned in the early 1900s as an "island of green" on rolling, wooded contours rather than a flat grid. The housing stock runs from the 34 original developer-built houses of 1921 to 1925 through Cape Cods, Colonial Revivals, ramblers, and mid-century ranch and split-levels of the 1950s and 60s. That mix of century-old and post-war homes, almost all detached on generous lots, is exactly the kind of place where the 20-yard roll-off earns its reputation. When a Cheverly homeowner is gutting more than one room, clearing out a family home, or tearing off a mid-size roof, the 20-yard is the size most of them land on — and rarely regret.
 
-We are JP Roll-Off Service, a family-owned hauler, and Cheverly is a short run for us. When you call, you get the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Cheverly is a short run for us. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ The long, low footprint is the part people underestimate. At four feet of wall h
 
 This is the size people reach for when the work is real but contained to one home. Around Cheverly, that means a few jobs come up again and again:
 
-- **Whole-house cleanouts.** The 20-yard's best-known role. Clearing out one of the town's detached single-family homes between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** The 20-yard's best-known role. Clearing out one of the town's detached single-family homes between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job. In a 1950s or 60s rambler or split-level on its second or third renovation, that is the typical haul.
 - **Estate cleanouts.** When a longtime family home changes hands, the 20-yard handles furniture, boxes, and household debris in a single container — a common need in a settled community where many homes have stayed in the same family for decades.
 - **Mid-size roofing tear-offs.** A typical single-layer asphalt tear-off on one of these homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

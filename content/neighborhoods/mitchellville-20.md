@@ -1,6 +1,6 @@
 Mitchellville is the part of Bowie that does not look like the rest of Bowie. While the original Belair at Bowie sections were Levitt-built starter homes from the early 1960s, Mitchellville rose a generation later — most of its houses went up from the late 1970s through the 1990s and into the early 2000s, after Prince George's County rezoned the area's former tobacco and cattle farmland for residential use between roughly 1979 and 1995. What got built on that farmland was bigger and grander: large Colonial Revivals with front columns, set on half-acre to one-acre lots along curving subdivision streets, much of it inside the gated, country-club community of Woodmore. That housing stock is exactly why the 20-yard roll-off is the workhorse size out here, and why a few things about delivery in Mitchellville work differently than they do in older Bowie.
 
-We are JP Roll-Off Service, a family-owned hauler, and Mitchellville is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Mitchellville is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Because Mitchellville's homes were built largely in the 1980s, 1990s, and early 
 
 The neighborhood's affluence reinforces it. Mitchellville is one of the wealthiest predominantly African-American communities in the country, with high homeownership and the kind of discretionary budget that fuels real remodels and careful estate work rather than patch jobs. Here are the jobs that come up again and again across Woodmore Meadows, Woodmore South, Kingsford, and the rest of the subdivisions:
 
-- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing one of these larger Colonials — between owners, before a sale, or after years of accumulation in a four- or five-bedroom house with a finished basement — fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing one of these larger Colonials — between owners, before a sale, or after years of accumulation in a four- or five-bedroom house with a finished basement — fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths update, or a run of bedrooms and a basement getting new flooring and drywall, is the classic 20-yard job in a 1990s-era home reaching its first major modernization. Pulling an original kitchen plus a bath or two generates exactly the debris volume a 20 was built for.
 - **Estate cleanouts.** Many Mitchellville homes have been held by the same families since the subdivisions were new. When one of those large homes changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these homes generally fits, though the larger roof footprints here are worth a quick conversation before we drop the can.

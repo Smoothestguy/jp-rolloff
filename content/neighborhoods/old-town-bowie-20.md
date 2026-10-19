@@ -1,6 +1,6 @@
 Old Town Bowie is Bowie's original core — the rectilinear grid platted in 1870 by developer Benjamin Plumb as "Huntington City," laid out around the Baltimore & Potomac Railroad junction with tree-named streets like Chestnut Avenue running one way and numbered streets crossing them. It predates the 1960s Levitt-built sections of Bowie by roughly 90 years, and it shows: the housing stock is predominantly wood-frame, much of it dating from around 1880 onward, with Victorian-era I-houses, front-gabled homes, American Foursquares, bungalows, and Cape Cods packed onto small town lots along narrow streets. When one of those century-old frame houses finally comes due for a gut-renovation, an estate clear-out, or a roof and siding tear-off, the 20-yard roll-off is the size most of those jobs land on — and that is the work we do here most.
 
-We are JP Roll-Off Service, a family-owned hauler, and Old Town Bowie is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Old Town Bowie is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Old Town Bowie's homes are old, and old frame houses generate a particular kind 
 
 Here are the jobs that come up again and again in Old Town Bowie, and they fall squarely in the 20-yard's wheelhouse:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing one of these older frame homes between owners, or after decades of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing one of these older frame homes between owners, or after decades of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** Tearing out original plaster, lath, trim, and dated kitchens and baths across several rooms of one of these century-old houses is the classic 20-yard job here. A gut on a Victorian I-house or Foursquare produces exactly the volume a 20 was built for.
 - **Estate cleanouts.** Old Town Bowie's small-lot, close-knit character means many of these houses have stayed in the same hands for generations. When one of those longtime homes changes hands, the 20-yard handles furniture, boxes, and a full lifetime of household belongings in a single container.
 - **Mid-size roofing and siding tear-offs.** Wood-frame homes of this era frequently need both the roof and the wood or asphalt siding pulled. A single-layer roof tear-off on one of these houses fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

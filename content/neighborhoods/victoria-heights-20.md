@@ -6,7 +6,7 @@ Here's why this size fits this neighborhood so well, and what you can actually e
 
 Victoria Heights is one of the last detached, full-size sections of Levitt & Sons' Belair at Bowie development, built in the mid-to-late 1960s as the final wave before Levitt shifted toward townhomes. That timing matters more than it sounds. While the early Belair sections were filled with smaller starter Cape Cods, Victoria Heights got the larger 1960s models — ramblers, Colonials, split-levels, and the big Country Clubber. These are full-size houses, and they're now 55 to 60 years old, which means a lot of them are hitting their first or second major renovation cycle all at once.
 
-That's exactly the kind of work the 20-yard handles best. It's our "whole-house cleanout" size: roughly 22 feet long, 8 feet wide, and 4 feet tall, holding about nine pickup-truck loads of debris. For a single bedroom or a small bathroom, it would be overkill. For a true gut job spread across several rooms, or the contents of an entire house, it's the sweet spot — big enough that you're not calling for a swap halfway through, but not so big that it dominates the property or your budget.
+That's exactly the kind of work the 20-yard handles best. It's our "whole-house cleanout" size: roughly 22 feet long, 8 feet wide, and 4 feet tall, holding about nine pickup-truck loads of debris. For a single bedroom or a small bathroom, it would be overkill. For a true gut job spread across several rooms, or the contents of an entire house, it's the sweet spot — big enough for the whole job, but not so big that it dominates the property.
 
 ## Jobs this size is built for
 
@@ -17,7 +17,7 @@ When folks in Victoria Heights book a 20-yard from us, it's usually one of a few
 - **Estate cleanouts.** When a longtime family home changes hands, decades of belongings have to go. These are some of the most common calls we get out of the older Levitt sections, and we try to handle them with the patience the situation deserves.
 - **Mid-size roofing.** A tear-off on one of these 1960s rooflines, where you need the weight capacity and the volume but aren't dealing with a sprawling new-construction footprint.
 
-If your project is really only one room, ask us about the 10-yard instead — no sense paying for space you won't fill. And if you're taking a Country Clubber or a larger split-level all the way down to the studs across the whole house, the 30-yard might serve you better. We'll tell you honestly which way to lean; we'd rather get you the right box once than rent you the wrong one twice.
+If your project is really only one room, ask us about the 10-yard instead. And if you're taking a Country Clubber or a larger split-level all the way down to the studs across the whole house, the 30-yard might serve you better. We'll tell you honestly which way to lean.
 
 ## It fits the driveway — and that usually means no permit
 

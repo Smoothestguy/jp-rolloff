@@ -14,7 +14,7 @@ So the 15 is a fit on two counts: it swallows a contained, one-room project in a
 
 Because the housing stock here is original 1960s Levitt — Ranchers, Capes and Colonials now 60-plus years old — the work that comes up is aging-home renovation and cleanout, not new-build debris. A 15-yard is sized right for the projects that hit one part of the house at a time:
 
-- **Kitchen remodel.** Tearing out the original cabinets, counters, flooring and a wall of plaster or drywall from a Levitt kitchen fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original cabinets, counters, flooring and a wall of plaster or drywall from a Levitt kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on a Rancher or Cape of this footprint sits comfortably in this size — these are modest mid-century roof spans, not sprawling new-construction rooflines.
 - **Two-bath gut.** Pulling tile, vanities, tubs and subfloor from a pair of bathrooms is a classic 15-yard job in a home on its second or third round of renovation.
 - **Basement cleanout.** Many of these homes finished their basements decades ago; clearing old paneling, carpet and 60 years of accumulation lands neatly in a 15.

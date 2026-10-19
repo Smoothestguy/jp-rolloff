@@ -1,6 +1,6 @@
 When folks in Laurel call us about a dumpster and aren't quite sure what size they need, the 20-yard is one of the first we point to. It's one of our most versatile sizes, and it's the one they rarely regret. At 22 feet long, 8 feet wide, and 4 feet tall, it holds roughly nine pickup-truck loads. Pricing is per material: construction debris is quoted separately from other materials, so call for a quote on your job. That quote includes delivery and a 14-day rental, with pickup on request when you call to schedule. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick, and shingles are quoted separately because weight matters.
 
-We're JP Roll-Off Service, a family-owned hauler, and Laurel is a straight shot up Route 1 for us. When you call (301) 252-3586, you reach the people who own the trucks, not a call center reading from a script. That matters in a town like Laurel, where the right answer often depends on exactly which street your house sits on.
+We're JP Roll-Off Service, a family-owned hauler, and Laurel is a straight shot up Route 1 for us. When you call (301) 252-3586, you reach the people who own the trucks. That matters in a town like Laurel, where the right answer often depends on exactly which street your house sits on.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ A few projects come up again and again around Laurel, and the 20-yard fits almos
 
 **Whole-house and estate cleanouts.** South Laurel grew out of a post-WWII housing boom that turned farmland into family subdivisions, and a lot of those 1950s and '60s ranches and split-levels are changing hands now. When a home in that stretch needs a full clear-out, a 20-yard parked in the private driveway is usually all it takes. North Laurel, over in Howard County, has its own version of this: the Maple Lawn area and 55+ communities like Maple Highlands generate a steady stream of downsizing cleanouts, and the 20-yard is right-sized for emptying a home as someone moves to a smaller place.
 
-**Multi-room remodels.** Laurel's housing stock is heavy on 1970s-through-'90s townhomes and condos, with a citywide median build year of 1985. A lot of those homes are hitting renovation age now. Pulling kitchens, bathrooms, and old flooring out of a townhome generates more debris than people expect, and a 20-yard absorbs a multi-room remodel without needing a mid-job swap.
+**Multi-room remodels.** Laurel's housing stock is heavy on 1970s-through-'90s townhomes and condos, with a citywide median build year of 1985. A lot of those homes are hitting renovation age now. Pulling kitchens, bathrooms, and old flooring out of a townhome generates more debris than people expect, and a 20-yard absorbs a multi-room remodel.
 
 **Older-home gut renovations.** The Old Town and Main Street historic district still has 1840s mill-workers' homes and 1890s Victorians, going back to the days when Nicholas Snowden's grist mill grew into a cotton mill and mill president Horace Capron built housing for close to 300 workers. Interior renovations in those homes often mean plaster-and-lath demo, knob-and-tube wiring, and other old-housing debris, which is exactly the kind of mixed, awkward load a roll-off handles well.
 

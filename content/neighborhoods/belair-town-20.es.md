@@ -1,6 +1,6 @@
 Belair Town es uno de los pocos enclaves densos de muro compartido dentro del Belair at Bowie de Levitt and Sons — la cuarta y última comunidad planificada de la posguerra de la firma. Mientras que la mayor parte de Belair se llenó de ramblers y split-levels independientes, Belair Town se levantó como unas 300 unidades de casas adosadas, construidas en dos fases entre 1968 y 1970 y flanqueando las tiendas del lado norte de Annapolis Road (MD 450). Esas casas adosadas tienen ahora más de 50 años, y es exactamente por eso que el roll-off de 20 yardas es el tamaño que la mayoría de los proyectos aquí terminan necesitando. Es el contenedor que maneja una renovación de verdad o una limpieza completa sin abrumar los frentes apretados y los espacios de estacionamiento asignados que definen este vecindario.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y Belair Town nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones — no con un centro de llamadas, ni con un despachador leyendo un guion.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y Belair Town nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -10,16 +10,16 @@ Esos muros de cuatro pies importan más de lo que la gente espera. Los muros son
 
 ## Por qué el de 20 yardas encaja específicamente con Belair Town
 
-Las casas adosadas de Belair Town son modestas en pies cuadrados — de unos 918 a 1,538 pies cuadrados con dos o tres recámaras — pero ahora tienen más de 50 años, y esa construcción de la era Levitt de finales de los sesenta está de lleno en la ventana donde cocinas, baños, sótanos y techos originales vencen todos a la vez. Cuando un dueño finalmente lleva una de estas unidades hasta los cimientos, o una familia vacía una casa de mucho tiempo para entregarla, los escombros se acumulan rápido incluso en una huella más pequeña. Un cambio de un solo baño quizá solo necesite un de 10 yardas, pero los proyectos que la gente realmente hace en Belair Town tienden a ser más grandes que eso.
+Las casas adosadas de Belair Town son modestas en pies cuadrados — de unos 918 a 1,538 pies cuadrados con dos o tres recámaras — pero ahora tienen más de 50 años, y esa construcción de la era Levitt de finales de los sesenta está de lleno en la ventana donde cocinas, baños, sótanos y techos originales vencen todos a la vez. Cuando un dueño finalmente lleva una de estas unidades hasta los cimientos, o una familia vacía una casa de mucho tiempo para entregarla, los escombros se acumulan rápido incluso en una huella más pequeña. Una remodelación de un solo baño quizá solo necesite un de 10 yardas, pero los proyectos que la gente realmente hace en Belair Town tienden a ser más grandes que eso.
 
 Estos son los trabajos que surgen una y otra vez en estas cuadras:
 
-- **Limpiezas de casa completa.** Este es el papel insignia del de 20 yardas. Vaciar una casa adosada original de Belair Town entre dueños, o tras décadas de acumulación, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás. Muebles, cajas, alfombra vieja y escombros del hogar van todos en un solo contenedor.
+- **Limpiezas de casa completa.** Este es el papel insignia del de 20 yardas. Vaciar una casa adosada original de Belair Town entre dueños, o tras décadas de acumulación, llena un de 20 yardas más o menos justo. Muebles, cajas, alfombra vieja y escombros del hogar van todos en un solo contenedor.
 - **Remodelaciones de varias habitaciones.** Modernizar una casa adosada de más de 50 años suele significar atacar la cocina y uno o dos baños de una sola vez. Los escombros de panel de yeso, azulejo, gabinetería y molduras de un destripado de varias habitaciones en una unidad de 1,000 a 1,500 pies cuadrados son exactamente el volumen para el que se hizo un de 20.
 - **Limpiezas de patrimonio.** Belair Town ha tenido a muchas de las mismas familias desde que las unidades eran nuevas alrededor de 1969 y 1970. Cuando una de esas casas de mucho tiempo cambia de manos, el de 20 yardas maneja un vaciado completo en una sola entrega.
 - **Remociones de techo de tamaño medio.** Una remoción de techo de asfalto de una sola capa en un techo de casa adosada cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde. Como las unidades comparten muros, conversaremos sobre la colocación para que el contenedor sirva a tu sección limpiamente.
 
-Si tu proyecto es más pequeño — un solo baño, un vaciado de clóset, unas cuantas habitaciones de piso — un de 15 yardas puede servirte mejor y ahorrarte un poco. Si vas a combinar una renovación a fondo con un vaciado de sótano y un techo, conversaremos si un 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos bien. Preferimos elegir el tamaño correcto que venderte de más.
+Si tu proyecto es más pequeño — un solo baño, un vaciado de clóset, unas cuantas habitaciones de piso — un de 15 yardas puede servirte mejor. Si vas a combinar una renovación a fondo con un vaciado de sótano y un techo, conversaremos si un 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos bien. Preferimos elegir el tamaño correcto que venderte de más.
 
 ## Colocación, permisos y la realidad del estacionamiento
 

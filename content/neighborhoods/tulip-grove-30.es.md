@@ -1,4 +1,4 @@
-Cuando un trabajo en Tulip Grove se vuelve tan grande que un contenedor más pequeño solo significaría llamar para un segundo acarreo, el roll-off de 30 yardas es el que quieres en el parqueo. Es uno de los contenedores más grandes que manejamos — el que la gente llama el tamaño "comercial y de demolición" — y está hecho para vaciados completos, escombros de obra de contratistas, residuos voluminosos y limpiezas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar, y Tulip Grove — la "sección T" hacia el este del Belair at Bowie de Levitt — queda a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos todas las mañanas, y la mayoría de las direcciones aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM, con una llamada temprana que a veces aún logra una entrega el mismo día.
+Cuando un trabajo en Tulip Grove se vuelve tan grande que pide uno de los contenedores más grandes que manejamos, el roll-off de 30 yardas es el que quieres en el parqueo. Es uno de los contenedores más grandes que manejamos — el que la gente llama el tamaño "comercial y de demolición" — y está hecho para vaciados completos, escombros de obra de contratistas, residuos voluminosos y limpiezas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar, y Tulip Grove — la "sección T" hacia el este del Belair at Bowie de Levitt — queda a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos todas las mañanas, y la mayoría de las direcciones aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM, con una llamada temprana que a veces aún logra una entrega el mismo día.
 
 ## Qué cabe en el de 30 yardas
 
@@ -14,12 +14,12 @@ Dos cosas sobre Tulip Grove la hacen especialmente amigable para un de 30 yardas
 
 ## Qué trabajos de Tulip Grove se adaptan a este tamaño
 
-- **Demolición completa.** Bajar una Rancher o Cape cansada de los años 1960 hasta los montantes, retirar una ampliación anticuada, o vaciar un garaje independiente en uno de estos lotes más grandes de la sección T genera más escombros de los que la mayoría de los dueños espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento sin detenerse a cambiar contenedores.
+- **Demolición completa.** Bajar una Rancher o Cape cansada de los años 1960 hasta los montantes, retirar una ampliación anticuada, o vaciar un garaje independiente en uno de estos lotes más grandes de la sección T genera más escombros de los que la mayoría de los dueños espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento.
 - **Obra comercial.** Una adecuación o cambio de inquilino cerca de Tulip Grove arroja un flujo continuo de accesorios, rejilla de techo, pisos y empaques. Un contenedor grande mantiene el contenedor fuera de la ruta crítica.
 - **Acarreos de residuos voluminosos.** La limpieza completa de una casa de Tulip Grove de dueño original por largo tiempo — décadas de pertenencias, electrodomésticos viejos y el contenido de un sótano y garaje de 60 años — se acumula rápido. Catorce cargas de camioneta de capacidad significan que cargas una vez y nosotros acarreamos una vez.
 - **Limpiezas multifamiliares.** Renovar varias unidades a la vez, con alfombra vieja, colchones, electrodomésticos y escombros de inquilinos, es exactamente el volumen para el que está hecho el de 30 yardas.
 
-Para una remodelación de una sola habitación, una remoción de techo en una rancher, o una limpieza rutinaria de sótano, un de 10, 15 o 20 yardas casi siempre es la mejor opción en Tulip Grove. El de 30 yardas se gana su lugar cuando la capacidad — no el presupuesto — es lo que de otro modo te costaría un segundo viaje.
+Para una remodelación de una sola habitación, una remoción de techo en una rancher, o una limpieza rutinaria de sótano, un de 10, 15 o 20 yardas casi siempre es la mejor opción en Tulip Grove. El de 30 yardas se gana su lugar cuando el trabajo pide esa capacidad.
 
 ## Colocación y permisos en Tulip Grove
 
@@ -29,6 +29,6 @@ Lo único que hay que planear es el contenedor en sí. El de 30 yardas es un con
 
 ## Habla con la familia antes de reservar
 
-Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera — no un centro de llamadas. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Tulip Grove, cuánto costará, y exactamente cómo lo encajaremos en tu parqueo de la sección T.
+Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Tulip Grove, cuánto costará, y exactamente cómo lo encajaremos en tu parqueo de la sección T.
 
-Si tienes un trabajo grande en Tulip Grove y un contenedor más pequeño solo significaría un segundo acarreo, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos un de 30 yardas y lo despacharemos, al día siguiente si ordenas antes de las 12 PM.
+Si tienes un trabajo grande en Tulip Grove, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos un de 30 yardas y lo despacharemos, al día siguiente si ordenas antes de las 12 PM.

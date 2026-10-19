@@ -1,4 +1,4 @@
-Si estás vaciando una sola habitación, un garaje o un rincón terco del patio en Hyattsville, el roll-off de 10 yardas casi siempre es la opción correcta. Es nuestra caja más pequeña y la que más entregamos a los propietarios para limpiezas de un solo trabajo. En JP Roll-Off Service, somos una empresa familiar de transporte, y es la familia que opera JP Roll-Off quien contesta el teléfono cuando llamas. Sin call center, sin vueltas — solo una respuesta directa sobre si este tamaño le queda a tu proyecto y a tu propiedad.
+Si estás vaciando una sola habitación, un garaje o un rincón terco del patio en Hyattsville, el roll-off de 10 yardas casi siempre es la opción correcta. Es nuestra caja más pequeña y la que más entregamos a los propietarios para limpiezas de un solo trabajo. En JP Roll-Off Service, somos una empresa familiar de transporte, y es la familia que opera JP Roll-Off quien contesta el teléfono cuando llamas. Solo una respuesta directa sobre si este tamaño le queda a tu proyecto y a tu propiedad.
 
 ## Qué cabe en un contenedor de 10 yardas
 
@@ -18,7 +18,7 @@ El de 10 yardas brilla en proyectos contenidos de una sola área, y Hyattsville 
 
 **Desperdicio de jardín y árboles.** Las calles maduras y arboladas de Hyattsville significan limpieza tras tormentas, maleza, ramas y el ocasional árbol removido. Las paredes bajas hacen fácil echar ramas y bolsas de desperdicio de jardín directamente adentro.
 
-**Reducción de patrimonio.** Cuando una casa de familia cambia de manos, el 10 yardas tiene el tamaño justo para despejar un nivel o una habitación muy cargada a la vez, sin pagar por capacidad que nunca usarás.
+**Reducción de patrimonio.** Cuando una casa de familia cambia de manos, el 10 yardas tiene el tamaño justo para despejar un nivel o una habitación muy cargada a la vez.
 
 El parque habitacional de Hyattsville alimenta una corriente constante de estos trabajos. El Hyattsville Historic District — agregado al National Register en 1982 — alberga aproximadamente 600 estructuras que abarcan desde finales de la década de 1880 hasta principios de la de 1940, incluyendo estilos Queen Anne, Italianate, Victorian, Colonial Revival, y los conocidos bungalows Craftsman, algunos de ellos casas en kit por correo de Sears & Roebuck de la década de 1920. Casas tan antiguas como estas significan restauraciones continuas, ampliaciones y renovaciones de una habitación, y ese es precisamente el trabajo para el que está hecho un 10 yardas. En las subdivisiones de los alrededores, los Cape Cods de mediados de siglo, los ranchos y los Colonial Revivals de ladrillo rojo rotan de la misma manera — un baño aquí, un garaje allá.
 
@@ -38,4 +38,4 @@ El tiempo de manejo está de tu lado. Hyattsville es un trayecto fácil para nos
 
 ## Listos cuando tú lo estés
 
-Para una limpieza de garaje, una remodelación de baño, una ronda de trabajo de jardín y árboles, o una reducción de patrimonio en cualquier parte de Hyattsville, el 10 yardas es la opción del tamaño correcto, sin pagar de más — y trabajarás con la familia que es dueña de los camiones, no con un despachador leyendo un guion. Llama a JP Roll-Off Service al (301) 252-3586 y pondremos un 10 yardas en camino hacia ti, usualmente al día siguiente.
+Para una limpieza de garaje, una remodelación de baño, una ronda de trabajo de jardín y árboles, o una reducción de patrimonio en cualquier parte de Hyattsville, el 10 yardas es la opción del tamaño correcto — y trabajarás con la familia que es dueña de los camiones. Llama a JP Roll-Off Service al (301) 252-3586 y pondremos un 10 yardas en camino hacia ti, usualmente al día siguiente.

@@ -12,7 +12,7 @@ The low 4-foot walls are the quiet advantage on a small job. You can walk right 
 
 This is the size people call the "garage cleanout" container, and on these original Levitt lots that is the call we field most. The four jobs that land squarely in a 10-yard around Foxhill:
 
-- **Garage cleanouts.** Sixty years in the same Foxhill home adds up to a garage full of old bikes, warped lumber, broken tools, and boxes. A single bay empties into a 10-yard about right, without paying for space you will not use — the classic one-bay clear-out.
+- **Garage cleanouts.** Sixty years in the same Foxhill home adds up to a garage full of old bikes, warped lumber, broken tools, and boxes. A single bay empties into a 10-yard about right — the classic one-bay clear-out.
 - **Bathroom remodels.** A single-bath gut in one of these early-1960s models — original tile, the tub, the vanity, drywall, and subfloor — is the textbook 10-yard job. The dense tile and plaster from one bathroom fit comfortably for a house this size — just mention the heavy material when you call, since it is quoted separately.
 - **Yard waste and trees.** Six decades of growth means mature trees and overgrown beds on plenty of these F-street lots. Brush, branches, sod, and a removed tree or two load neatly over the low walls, and the box is sized for a single yard's worth of green, heavy debris.
 - **Estate downsize.** When a long-held Foxhill home changes hands — and on one of Belair's earliest sections, plenty of original owners are turning over now — a 10-yard handles the furniture, household goods, and accumulated clutter of a measured downsize, emptying a home a room at a time rather than in one full gut.
@@ -31,4 +31,4 @@ If you are taking on a whole-house interior gut, a kitchen tear-out, or a roof o
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center, not a dispatch desk three states away. Tell us your Foxhill address and what you are tackling, whether it is a garage clear-out on one of the F streets, a bathroom gut in an original Levitt rancher, a yard full of brush off a 60-year-old lot, or an estate downsize near Foxhill Park, and we will confirm the 10-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586** — same family, same trucks, just up the Parkway.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Foxhill address and what you are tackling, whether it is a garage clear-out on one of the F streets, a bathroom gut in an original Levitt rancher, a yard full of brush off a 60-year-old lot, or an estate downsize near Foxhill Park, and we will confirm the 10-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586** — same family, same trucks, just up the Parkway.

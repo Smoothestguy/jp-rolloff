@@ -4,7 +4,7 @@ One thing worth saying up front, because it affects how we plan a delivery: the 
 
 ## Why the 30-yard is the right call for big Two Rivers jobs
 
-The 30-yard is our "commercial and demo" size. It's the one you order when a smaller bin would mean a second haul, and a second haul means a second trip charge and a stalled job. For the work that actually generates this much volume, the math almost always favors going big once.
+The 30-yard is our "commercial and demo" size. It's the one you order for the biggest jobs. For the work that actually generates this much volume, the math almost always favors going big once.
 
 In Two Rivers, that tends to mean a handful of specific jobs:
 
@@ -43,6 +43,6 @@ If the load is going to be especially heavy — concrete, masonry, dirt, or othe
 
 ## Talk to the family that runs the trucks
 
-Two Rivers is a newer, well-kept community, and the people who live here notice how a job is handled. When you call JP Roll-Off Service, you reach the family that runs JP Roll-Off — not a call center, not a dispatcher reading a script. We'll ask about your lot, your street, your HOA situation, and the kind of material you're moving, and then we'll get a 30-yard to you, next-day when you order by 12 PM and same-day may be available on an early call, dispatched every morning.
+Two Rivers is a newer, well-kept community, and the people who live here notice how a job is handled. When you call JP Roll-Off Service, you reach the family that runs JP Roll-Off. We'll ask about your lot, your street, your HOA situation, and the kind of material you're moving, and then we'll get a 30-yard to you, next-day when you order by 12 PM and same-day may be available on an early call, dispatched every morning.
 
 If you've got a full demolition, a commercial site, a bulk haul, or a multi-family cleanout coming up in Two Rivers, call us at **(301) 252-3586** and we'll get the right box on its way.

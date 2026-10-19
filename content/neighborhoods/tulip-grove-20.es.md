@@ -1,6 +1,6 @@
 Tulip Grove es la "sección T" de Bowie, y los letreros de las calles lo delatan: Tulip Grove Drive, Trainor Lane, Tallow Lane, Tarragon Lane. Levitt & Sons le dio a cada calle aquí un nombre que empieza con T, el mismo truco de secciones alfabetizadas que produjo las secciones B, K y F en otras partes de Belair at Bowie. Pero Tulip Grove fue diferente en un aspecto que todavía importa para un proyecto hoy — fue parte de la expansión hacia el este de la comunidad, construida con casas y lotes ligeramente más grandes que las primeras secciones de Bowie de Levitt, conforme la compañía se adaptaba a lo que querían los compradores. Las secciones más tempranas, Tulip Grove entre ellas, se terminaron aproximadamente entre 1960 y 1964, lo que hace que el parque habitacional aquí tenga más de 60 años y esté justo en la ventana para una renovación mayor. Ese solo hecho impulsa la mayoría del trabajo de contenedores que hacemos en las calles con nombre de T, y el roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar, y Tulip Grove nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia dueña de los camiones — no un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar, y Tulip Grove nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Tulip Grove se construyó sobre el mismo puñado de modelos Levitt que se repite
 
 Estos son los trabajos que surgen una y otra vez en las calles con nombre de T:
 
-- **Limpiezas de casa completa.** Este es el rol más conocido del de 20 yardas. Despejar una casa Levitt original de Tulip Grove entre dueños, o tras años de acumulación, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el rol más conocido del de 20 yardas. Despejar una casa Levitt original de Tulip Grove entre dueños, o tras años de acumulación, llena un de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Una demolición de cocina y baños, o una serie de recámaras que reciben pisos y panel de yeso nuevos, es el trabajo clásico de 20 yardas en una casa Levitt en su segunda o tercera renovación. Demoler una cocina original y un baño o dos genera exactamente el volumen de escombros para el que se hizo un de 20.
 - **Limpiezas de patrimonio.** Tulip Grove ha conservado a muchas de las mismas familias desde que las casas eran nuevas. Cuando una de esas casas de dueño original y muchos años cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una típica remoción de techo de la era Belair en estos Ranchers y Capes de huella modesta cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

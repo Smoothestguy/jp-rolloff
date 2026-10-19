@@ -1,12 +1,12 @@
 Takoma Park es uno de los suburbios de tranvía planificados más antiguos del área de Washington — fundado en 1883 y hogar de un distrito histórico de más de 600 edificios contribuyentes que datan de la década de 1880 a la de 1930. El trabajo de roll-off aquí tiende a ser renovación y remoción en casas centenarias en lugar de construcción nueva. Así que cuando un trabajo en Takoma Park es lo bastante grande como para pedir un contenedor de 30 yardas — una demolición completa, un sitio comercial, una limpieza multifamiliar — el volumen de escombros rara vez es lo difícil. Lo difícil es encontrar un lugar para colocar físicamente una caja de 22 pies bajo un denso dosel de árboles, en calles estrechas y empinadas, donde la ciudad te orienta con firmeza hacia el parqueo. Esa es la cuestión que resolvemos contigo antes de salir.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo. Takoma Park es un trayecto corto para nosotros, y el de 30 yardas es el contenedor que traemos cuando un contenedor más pequeño solo significaría un segundo acarreo.
+Somos JP Roll-Off Service, una empresa familiar de acarreo. Takoma Park es un trayecto corto para nosotros, y el de 30 yardas es el contenedor que traemos para los trabajos más grandes.
 
 ## Qué cabe en un contenedor de 30 yardas
 
 El de 30 yardas es una de las cajas más grandes que manejamos y la que la mayoría conoce como el tamaño "comercial y de demolición". Mide 22 ft de largo por 8 ft de ancho por 6 ft de alto y se traga aproximadamente 14 cargas de camioneta de escombros. Un contenedor de 30 yardas en Takoma Park se **cotiza según el material — llama para una cotización**. Esa cotización incluye entrega y una renta de 14 días, con recogida a solicitud cuando llamas para programar. Los días adicionales están disponibles por un cargo diario, y el material pesado como las tejas se cotiza por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas.
 
-La razón para optar por un 30 en vez de un 20 o un 25 es aritmética pura. Cuando estás vaciando una estructura entera o despejando un edificio de varias unidades, un contenedor más pequeño se llena antes de que el trabajo esté a mitad de camino, y una segunda entrega y acarreo cuesta más que subir de tamaño una sola vez. El de 30 yardas es alta capacidad en un solo contenedor — lo llenas, lo llevamos, terminaste.
+La razón para optar por un 30 en vez de un 20 o un 25 es aritmética pura. Cuando estás vaciando una estructura entera o despejando un edificio de varias unidades, un contenedor más pequeño se llena rápido. El de 30 yardas es alta capacidad en un solo contenedor — lo llenas, lo llevamos, terminaste.
 
 Lo único que el de 30 pide a cambio es espacio. Con 22 pies de caja más el camión detrás, necesita un tramo largo y recto para depositarlo y recogerlo limpiamente. En un pueblo tan restringido, ese tramo es lo primero que preguntamos — y en Takoma Park, importa más que el tamaño de la caja.
 
@@ -14,12 +14,12 @@ Lo único que el de 30 pide a cambio es espacio. Con 22 pies de caja más el cam
 
 El parque de viviendas de Takoma Park es abrumadoramente de finales del periodo victoriano y principios del siglo XX: victorianas Queen Anne y Stick/Shingle con carpintería ornamentada y porches frontales, Foursquares de estilo Colonial Revival, y bungalós Craftsman, la mayoría construidos en los años 1920 o antes. Ese parque de construcción antiguo mantiene comunes las remodelaciones y remociones. Pero el de 30 yardas no es la caja para remodelar una sola habitación. Es la caja para los trabajos donde la capacidad es todo el punto:
 
-- **Demolición completa.** Derribar una estructura — o vaciar una de estas casas centenarias hasta los montantes — produce estructura, yeso, knob-and-tube y molduras todo a la vez. La capacidad de 14 cargas está hecha para ese volumen, donde una caja más pequeña significaría acarrear a mitad del trabajo. En los lotes del distrito histórico de Old Takoma y North Takoma, un vaciado interior completo mueve mucho yeso y listones rápido.
+- **Demolición completa.** Derribar una estructura — o vaciar una de estas casas centenarias hasta los montantes — produce estructura, yeso, knob-and-tube y molduras todo a la vez. La capacidad de 14 cargas está hecha para ese volumen. En los lotes del distrito histórico de Old Takoma y North Takoma, un vaciado interior completo mueve mucho yeso y listones rápido.
 - **Trabajo en sitio comercial.** A lo largo del corazón comercial de Old Takoma en Carroll Avenue y Laurel Avenue, las adaptaciones de locales y los cambios de inquilinos generan los escombros pesados y mixtos que un de 30 yardas maneja en un solo contenedor.
-- **Acarreos de desechos a granel.** Cuando una sola propiedad ha acumulado más que una carga del tamaño de una limpieza, el de 30 lo lleva en una sola pasada en lugar de dos.
+- **Acarreos de desechos a granel.** Cuando una sola propiedad ha acumulado más que una carga del tamaño de una limpieza, el de 30 lo lleva en una sola pasada.
 - **Limpiezas multifamiliares.** El corredor de Maple Avenue es el rincón multifamiliar de la ciudad, con edificios de apartamentos y condominios de mediados de siglo. Despejar varias unidades a la vez — entre inquilinos, después de una venta o en un proyecto de HOA — llena un de 30 yardas más o menos justo y mantiene todo el trabajo en un solo contenedor.
 
-Si tu proyecto se acerca más a remodelar una sola habitación, una remoción de techo, o una limpieza modesta de sótano o ático en una de estas casas antiguas, una caja más pequeña te ahorrará dinero, y te lo diremos. El de 30 es para el trabajo pesado y de alto volumen.
+Si tu proyecto se acerca más a remodelar una sola habitación, una remoción de techo, o una limpieza modesta de sótano o ático en una de estas casas antiguas, una caja más pequeña es el mejor ajuste, y te lo diremos. El de 30 es para el trabajo pesado y de alto volumen.
 
 ## Logística local: árboles, calles estrechas y el permiso de la ciudad
 
@@ -39,4 +39,4 @@ La ubicación es más difícil en Takoma Park que en casi cualquier otro lugar q
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off — no con un centro de llamadas. Dinos tu dirección en Takoma Park y qué estás emprendiendo, ya sea una demolición completa en Old Takoma, una adaptación comercial en Carroll Avenue, o un cambio de inquilinos multifamiliar a lo largo de Maple Avenue, y confirmaremos que el de 30 yardas es la opción correcta, repasaremos el dosel y la calle antes de programar, y te cotizaremos en el momento. Llámanos al **(301) 252-3586**.
+Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off. Dinos tu dirección en Takoma Park y qué estás emprendiendo, ya sea una demolición completa en Old Takoma, una adaptación comercial en Carroll Avenue, o un cambio de inquilinos multifamiliar a lo largo de Maple Avenue, y confirmaremos que el de 30 yardas es la opción correcta, repasaremos el dosel y la calle antes de programar, y te cotizaremos en el momento. Llámanos al **(301) 252-3586**.

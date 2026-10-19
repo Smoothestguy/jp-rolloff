@@ -1,6 +1,6 @@
 Chapel Forge is one of the later sections of Levitt and Sons' Belair at Bowie development — the fourth and final Levitt mega-community, built out on the old farmland around the 18th-century Belair Mansion just as Bowie incorporated as a city in 1963. Where the original Belair sections were smaller starter homes, Chapel Forge came at the end of the run, roughly 1964 through 1968, with bigger single-family ramblers. Individual homes along Chapel Forge Drive carry a 1966 build year, which makes this housing stock about 60 years old in 2026. That single fact drives most of the dumpster work we do here, and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Chapel Forge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Chapel Forge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -16,7 +16,7 @@ The other thing that defines these homes is what is inside the walls. Levitt fin
 
 Here are the jobs that come up again and again in Chapel Forge:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Chapel Forge Levitt home between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Chapel Forge Levitt home between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** Tearing out original spatter-paint walls and Levitt wood cabinetry across a kitchen and a couple of bedrooms is the classic 20-yard job here. The drywall, plaster, and cabinet debris from a multi-room gut on a 2,000-square-foot rambler is exactly the volume a 20 was built for.
 - **Estate cleanouts.** Chapel Forge has held many of the same families since the homes were new in the mid-1960s. When one of those longtime homes changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these ramblers fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

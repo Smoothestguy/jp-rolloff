@@ -1,4 +1,4 @@
-Cuando un proyecto en Hyattsville cruza de "limpieza de fin de semana" a "construcción mayor", el contenedor roll-off de 25 yardas suele ser la decisión correcta. Con 18 pies de largo, 8 pies de ancho y 6 pies de alto, se traga alrededor de 10.5 cargas de camioneta de escombros. Somos JP Roll-Off Service, una empresa familiar, y llevamos este tamaño a ampliaciones, renovaciones completas, techos grandes y limpiezas comerciales completas por todo Hyattsville. Cuando llamas, hablas directamente con la familia que opera JP Roll-Off, no con un centro de llamadas leyendo de un guion.
+Cuando un proyecto en Hyattsville cruza de "limpieza de fin de semana" a "construcción mayor", el contenedor roll-off de 25 yardas suele ser la decisión correcta. Con 18 pies de largo, 8 pies de ancho y 6 pies de alto, se traga alrededor de 10.5 cargas de camioneta de escombros. Somos JP Roll-Off Service, una empresa familiar, y llevamos este tamaño a ampliaciones, renovaciones completas, techos grandes y limpiezas comerciales completas por todo Hyattsville. Cuando llamas, hablas directamente con la familia que opera JP Roll-Off.
 
 El precio es por material y se cobra por carga, así que llama por una cotización. Cada entrega **incluye la entrega, la recogida a solicitud y un periodo de renta de 14 días**. Los días adicionales están disponibles por un cargo diario, y los materiales pesados como las tejas se cotizan por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas; la recogida es a solicitud, así que llamas cuando estés listo.
 
@@ -9,7 +9,7 @@ Este es uno de los contenedores más grandes que cargamos, y está hecho para tr
 Algunas cosas que tener en mente con una caja de este tamaño:
 
 - La caja cubre un montón de escombros mixtos de construcción y demolición, pero el material denso se acumula rápido. El yeso viejo, la mampostería, el techo en capas y el material húmedo pueden pesar mucho antes de que la caja se vea llena, y los materiales pesados como las tejas se cotizan por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas.
-- Para un desmonte grande, es más inteligente llenar hacia el peso que amontonar por encima de los bordes. Necesitamos que la carga quede por debajo del borde superior para que sea legal y seguro transportarla.
+- Para un desmonte grande, conviene llenar hacia el peso en lugar de amontonar por encima de los bordes. Necesitamos que la carga quede por debajo del borde superior para que sea legal y seguro transportarla.
 - Si no estás seguro de si 25 yardas es lo correcto, mide tu montón de escombros y tu vía de acceso dos veces antes de reservar. En los lotes más viejos de Hyattsville, el tamaño que encaja con el *trabajo* no siempre es el tamaño que encaja en el *lugar* donde tiene que ir.
 
 ## Qué trabajos de Hyattsville van bien con el de 25 yardas
@@ -19,7 +19,7 @@ El parque de viviendas de Hyattsville es lo que hace este tamaño tan útil aqu�
 - **Ampliaciones de casa** — Extender una cocina o agregar una suite con recámara en una casa de Castle Manor o University Hills arroja estructura, revestimiento viejo, cimientos y escombros de demolición en volumen.
 - **Remodelaciones de casa completa** — La renovación completa de una victoriana centenaria de Hyattsville Hills llena una caja rápido: listones y yeso, pisos viejos, gabinetes, accesorios y molduras, todo a la vez.
 - **Remociones grandes de techo** — Los techos empinados de varias capas en las casas más viejas cerca de Downtown sueltan un peso pesado de tejas, que es exactamente por qué el peso importa aquí.
-- **Limpiezas comerciales** — A lo largo del corredor de la U.S. Route 1, la reurbanización del Arts District Hyattsville mantiene en movimiento acondicionamientos de fachada, obras de inquilinos y proyectos a escala de townhome. Un 25 yardas maneja el vaciado de un restaurante o local sin cambios constantes.
+- **Limpiezas comerciales** — A lo largo del corredor de la U.S. Route 1, la reurbanización del Arts District Hyattsville mantiene en movimiento acondicionamientos de fachada, obras de inquilinos y proyectos a escala de townhome. Un 25 yardas maneja el vaciado de un restaurante o local.
 
 Si tu proyecto es más pequeño, como la remodelación de un solo baño o vaciar un garaje, una de nuestras cajas más chicas probablemente te sirva mejor y cueste menos. El de 25 yardas se gana su lugar cuando los escombros son de verdad de alto volumen.
 

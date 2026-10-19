@@ -6,12 +6,12 @@ La caja de 25 yardas mide unos 18 pies de largo, 8 pies de ancho y 6 pies de alt
 
 Lo llamamos el tamaño de "construcción mayor", y esa es la forma correcta de pensarlo. Eliges el de 25 yardas cuando un trabajo va a generar volumen real en lugar de escombros de una sola habitación. En Meadowbrook específicamente, eso significa:
 
-- **Ampliaciones de casa.** Extender la parte trasera de una casa Levitt de los años 60 o construir sobre una losa genera madera de estructura, viejo revestimiento y demolición todo a la vez — más de lo que una caja más pequeña puede sostener sin un cambio a mitad del proyecto.
+- **Ampliaciones de casa.** Extender la parte trasera de una casa Levitt de los años 60 o construir sobre una losa genera madera de estructura, viejo revestimiento y demolición todo a la vez.
 - **Remodelaciones de casa completa.** Una demolición total de una casa Belair original — cocina, baños, pisos y panel de yeso saliendo juntos — es un trabajo de libro de texto para el 25 yardas. Cuando una casa de unos 60 años se moderniza hasta los travesaños, los escombros se acumulan rápido.
 - **Grandes remociones de techo.** Después de casi seis décadas, los techos originales llegan al final de su vida. Las remociones más grandes o de varias capas pesan mucho, así que cuenta con el peso de las tejas — los materiales pesados como las tejas se cotizan por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas.
 - **Limpiezas comerciales.** Cuando una propiedad o negocio más grande cercano genera material en volumen, el de 25 yardas lo maneja en una sola entrega.
 
-Si tu trabajo en Meadowbrook es más pequeño — una habitación rehecha, un baño renovado, una limpieza rutinaria de cochera — un 20 yardas o incluso un 15 yardas suele ser el gasto más inteligente, y te lo diremos. El de 25 yardas vale la pena cuando el proyecto es genuinamente grande.
+Si tu trabajo en Meadowbrook es más pequeño — una habitación rehecha, un baño renovado, una limpieza rutinaria de cochera — un 20 yardas o incluso un 15 yardas suele ser el tamaño adecuado, y te lo diremos. El de 25 yardas es el tamaño adecuado cuando el proyecto es genuinamente grande.
 
 ## Mide dos veces antes de reservar — los lotes de Meadowbrook son compactos
 
@@ -42,4 +42,4 @@ Como somos de manejo familiar y despachamos localmente, podemos platicar los tie
 
 ## Habla con la familia dueña de los camiones
 
-Cuando llamas a JP Roll-Off Service, no estás pasando por un centro de llamadas. Estás hablando con las personas que son dueñas de la empresa, despachan los camiones, y conocen la diferencia entre los lotes Levitt compactos de Meadowbrook y el resto de Bowie. Te ayudaremos a confirmar que el de 25 yardas es el adecuado para tu ampliación, remodelación, trabajo de techo o limpieza, definiremos contigo la colocación en el parqueo, y llevaremos un contenedor a tu casa — usualmente para entrega al día siguiente si ordenas antes de las 12 PM, y a veces el mismo día si llamas temprano. ¿Listo para reservar, o solo quieres una respuesta directa sobre si el 25 cabe en tu parqueo? Llámanos al **(301) 252-3586** y te atenderemos.
+Cuando llamas a JP Roll-Off Service, estás hablando con las personas que son dueñas de la empresa, despachan los camiones, y conocen la diferencia entre los lotes Levitt compactos de Meadowbrook y el resto de Bowie. Te ayudaremos a confirmar que el de 25 yardas es el adecuado para tu ampliación, remodelación, trabajo de techo o limpieza, definiremos contigo la colocación en el parqueo, y llevaremos un contenedor a tu casa — usualmente para entrega al día siguiente si ordenas antes de las 12 PM, y a veces el mismo día si llamas temprano. ¿Listo para reservar, o solo quieres una respuesta directa sobre si el 25 cabe en tu parqueo? Llámanos al **(301) 252-3586** y te atenderemos.

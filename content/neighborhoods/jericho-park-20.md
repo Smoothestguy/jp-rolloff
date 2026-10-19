@@ -1,6 +1,6 @@
 Jericho Park sits at the north end of Bowie, built around a 60-plus-acre city park and flanked by midcentury suburban homes and newer farmhouse-style construction near Bowie State University. It is a different kind of Bowie than the tightly packed Levitt subdivisions to the south — here the lots run large, the driveways run long, and the neighborhood eases into the natural areas along the Patuxent River. On parcels like these, with older homes and room to work, the 20-yard roll-off is the size most projects end up landing on. It is the container that swallows a whole-house cleanout or a real multi-room remodel without overwhelming a driveway, and it is one of our most versatile sizes, and one customers rarely second-guess.
 
-We are JP Roll-Off Service, a family-owned hauler, and Jericho Park is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, not a dispatcher reading off a script.
+We are JP Roll-Off Service, a family-owned hauler, and Jericho Park is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,12 +14,12 @@ Jericho Park's housing stock is a mix of midcentury single-family homes and newe
 
 Here are the jobs that come up again and again on these blocks:
 
-- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing a midcentury Jericho Park home between owners, or after decades of one family living in it, fills a 20-yard about right without paying for space you will not use. Furniture, boxes, old carpet, and household debris all go in one container.
+- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing a midcentury Jericho Park home between owners, or after decades of one family living in it, fills a 20-yard about right. Furniture, boxes, old carpet, and household debris all go in one container.
 - **Multi-room remodels.** Updating a midcentury home usually means hitting the kitchen and a bath or two in one push. The drywall, tile, cabinetry, and trim debris from a multi-room gut is exactly the volume a 20 was made to hold.
 - **Estate cleanouts.** Many Jericho Park homes have held the same families for a long time. When one of those longtime properties changes hands, the 20-yard handles a full clear-out — house and often garage — in a single drop.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on a typical midcentury roof fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.
 
-If your project is smaller — a single bathroom, a closet purge, a few rooms of flooring — a 15-yard may serve you better and save you a little. And because Jericho Park has the big lots and older-plus-custom homes that drive heavier work, plenty of projects here outgrow the 20: a gut renovation paired with a basement clear-out, a home addition, or a full land and lot cleanup often points toward a 25 or 30-yard instead. Tell us the address and the scope and we will steer you straight. We would rather size it right than oversell you.
+If your project is smaller — a single bathroom, a closet purge, a few rooms of flooring — a 15-yard may serve you better. And because Jericho Park has the big lots and older-plus-custom homes that drive heavier work, plenty of projects here outgrow the 20: a gut renovation paired with a basement clear-out, a home addition, or a full land and lot cleanup often points toward a 25 or 30-yard instead. Tell us the address and the scope and we will steer you straight. We would rather size it right than oversell you.
 
 ## Placement, permits, and the long-driveway advantage
 

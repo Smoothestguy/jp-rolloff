@@ -1,4 +1,4 @@
-Cuando un trabajo en Somerset crece tanto que un contenedor más pequeño solo significaría un segundo acarreo, el roll-off de 30 yardas es el contenedor que quieres en el sitio. Es uno de los contenedores más grandes que manejamos, el que por aquí llaman el tamaño "comercial y de demolición", y está hecho para demoliciones completas, escombros de obra de contratistas, desechos a granel y limpiezas de viviendas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar, y Somerset — la sección original de Levitt en el lado este de Bowie — está a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos cada mañana, y la mayoría de las direcciones por aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM — una llamada temprana puede aún lograr una entrega el mismo día.
+Cuando un trabajo en Somerset crece tanto que pide uno de los contenedores más grandes que manejamos, el roll-off de 30 yardas es el contenedor que quieres en el sitio. Es uno de los contenedores más grandes que manejamos, el que por aquí llaman el tamaño "comercial y de demolición", y está hecho para demoliciones completas, escombros de obra de contratistas, desechos a granel y limpiezas de viviendas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar, y Somerset — la sección original de Levitt en el lado este de Bowie — está a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos cada mañana, y la mayoría de las direcciones por aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM — una llamada temprana puede aún lograr una entrega el mismo día.
 
 ## Qué cabe en el de 30 yardas
 
@@ -14,12 +14,12 @@ Esa historia define el trabajo. La mayoría de los trabajos de contenedor en Som
 
 ## Qué trabajos de Somerset se adaptan a este tamaño
 
-- **Demolición completa.** Tumbar un cansado Cape Cod o rancher de los años sesenta hasta las vigas, retirar una ampliación anticuada o despejar un garaje independiente en uno de estos lotes originales de Levitt genera más escombros de los que la mayoría de los propietarios espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento sin parar a cambiar contenedores.
+- **Demolición completa.** Tumbar un cansado Cape Cod o rancher de los años sesenta hasta las vigas, retirar una ampliación anticuada o despejar un garaje independiente en uno de estos lotes originales de Levitt genera más escombros de los que la mayoría de los propietarios espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento.
 - **Trabajo en sitio comercial.** Una adecuación de local o el cambio de un negocio cerca de Somerset produce un flujo continuo de accesorios, rejilla de techo, pisos y empaques. Un solo contenedor grande mantiene al contenedor fuera de la ruta crítica.
 - **Acarreos de desechos a granel.** La limpieza de casa completa de una vivienda de Somerset conservada por mucho tiempo — décadas de pertenencias, electrodomésticos viejos y escombros acumulados de una propiedad de 65 años — se amontona rápido. Catorce cargas de camioneta de capacidad significan que cargas una vez y nosotros acarreamos una vez.
 - **Limpiezas de multifamiliares.** Renovar varias unidades a la vez, con alfombra vieja, colchones, electrodomésticos y escombros de inquilinos, es exactamente el volumen para el que está hecho el de 30 yardas.
 
-Para una remodelación de una sola habitación o una limpieza rutinaria de garaje en Somerset, un contenedor más pequeño casi siempre es la mejor opción. El de 30 yardas se gana su lugar cuando la capacidad — no el presupuesto — es lo que de otro modo te costaría un segundo viaje.
+Para una remodelación de una sola habitación o una limpieza rutinaria de garaje en Somerset, un contenedor más pequeño casi siempre es la mejor opción. El de 30 yardas se gana su lugar cuando el trabajo pide esa capacidad.
 
 ## Colocación y permisos en Somerset
 
@@ -31,6 +31,6 @@ Un pequeño extra para nuestro conductor: las calles de Belair están organizada
 
 ## Habla con la familia antes de reservar
 
-Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera — no un centro de llamadas. Puedes describir tu demolición, tu sitio o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el tamaño correcto para tu trabajo en Somerset, cuánto costará y exactamente cómo lo acomodaremos en un parqueo original de Levitt con una aproximación de un solo ancho.
+Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera. Puedes describir tu demolición, tu sitio o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el tamaño correcto para tu trabajo en Somerset, cuánto costará y exactamente cómo lo acomodaremos en un parqueo original de Levitt con una aproximación de un solo ancho.
 
-Si tienes un trabajo grande en Somerset y un contenedor más pequeño solo significaría un segundo acarreo, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos y despacharemos un de 30 yardas, y lo tendremos en tu sitio en Somerset — la mayoría de las direcciones por aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM.
+Si tienes un trabajo grande en Somerset, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos y despacharemos un de 30 yardas, y lo tendremos en tu sitio en Somerset — la mayoría de las direcciones por aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM.

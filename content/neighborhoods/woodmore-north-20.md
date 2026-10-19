@@ -1,6 +1,6 @@
 Woodmore North is one of northern Bowie's newer enclaves — an established subdivision in ZIP 20720 that built out over roughly 2002 to 2011, anchored by Woodmore North Boulevard and tied into the Stewart's Landing community. These are large single-family homes, commonly in the 5,000-to-8,400-square-foot range with four to six bedrooms, finished basements, and long private driveways on lots that often run close to three-quarters of an acre. That combination — big houses, big lots, a 2000s build era now reaching its first real wave of renovation — is exactly why the 20-yard roll-off is the size most projects here land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Woodmore North is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center, and not a national chain routing your address to a stranger.
+We are JP Roll-Off Service, a family-owned hauler, and Woodmore North is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ The homes here are large and they are now old enough — twenty-plus years on th
 
 Here are the jobs that come up again and again across Woodmore North:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing out one of these 5,000-to-8,400-square-foot homes between owners, or before a top-to-bottom refresh, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Clearing out one of these 5,000-to-8,400-square-foot homes between owners, or before a top-to-bottom refresh, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths update, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in a 2000s home reaching the age where builder-grade finishes start to date. With four-to-six-bath floor plans here, a multi-room refresh throws off real volume.
 - **Estate cleanouts.** When a longtime Woodmore North home finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container, finished basement included.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these multi-story homes fits comfortably; the 14-day rental covers a typical Woodmore North roofline, and since shingles are dense, let us know it is a roofing job and we will quote it accordingly.

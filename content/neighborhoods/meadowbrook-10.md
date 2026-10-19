@@ -1,4 +1,4 @@
-If you live on one of Meadowbrook's M-named streets and you've got a single garage to clear out, a bathroom to gut, or a backyard full of branches to move, the 10-yard roll-off is almost always the right call. We're JP Roll-Off Service, a family-owned hauler, and Meadowbrook is an easy run up Route 197 or the BW Parkway. We load trucks every morning, so most addresses in 20716 are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. When you call, the family that runs JP Roll-Off picks up — not a call center.
+If you live on one of Meadowbrook's M-named streets and you've got a single garage to clear out, a bathroom to gut, or a backyard full of branches to move, the 10-yard roll-off is almost always the right call. We're JP Roll-Off Service, a family-owned hauler, and Meadowbrook is an easy run up Route 197 or the BW Parkway. We load trucks every morning, so most addresses in 20716 are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. When you call, the family that runs JP Roll-Off picks up.
 
 The 10-yard is our smallest container, and in a neighborhood built the way Meadowbrook was, small is usually exactly what you want.
 
@@ -8,7 +8,7 @@ Meadowbrook is one of the later sections of Levitt & Sons' "Belair at Bowie," bu
 
 What that means in practice: there usually isn't a sprawling side yard to park a big container on, and you don't want a roll-off chewing up a small front lawn. The 10-yard's footprint is about 12 feet long, 8 feet wide, and 4 feet tall, and it holds roughly three pickup-truck loads — small enough to tuck into a single car spot. On a typical Meadowbrook lot, that means it stages cleanly on the home's own driveway.
 
-That's the real advantage of going with the smallest box here. You get a container sized to a one-room job without paying for cubic yards you'll never fill, and it fits where you actually have room to put it.
+That's the real advantage of going with the smallest box here. You get a container sized to a one-room job, and it fits where you actually have room to put it.
 
 ## Driveway placement keeps you out of the permit
 
@@ -25,7 +25,7 @@ We call the 10-yard the "garage cleanout" size for a reason. It's built for one-
 - **Garage cleanout.** Six decades in one family or across a couple of owners adds up fast — old bikes, broken lawn gear, boxes that never got unpacked. A 10-yard swallows a full single-car garage without leaving you standing around an empty container half-full.
 - **Bathroom remodel.** Meadowbrook's houses came in a handful of repeating Levitt models — Cape Cods, ranchers, Colonials, and the "Country Clubber" — most with the modest, original bathroom layouts of the era. Tear out the old vanity, tile, tub, and drywall, and the 10-yard holds the debris from a single bath comfortably.
 - **Yard waste and trees.** These are tree-lined streets, and mature trees mean limbs, stumps, and storm cleanup. The 10-yard is a good match for a weekend of clearing brush or taking down a problem tree, though heavy wet wood and soil add up in weight — more on that below.
-- **Estate downsize.** With homes here pushing 60 years old, a lot of our Meadowbrook calls are families sorting out a parent's house. The 10-yard is right-sized for clearing a room or two at a time without the cost of a container built for a whole-house gut.
+- **Estate downsize.** With homes here pushing 60 years old, a lot of our Meadowbrook calls are families sorting out a parent's house. The 10-yard is right-sized for clearing a room or two at a time.
 
 If your project is bigger than a room — a full kitchen, a roof, a whole-house cleanout — tell us and we'll point you to a larger size instead of selling you the wrong box.
 

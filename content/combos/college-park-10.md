@@ -1,4 +1,4 @@
-When a College Park project is small enough to fit in one car-width of driveway, the 10-yard roll-off is almost always the right call. It is the smallest box we run — 12 feet long, 8 feet wide, and just 4 feet tall — and it holds roughly three pickup-truck loads. For most one-room cleanouts and tear-out jobs, that is exactly enough container without paying for empty air. We are JP Roll-Off Service, a family-owned hauler, and the 10-yard is the size we drop most often for homeowners around the UMD campus, Berwyn, Old Town, Hollywood, and Calvert Hills.
+When a College Park project is small enough to fit in one car-width of driveway, the 10-yard roll-off is almost always the right call. It is the smallest box we run — 12 feet long, 8 feet wide, and just 4 feet tall — and it holds roughly three pickup-truck loads. For most one-room cleanouts and tear-out jobs, that is exactly enough container. We are JP Roll-Off Service, a family-owned hauler, and the 10-yard is the size we drop most often for homeowners around the UMD campus, Berwyn, Old Town, Hollywood, and Calvert Hills.
 
 ## What fits in a 10-yard
 
@@ -29,6 +29,6 @@ As for getting to you: a College Park delivery is a quick run straight down Rout
 
 ## Why call JP Roll-Off
 
-We are a family-owned operation, which means when you call, the family that runs JP Roll-Off picks up — no call center, no script, no being passed around. We will help you figure out whether the 10-yard is genuinely the right size for your garage, bathroom, yard, or estate project, or whether a different box would save you money or a second haul.
+We are a family-owned operation, which means when you call, the family that runs JP Roll-Off picks up. We will help you figure out whether the 10-yard is genuinely the right size for your garage, bathroom, yard, or estate project.
 
 If you are clearing a garage in Hollywood, gutting a bathroom in Berwyn, hauling brush off an Old Town lot, or downsizing a family home near the campus corridor, the 10-yard is usually where the conversation starts. Call us at **(301) 252-3586** and we will get a container down Route 1 and into your driveway — your rental includes delivery, pickup, and a 14-day rental, with heavy materials quoted separately and pickup scheduled whenever you call.

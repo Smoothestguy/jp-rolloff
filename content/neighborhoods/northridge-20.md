@@ -1,6 +1,6 @@
 Northridge is one of Bowie's newer master-planned neighborhoods, a contemporary development off the winding streets of ZIP 20720 with homes built mostly between 1992 and 2001. That puts it a generation past Bowie's postwar Levitt-era grid sections — these are larger contemporary, Colonial Revival, and Craftsman-style single-family homes, many with attached garages, threaded along curving roads and cul-de-sacs like Northview Drive and Quill Point Drive. Thirty-some years in, those homes are squarely in their first big renovation cycle, and the 20-yard roll-off is the size most of those projects settle on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Northridge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center. The family that runs JP Roll-Off answers the phone.
+We are JP Roll-Off Service, a family-owned hauler, and Northridge is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks. The family that runs JP Roll-Off answers the phone.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ The thing that drives dumpster work in Northridge is the housing stock itself. T
 
 Here are the jobs that come up again and again across Northridge:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing a Northridge home between owners, or before a top-to-bottom refresh, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing a Northridge home between owners, or before a top-to-bottom refresh, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in a 1990s contemporary home reaching the age where original finishes start to date. Pulling builder-era cabinets, counters, and a bath or two throws off exactly the debris volume a 20 was made to hold.
 - **Estate cleanouts.** When a longtime Northridge home finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these contemporary or Colonial Revival rooflines fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

@@ -6,7 +6,7 @@ Aquí te explicamos por qué este tamaño le queda tan bien a este vecindario, y
 
 Victoria Heights es una de las últimas secciones de casas separadas de tamaño completo del desarrollo Belair at Bowie de Levitt & Sons, construida a mediados y finales de los años 60 como la última ola antes de que Levitt pasara a los townhomes. Ese momento importa más de lo que parece. Mientras que las primeras secciones de Belair se llenaron de Cape Cods iniciales más pequeñas, Victoria Heights recibió los modelos más grandes de los años 60 —ramblers, Colonials, split-levels y el gran Country Clubber. Estas son casas de tamaño completo, y ahora tienen de 55 a 60 años, lo que significa que muchas están llegando a su primer o segundo ciclo de renovación importante todas al mismo tiempo.
 
-Ese es exactamente el tipo de trabajo que el de 20 yardas maneja mejor. Es nuestro tamaño de "limpieza de casa completa": aproximadamente 22 pies de largo, 8 pies de ancho y 4 pies de alto, con capacidad para unas nueve cargas de camioneta de escombros. Para una sola recámara o un baño pequeño, sería excesivo. Para un verdadero desmantelamiento repartido en varias habitaciones, o el contenido de una casa entera, es el punto justo —lo bastante grande para que no tengas que pedir un cambio a mitad del trabajo, pero no tan grande que domine la propiedad o tu presupuesto.
+Ese es exactamente el tipo de trabajo que el de 20 yardas maneja mejor. Es nuestro tamaño de "limpieza de casa completa": aproximadamente 22 pies de largo, 8 pies de ancho y 4 pies de alto, con capacidad para unas nueve cargas de camioneta de escombros. Para una sola recámara o un baño pequeño, sería excesivo. Para un verdadero desmantelamiento repartido en varias habitaciones, o el contenido de una casa entera, es el punto justo —lo bastante grande para todo el trabajo, pero no tan grande que domine la propiedad.
 
 ## Trabajos para los que está hecho este tamaño
 
@@ -17,7 +17,7 @@ Cuando la gente de Victoria Heights nos reserva un 20 yardas, suele ser para uno
 - **Limpiezas de patrimonio.** Cuando una casa familiar de toda la vida cambia de manos, hay que sacar décadas de pertenencias. Estas son algunas de las llamadas más comunes que recibimos de las secciones Levitt más antiguas, y tratamos de manejarlas con la paciencia que la situación merece.
 - **Remoción de techo de tamaño medio.** Una remoción en una de estas líneas de techo de los años 60, donde necesitas la capacidad de peso y el volumen pero no estás lidiando con una huella extensa de construcción nueva.
 
-Si tu proyecto realmente es solo una habitación, pregúntanos por el de 10 yardas en su lugar —no tiene sentido pagar por un espacio que no vas a llenar. Y si vas a llevar un Country Clubber o un split-level más grande hasta los cimientos en toda la casa, el de 30 yardas podría servirte mejor. Te diremos honestamente hacia dónde inclinarte; preferimos darte el contenedor correcto una vez que rentarte el equivocado dos veces.
+Si tu proyecto realmente es solo una habitación, pregúntanos por el de 10 yardas en su lugar. Y si vas a llevar un Country Clubber o un split-level más grande hasta los cimientos en toda la casa, el de 30 yardas podría servirte mejor. Te diremos honestamente hacia dónde inclinarte.
 
 ## Cabe en el parqueo —y eso normalmente significa que no hay permiso
 

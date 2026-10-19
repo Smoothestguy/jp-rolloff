@@ -6,18 +6,18 @@ Bladensburg es un trayecto corto para nosotros, así que conocemos bien la zona 
 
 El de 25 yardas mide 18 pies de largo por 8 de ancho por 6 de alto y carga aproximadamente 10.5 cargas de camioneta pickup de escombros. El precio es por material, así que llámanos para una cotización — lo que pagarás depende de lo que estés tirando. Cada contenedor de 25 yardas incluye entrega, recogida a solicitud y un periodo de renta de 14 días. La recogida es a solicitud — tú llamas para programarla. Los días adicionales están disponibles por un cargo diario, y los materiales pesados como las tejas se cotizan por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas.
 
-Es el paso adelante respecto a nuestros contenedores residenciales de uso diario. Donde un contenedor de 20 yardas se ocupa de la demolición de una cocina y dos baños, el de 25 yardas está hecho para proyectos que generan escombros en mayor cantidad o por más tiempo — el tipo de trabajo en el que de otro modo estarías llamando por una segunda caja más pequeña a mitad del proyecto. La caja más alta y profunda significa volumen de verdad en un espacio manejable: con 18 pies de largo más el despeje para el camión y una puerta trasera abierta, necesita más espacio recto que los tamaños más cortos, y las paredes de 6 pies aguantan mucho. En un lote angosto de Bladensburg ese espacio es el factor decisivo, así que mide dos veces antes de reservar y déjanos revisar el lugar contigo.
+Es el paso adelante respecto a nuestros contenedores residenciales de uso diario. Donde un contenedor de 20 yardas se ocupa de la demolición de una cocina y dos baños, el de 25 yardas está hecho para proyectos que generan escombros en mayor cantidad o por más tiempo. La caja más alta y profunda significa volumen de verdad en un espacio manejable: con 18 pies de largo más el despeje para el camión y una puerta trasera abierta, necesita más espacio recto que los tamaños más cortos, y las paredes de 6 pies aguantan mucho. En un lote angosto de Bladensburg ese espacio es el factor decisivo, así que mide dos veces antes de reservar y déjanos revisar el lugar contigo.
 
 ## Qué trabajos de Bladensburg le van bien al de 25 yardas
 
 La mayor parte de las viviendas de Bladensburg son de mediados del siglo XX — el código postal 20710 tiene un año medio de construcción cercano a 1969, con una fuerte proporción de casas de los años 50 y 60, además de las cuadras más antiguas de bungalós de Decatur Heights trazadas en 1914 y 1917. Ese parque envejecido es precisamente lo que impulsa los trabajos más grandes para los que este tamaño está pensado:
 
-- **Ampliaciones de casa.** Agregar un cuarto o ampliar la parte trasera de una casa de los años 60 genera recortes de estructura, revestimiento viejo, tablaroca y escombros de demolición durante semanas. El de 25 yardas te da el volumen para mantener un solo contenedor en el sitio durante toda la obra en lugar de andar cambiando cajas.
-- **Remodelaciones de toda la casa.** Una demolición completa de una de estas casas de mediados de siglo — cocina, baños, pisos y paredes, todo saliendo — llena el rango del de 25 yardas sin pagar por un 30 yardas que no vas a colmar.
+- **Ampliaciones de casa.** Agregar un cuarto o ampliar la parte trasera de una casa de los años 60 genera recortes de estructura, revestimiento viejo, tablaroca y escombros de demolición durante semanas. El de 25 yardas te da el volumen para mantener un solo contenedor en el sitio durante toda la obra.
+- **Remodelaciones de toda la casa.** Una demolición completa de una de estas casas de mediados de siglo — cocina, baños, pisos y paredes, todo saliendo — llena el rango del de 25 yardas.
 - **Remociones grandes de techo.** Un techo más grande o de varias capas en una casa antigua de Bladensburg pesa mucho, y el peso de las tejas se cotiza por separado porque el peso importa.
 - **Limpiezas comerciales.** A lo largo del corredor comercial de Annapolis Road (MD 450), la limpieza de un local o una oficina produce muchos escombros mixtos en poco tiempo.
 
-Si tu proyecto es más pequeño — un solo baño, un trabajo de piso de un cuarto — te lo diremos directo: un 20 o incluso un 15 yardas es la mejor opción. El de 25 yardas se gana su lugar en los trabajos grandes, no en lo rápido.
+Si tu proyecto es más pequeño — un solo baño, un trabajo de piso de un cuarto — te lo diremos directo: un 20 o incluso un 15 yardas es el tamaño adecuado. El de 25 yardas se gana su lugar en los trabajos grandes, no en lo rápido.
 
 ## Logística local: ubicación, permisos y condiciones del terreno
 
@@ -31,4 +31,4 @@ Si tu proyecto es más pequeño — un solo baño, un trabajo de piso de un cuar
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off — no con un centro de llamadas. Dinos tu dirección en Bladensburg, qué estás construyendo o despejando y cuál es la superficie de tu parqueo, y confirmaremos que el de 25 yardas es el tamaño correcto, señalaremos cualquier preocupación de condición del terreno, y te cotizaremos en el momento. Localízanos en el **(301) 252-3586** y mandaremos un contenedor en camino.
+Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off. Dinos tu dirección en Bladensburg, qué estás construyendo o despejando y cuál es la superficie de tu parqueo, y confirmaremos que el de 25 yardas es el tamaño correcto, señalaremos cualquier preocupación de condición del terreno, y te cotizaremos en el momento. Localízanos en el **(301) 252-3586** y mandaremos un contenedor en camino.

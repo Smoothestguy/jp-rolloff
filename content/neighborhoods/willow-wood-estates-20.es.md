@@ -1,6 +1,6 @@
 Willow Wood Estates es uno de los rincones más discretos de Bowie — una subdivisión compacta de casas unifamiliares de tamaño mediano construidas en una ventana corta, aproximadamente de 1977 a 1983, con el área más amplia completándose a lo largo de los años 70 y 80. Eso importa más de lo que suena. A diferencia de la extensa cuadrícula Levitt de los años 60 de "Belair at Bowie" que define la mayor parte de la ciudad, Willow Wood es un grupo posterior y más pequeño de casas independientes que se levantaron todas más o menos al mismo tiempo — y que están todas alcanzando el ciclo de renovación de más de 40 años a la vez. Cuando un vecindario de edad uniforme envejece junto, remodela junto, y el roll-off de 20 yardas es la talla en la que aterriza la mayor parte de ese trabajo.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar, y Willow Wood Estates nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia que es dueña de los camiones — no un centro de llamadas, no un servicio de contestación. La familia que opera JP Roll-Off contesta el teléfono.
+Somos JP Roll-Off Service, un transportista de empresa familiar, y Willow Wood Estates nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia que es dueña de los camiones. La familia que opera JP Roll-Off contesta el teléfono.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -16,7 +16,7 @@ Una casa construida en 1977 o 1980 está de lleno en el ciclo de reemplazo ahora
 
 Aquí están los trabajos que surgen una y otra vez:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda la talla de "limpieza de casa completa". Vaciar una de estas casas de tamaño mediano entre dueños, o después de años de acumulación, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda la talla de "limpieza de casa completa". Vaciar una de estas casas de tamaño mediano entre dueños, o después de años de acumulación, llena un de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Arrancar una cocina original de finales de los 70 más un baño o un par de recámaras es el trabajo clásico de 20 yardas aquí. Los escombros de panel de yeso, gabinetes, pisos y molduras de un vaciado de varias habitaciones en una casa de 1,800 a 2,500 pies cuadrados es exactamente el volumen para el que se construyó un de 20.
 - **Limpiezas de patrimonio.** Muchas de estas casas han tenido a las mismas familias desde que eran nuevas. Cuando una de esas casas de larga data cambia de dueño, el de 20 yardas maneja muebles, cajas y toda una vida de enseres domésticos en un solo contenedor.
 - **Remociones de techo de tamaño mediano.** Una remoción de asfalto de una sola capa en una de estas casas de tamaño mediano cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

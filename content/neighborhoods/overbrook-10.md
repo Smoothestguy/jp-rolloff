@@ -1,4 +1,4 @@
-If you live on one of Overbrook's O-named streets and you've got a single garage to empty, a bathroom to gut, or a yard full of fallen limbs to clear, the 10-yard roll-off is almost always the right box for the job. We're JP Roll-Off Service, a family-owned hauler, and Overbrook is an easy run up Route 197 or down the BW Parkway. We load trucks every morning, so most drops in 20715 go out for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. When you call, the family that runs JP Roll-Off picks up the phone — not a call center, and not an answering service.
+If you live on one of Overbrook's O-named streets and you've got a single garage to empty, a bathroom to gut, or a yard full of fallen limbs to clear, the 10-yard roll-off is almost always the right box for the job. We're JP Roll-Off Service, a family-owned hauler, and Overbrook is an easy run up Route 197 or down the BW Parkway. We load trucks every morning, so most drops in 20715 go out for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. When you call, the family that runs JP Roll-Off picks up the phone.
 
 The 10-yard is the smallest container we carry, and in a small, mature section like Overbrook, small is usually exactly what the job calls for.
 
@@ -10,7 +10,7 @@ It's a small community, roughly seven blocks tucked into the northeast corner of
 
 That age and that street layout are the whole story when it comes to picking a dumpster size. The streets are narrow, and a big container parked on the roadway gets in everyone's way fast. The 10-yard's footprint is about 12 feet long, 8 feet wide, and 4 feet tall — small enough to fit a single car spot. On a typical Overbrook lot, that means it stages cleanly on the home's own driveway instead of out on the road.
 
-That's the real advantage of the smallest box here. You get a container sized to a one-room job without paying for cubic yards you'll never fill, and it fits where you actually have room to put it.
+That's the real advantage of the smallest box here. You get a container sized to a one-room job, and it fits where you actually have room to put it.
 
 ## Driveway placement keeps you out of the permit
 
@@ -27,7 +27,7 @@ We call the 10-yard the "garage cleanout" size for good reason. It's built for o
 - **Garage cleanout.** Decades in one family — sometimes the original owners — pile up fast. Old bikes, broken lawn equipment, boxes that never got unpacked. A 10-yard swallows a full single-car garage without leaving you standing around a half-empty container.
 - **Bathroom remodel.** Overbrook's Cape Cods, ranchers, and split-levels mostly still have the modest original bathroom layouts of the mid-1960s. Tear out the old vanity, tile, tub, and drywall, and the 10-yard holds the debris from a single bath comfortably.
 - **Yard waste and trees.** These are tree-shaded streets, and mature trees mean limbs, brush, and storm cleanup. The 10-yard is a solid match for a weekend of clearing branches or taking down a problem tree — just keep an eye on weight, since wet wood and soil add up faster than you'd think.
-- **Estate downsize.** With these homes pushing 60 years old, a good share of our Overbrook calls are families sorting out a parent's house. The 10-yard is right-sized for clearing a room or two at a time without paying for a container built for a whole-house gut.
+- **Estate downsize.** With these homes pushing 60 years old, a good share of our Overbrook calls are families sorting out a parent's house. The 10-yard is right-sized for clearing a room or two at a time.
 
 If your project is bigger than a room or two — a full kitchen tear-out, a roof, a whole-house cleanout — just tell us, and we'll steer you to a larger size instead of selling you the wrong box.
 

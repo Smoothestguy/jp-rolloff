@@ -1,12 +1,12 @@
 Grovehurst is a small, tucked-away community of just over a hundred homes on the Mitchellville side of Bowie — 1990s Colonials in Colonial Revival and "New Traditional" styles, most wearing brick or vinyl, sitting on quarter- to half-acre lots that back up to hardwood forest. These are large four- and five-bedroom houses, many running well north of 3,000 square feet, with attached garages and long private driveways. When a 25-yard roll-off rolls out headed for a Grovehurst address on Danbury Drive or Dartford Lane, it is almost always going to a genuinely big job: an addition, a whole-house remodel, a large roof tear-off, or a sizable cleanout. The 25-yard is one of our larger containers, and on Grovehurst's roomy lots it has the space to do the work.
 
-We are JP Roll-Off Service, a family-owned hauler, and Grovehurst is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's newer Colonial neighborhoods to know how the big remodels actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Grovehurst is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's newer Colonial neighborhoods to know how the big remodels actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Grovehurst a 25-yard **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote.** Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The six-foot walls hold meaningfully more behind them than the mid-size containers offer, so for the heaviest tear-outs a crew may want a ramp or to load from the rear door rather than pitching everything over the top.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full cleanout. The six-foot walls hold meaningfully more behind them than the mid-size containers offer, so for the heaviest tear-outs a crew may want a ramp or to load from the rear door rather than pitching everything over the top.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. The good news in Grovehurst is that the driveways were built for it — these are big homes on big lots — but it is still worth confirming the spot before delivery day rather than after.
 
@@ -19,7 +19,7 @@ Grovehurst's housing stock is the story here. These are substantial 1990s Coloni
 - **Large roofing tear-offs.** These are big roofs. After three decades, the original shingles are due, and a tear-off across a 3,000-plus-square-foot Colonial runs heavy, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container — worth planning for on a big shingle job.
 - **Commercial cleanouts.** When a larger property or a business clearout nearby throws off material in bulk, the 25-yard handles it in one go.
 
-If your Grovehurst project is on the smaller side — a single bathroom, a deck swap, a routine garage or yard cleanout — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Grovehurst project is on the smaller side — a single bathroom, a deck swap, a routine garage or yard cleanout — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -33,4 +33,4 @@ If your Grovehurst project is on the smaller side — a single bathroom, a deck 
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Grovehurst address and what you are tackling — an addition on Danbury Drive, a whole-house gut of a 1990s Colonial, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Grovehurst address and what you are tackling — an addition on Danbury Drive, a whole-house gut of a 1990s Colonial, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

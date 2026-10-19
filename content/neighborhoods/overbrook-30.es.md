@@ -1,4 +1,4 @@
-Cuando un trabajo en Overbrook crece lo suficiente como para que un contenedor más pequeño solo signifique llamar para un segundo viaje, el roll-off de 30 yardas es el contenedor que quieres en el parqueo. Es uno de los contenedores más grandes que manejamos — el que la gente llama el tamaño "comercial y de demolición" — y está hecho para remodelaciones completas, escombros de construcción de contratistas, residuos a granel y limpiezas de viviendas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de transporte, y Overbrook — la pequeña "O-section" de mediados de los años 60 con sombra de árboles, parte de Belair at Bowie de Levitt, en la esquina noreste de la ciudad en el ZIP 20715 — está a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos cada mañana, así que la mayoría de las direcciones aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana puede aún lograr una entrega el mismo día.
+Cuando un trabajo en Overbrook crece lo suficiente como para uno de los contenedores más grandes que manejamos, el roll-off de 30 yardas es el contenedor que quieres en el parqueo. Es uno de los contenedores más grandes que manejamos — el que la gente llama el tamaño "comercial y de demolición" — y está hecho para remodelaciones completas, escombros de construcción de contratistas, residuos a granel y limpiezas de viviendas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de transporte, y Overbrook — la pequeña "O-section" de mediados de los años 60 con sombra de árboles, parte de Belair at Bowie de Levitt, en la esquina noreste de la ciudad en el ZIP 20715 — está a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos cada mañana, así que la mayoría de las direcciones aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana puede aún lograr una entrega el mismo día.
 
 ## Qué cabe en el de 30 yardas
 
@@ -14,12 +14,12 @@ Overbrook es fácil de encontrar y fácil de despachar porque cada calle de la s
 
 ## Qué trabajos de Overbrook se ajustan a este tamaño
 
-- **Demolición completa.** Bajar a los pilares un viejo Cape o split-level de los años 60, retirar una ampliación anticuada o vaciar un garaje independiente genera muchos más escombros de los que la mayoría de los propietarios espera. El de 30 yardas mantiene a una cuadrilla de demolición avanzando sin detenerse a cambiar contenedores.
+- **Demolición completa.** Bajar a los pilares un viejo Cape o split-level de los años 60, retirar una ampliación anticuada o vaciar un garaje independiente genera muchos más escombros de los que la mayoría de los propietarios espera. El de 30 yardas mantiene a una cuadrilla de demolición avanzando.
 - **Obra comercial.** Una adecuación o cambio de inquilino cerca del corredor de la Route 50 a las afueras de Overbrook genera un flujo continuo de accesorios, rejilla de techo, pisos y empaques. Un solo contenedor grande mantiene el contenedor fuera de la ruta crítica.
 - **Transporte de residuos a granel.** La limpieza de casa completa de una vivienda de Overbrook de largo arraigo, con su propietario original — décadas de pertenencias, electrodomésticos viejos y el contenido de un sótano y garaje de 60 años — se acumula rápido. Catorce cargas de camioneta de capacidad significan que cargas una vez y transportamos una vez.
 - **Limpiezas multifamiliares.** Renovar varias unidades a la vez, con alfombra vieja, colchones, electrodomésticos y escombros de inquilinos, es exactamente el volumen para el que está hecho el de 30 yardas.
 
-Para una remodelación de una sola habitación, una remoción de techo en un Cape o una limpieza rutinaria de sótano, un contenedor de 10, 15, 20 o 25 yardas casi siempre es la mejor opción en Overbrook — y en estos lotes más antiguos y arbolados, el contenedor más pequeño también es más fácil de acomodar en un parqueo. El de 30 yardas se gana su lugar cuando la capacidad, no el presupuesto, es lo que de otro modo te costaría un segundo viaje.
+Para una remodelación de una sola habitación, una remoción de techo en un Cape o una limpieza rutinaria de sótano, un contenedor de 10, 15, 20 o 25 yardas casi siempre es la mejor opción en Overbrook — y en estos lotes más antiguos y arbolados, el contenedor más pequeño también es más fácil de acomodar en un parqueo. El de 30 yardas se gana su lugar cuando el trabajo pide esa capacidad.
 
 ## Colocación y permisos en Overbrook
 
@@ -31,6 +31,6 @@ Lo único que hay que planear es el contenedor en sí. El de 30 yardas es un con
 
 ## Habla con la familia antes de reservar
 
-Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera — no un centro de llamadas. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Overbrook, cuánto costará y exactamente cómo lo acomodaremos en tu parqueo de la O-section según el acceso que permita tu lote.
+Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Overbrook, cuánto costará y exactamente cómo lo acomodaremos en tu parqueo de la O-section según el acceso que permita tu lote.
 
-Si tienes un trabajo grande en Overbrook y un contenedor más pequeño solo significaría un segundo viaje, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos un contenedor de 30 yardas y lo despacharemos.
+Si tienes un trabajo grande en Overbrook, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos un contenedor de 30 yardas y lo despacharemos.

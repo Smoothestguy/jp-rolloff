@@ -1,6 +1,6 @@
 Cheverly es uno de los pueblos más distintivos que atendemos: una pequeña comunidad residencial arbolada de casas unifamiliares históricas, planeada deliberadamente a principios del siglo XX como una "isla verde" sobre contornos ondulados y arbolados en lugar de una cuadrícula plana. El parque de viviendas va desde las 34 casas originales construidas por el desarrollador de 1921 a 1925, pasando por Cape Cods, Colonial Revivals, ramblers, y casas ranch y split-level de mediados de siglo de los años 50 y 60. Esa mezcla de casas centenarias y de posguerra, casi todas independientes en lotes amplios, es exactamente el tipo de lugar donde el contenedor roll-off de 20 yardas se gana su reputación. Cuando un propietario de Cheverly está demoliendo más de un cuarto, vaciando una casa familiar, o quitando un techo de tamaño medio, el de 20 yardas es el tamaño en el que la mayoría terminan, y rara vez se arrepienten.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y Cheverly nos queda a un trayecto corto. Cuando llamas, hablas con la familia que es dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y Cheverly nos queda a un trayecto corto. Cuando llamas, hablas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -12,7 +12,7 @@ La huella larga y baja es la parte que la gente subestima. Con cuatro pies de al
 
 Este es el tamaño que la gente busca cuando el trabajo es real pero contenido a una sola casa. En Cheverly, eso significa que unos cuantos trabajos aparecen una y otra vez:
 
-- **Limpiezas de casa completa.** El papel más conocido del de 20 yardas. Vaciar una de las casas unifamiliares independientes del pueblo entre dueños, o tras años de acumulación, llena un contenedor de 20 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** El papel más conocido del de 20 yardas. Vaciar una de las casas unifamiliares independientes del pueblo entre dueños, o tras años de acumulación, llena un contenedor de 20 yardas más o menos justo.
 - **Remodelaciones de varios cuartos.** Una demolición de cocina y dos baños, o una serie de recámaras con pisos y panel de yeso nuevos, es el trabajo clásico de 20 yardas. En un rambler o split-level de los años 50 o 60 en su segunda o tercera renovación, ese es el acarreo típico.
 - **Limpiezas de patrimonio.** Cuando una casa familiar de mucho tiempo cambia de manos, el de 20 yardas maneja muebles, cajas y basura del hogar en un solo contenedor, una necesidad común en una comunidad asentada donde muchas casas han permanecido en la misma familia por décadas.
 - **Remociones de techo de tamaño medio.** Una remoción típica de asfalto de una sola capa en una de estas casas cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

@@ -1,6 +1,6 @@
 Kenilworth is the "K" section of Belair at Bowie, and once you know that, the whole neighborhood snaps into focus. Levitt and Sons laid out Belair so each section's streets shared a starting letter — Somerset with its "S" streets, Buckingham with "B," Foxhill with "F," Tulip Grove with "T," and Kenilworth with "K." It was one of the earliest sections to go up, built right after Somerset and Buckingham in the early 1960s, after Levitt threw open the Belair grand opening in October 1960 to a crowd of around 20,000 and the first families moved in a year later. The homes here date overwhelmingly to that tight 1960–1964 window, which means Kenilworth is now a neighborhood of 60-plus-year-old Levitt houses, remarkably uniform in age and model. That uniformity is exactly why the 20-yard roll-off is one of the most versatile sizes we drop here.
 
-We are JP Roll-Off Service, a family-owned hauler, and Kenilworth is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Kenilworth is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ Those four feet of wall height are the part people underestimate. They are low e
 
 What sets Kenilworth apart from much of Bowie is how predictable the work is. NeighborhoodScout reports that roughly 96% of homes in the Kenilworth at Belair neighborhood were built between 1940 and 1969, and that the area has more single-family detached houses than almost 99% of U.S. neighborhoods, with a heavy share of four-, five-, and six-bedroom homes. In plain terms: nearly every property here is an owner-occupied, single-family Levitt house of the same era — not a mix of housing types. So the projects cluster around the same handful of jobs, again and again, and they tend to land on a 20-yard:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — the "whole-house cleanout" size. Clearing a Kenilworth Levitt home between owners, or after decades of one family living in it, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — the "whole-house cleanout" size. Clearing a Kenilworth Levitt home between owners, or after decades of one family living in it, fills a 20-yard about right.
 - **Multi-room remodels.** Because the housing stock is uniformly 60-plus years old, the typical project here is updating original 1960s features all at once — a kitchen-and-baths gut, or a run of bedrooms getting new flooring and drywall. That multi-room scope is the classic 20-yard job in a Levitt home on its second or third renovation.
 - **Estate cleanouts.** When a longtime family home on one of the "K" streets changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** Sixty-year-old roofs come due in waves around here, and a typical Belair single-layer asphalt tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

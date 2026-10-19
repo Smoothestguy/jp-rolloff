@@ -1,6 +1,6 @@
 Pointer Ridge es una de esas secciones de Bowie que puedes ubicar solo por las señales de las calles — cada calle empieza con una P. Pointer Ridge Drive, Pointer Ridge Place, Parkington Lane: es el clásico sistema de nombres por secciones alfabéticas de Bowie, la misma tradición que le da a la ciudad sus calles "S" de Somerset y sus calles "T" de Tulip Grove, y hace que el vecindario sea instantáneamente localizable para un despachador y conductor. Detrás de esas señales con nombre de P se encuentra una subdivisión del sur de Bowie en el ZIP 20716, construida en su mayoría a lo largo de los años 70 y 80 en estilos rancho, rambler y Colonial Revival en lotes amplios de aproximadamente un tercio de acre. Ese inventario de viviendas ahora está llegando a la marca de los 40 a 50 años — la edad en que las cocinas, los baños, los techos y los sótanos vencen todos a la vez — y ese solo hecho impulsa la mayor parte del trabajo de contenedores que hacemos aquí. Cuando una casa de Pointer Ridge finalmente recibe su gran renovación o limpieza, el roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y Pointer Ridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, obtienes a la familia que es dueña de los camiones — no un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y Pointer Ridge nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, obtienes a la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Las casas de Pointer Ridge surgieron en los años 70 y 80 como ranchos, ramblers
 
 Estos son los trabajos que surgen una y otra vez en las calles con nombre de P:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda el tamaño de "limpieza de casa completa". Vaciar una casa de Pointer Ridge entre propietarios, o después de años de acumulación, llena un de 20 yardas más o menos justo sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas — incluso se le apoda el tamaño de "limpieza de casa completa". Vaciar una casa de Pointer Ridge entre propietarios, o después de años de acumulación, llena un de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Una remodelación completa de cocina y baños, o una serie de dormitorios recibiendo pisos y paneles de yeso nuevos, es el trabajo clásico de 20 yardas en una casa de 40 a 50 años en su primera modernización mayor. Arrancar una cocina anticuada más un baño o dos genera exactamente el volumen de escombros para el que se construyó un de 20.
 - **Limpiezas de patrimonio.** Pointer Ridge ha conservado a muchas de las mismas familias desde la expansión de la era Levitt que construyó la sección. Cuando una de esas casas de muchos años cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de techo típica en uno de estos ranchos o Colonials cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

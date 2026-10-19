@@ -1,4 +1,4 @@
-Si vives en una de las calles con nombre con "O" de Overbrook y tienes una sola cochera que vaciar, un baño que demoler o un patio lleno de ramas caídas que despejar, el contenedor roll-off de 10 yardas casi siempre es la caja indicada para el trabajo. Somos JP Roll-Off Service, una empresa familiar, y Overbrook es un trayecto fácil subiendo por la Route 197 o bajando por la BW Parkway. Cargamos los camiones cada mañana, así que la mayoría de las entregas en el 20715 salen para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana todavía puede lograr una entrega el mismo día. Cuando llamas, la familia que opera JP Roll-Off contesta — no es un centro de llamadas ni un servicio de contestador.
+Si vives en una de las calles con nombre con "O" de Overbrook y tienes una sola cochera que vaciar, un baño que demoler o un patio lleno de ramas caídas que despejar, el contenedor roll-off de 10 yardas casi siempre es la caja indicada para el trabajo. Somos JP Roll-Off Service, una empresa familiar, y Overbrook es un trayecto fácil subiendo por la Route 197 o bajando por la BW Parkway. Cargamos los camiones cada mañana, así que la mayoría de las entregas en el 20715 salen para entrega al día siguiente si ordenas antes de las 12 PM, y una llamada temprana todavía puede lograr una entrega el mismo día. Cuando llamas, la familia que opera JP Roll-Off contesta.
 
 El de 10 yardas es el contenedor más pequeño que manejamos y, en una sección pequeña y consolidada como Overbrook, lo pequeño suele ser exactamente lo que el trabajo necesita.
 
@@ -10,7 +10,7 @@ Es una comunidad pequeña, de unos siete cuadras metidas en el rincón noreste d
 
 Esa edad y esa distribución de calles son toda la historia cuando se trata de elegir el tamaño del contenedor. Las calles son estrechas, y un contenedor grande estacionado en la vía estorba a todos muy rápido. La huella del de 10 yardas es de unos 12 pies de largo, 8 pies de ancho y 4 pies de alto — lo bastante pequeña para caber en un solo espacio de auto. En un lote típico de Overbrook, eso significa que se coloca limpiamente en el propio parqueo de la casa en vez de en la calle.
 
-Esa es la verdadera ventaja de la caja más pequeña aquí. Obtienes un contenedor a la medida de un trabajo de una sola habitación sin pagar por yardas cúbicas que nunca vas a llenar, y cabe donde de verdad tienes lugar para ponerlo.
+Esa es la verdadera ventaja de la caja más pequeña aquí. Obtienes un contenedor a la medida de un trabajo de una sola habitación, y cabe donde de verdad tienes lugar para ponerlo.
 
 ## La colocación en el parqueo te mantiene fuera del permiso
 
@@ -27,7 +27,7 @@ Al de 10 yardas lo llamamos el tamaño "limpieza de cochera" por una buena razó
 - **Limpieza de cochera.** Décadas en una sola familia — a veces los dueños originales — acumulan cosas rápido. Bicicletas viejas, equipo de jardín roto, cajas que nunca se desempacaron. Un de 10 yardas se traga una cochera completa para un auto sin dejarte parado junto a un contenedor a medio llenar.
 - **Remodelación de baño.** Los Cape Cods, ranchers y split-levels de Overbrook en su mayoría todavía conservan las distribuciones modestas originales de baño de mediados de los años 60. Saca el viejo lavabo, el azulejo, la tina y el panel de yeso, y el de 10 yardas sostiene los escombros de un solo baño cómodamente.
 - **Desechos de jardín y árboles.** Estas son calles con sombra de árboles, y los árboles maduros significan ramas, maleza y limpieza tras tormentas. El de 10 yardas es una buena opción para un fin de semana despejando ramas o tumbando un árbol problemático — solo vigila el peso, porque la madera mojada y la tierra suman más rápido de lo que crees.
-- **Reducción de patrimonio.** Con estas casas acercándose a los 60 años, una buena parte de nuestras llamadas de Overbrook son familias ordenando la casa de un padre. El de 10 yardas tiene el tamaño justo para despejar una o dos habitaciones a la vez sin pagar por un contenedor pensado para una demolición de casa completa.
+- **Reducción de patrimonio.** Con estas casas acercándose a los 60 años, una buena parte de nuestras llamadas de Overbrook son familias ordenando la casa de un padre. El de 10 yardas tiene el tamaño justo para despejar una o dos habitaciones a la vez.
 
 Si tu proyecto es más grande que una o dos habitaciones — una cocina completa, un techo, una limpieza de casa entera — solo dínoslo, y te orientaremos hacia un tamaño mayor en vez de venderte la caja equivocada.
 

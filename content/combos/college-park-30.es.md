@@ -1,12 +1,12 @@
 College Park funciona con un calendario que ningún otro pueblo del DMV comparte. La University of Maryland está justo en el corazón de la ciudad, el corredor de Route 1 está en medio de una ola de remodelación de miles de millones de dólares, y los barrios históricos alrededor del campus se trazaron en lotes angostos hace más de un siglo. Cuando un trabajo en College Park es lo bastante grande como para pedir un contenedor roll-off de 30 yardas — una demolición completa, un sitio comercial, una limpieza de varias unidades — los escombros rara vez son lo difícil. Lo difícil es meter una caja de 22 pies y el camión que la trae en posición en un lote estrecho de Old Town o en una calle concurrida junto al campus. Esa es la cuestión que resolvemos contigo antes de salir.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte. College Park queda a un viaje rápido bajando directo por Route 1 para nosotros, y la de 30 yardas es el contenedor que llevamos cuando uno más chico solo significaría un segundo acarreo.
+Somos JP Roll-Off Service, una empresa familiar de transporte. College Park queda a un viaje rápido bajando directo por Route 1 para nosotros, y la de 30 yardas es el contenedor que llevamos para los trabajos más grandes.
 
 ## Qué cabe en un contenedor de 30 yardas
 
 La de 30 yardas es una de las cajas más grandes que manejamos y la que la mayoría conoce como el tamaño "comercial y de demolición". Mide 22 pies de largo por 8 pies de ancho por 6 pies de alto y se traga aproximadamente catorce cargas de camioneta de escombros. El precio es por material — se cobra según lo que estés tirando, así que llámanos para una cotización. Toda la de 30 yardas **incluye entrega, recogida a solicitud y un periodo de renta de 14 días**. Los días adicionales están disponibles por un cargo diario, el material pesado como las tejas se cotiza por separado porque el peso importa, y los agregados como concreto, tierra y ladrillo solo van en un contenedor designado de 10, 15 o 20 yardas, y la recogida es a solicitud cuando llamas para programarla.
 
-La razón para elegir una de 30 sobre una de 20 o una de 25 es pura aritmética. Cuando estás vaciando una estructura entera o despejando un edificio de varias unidades, un contenedor más pequeño se llena antes de que el trabajo esté a la mitad, y un segundo viaje de dejar y acarrear cuesta más que subir de tamaño una sola vez. La de 30 yardas es alta capacidad en un solo contenedor — tú la llenas, nosotros la llevamos, y terminaste.
+La razón para elegir una de 30 sobre una de 20 o una de 25 es pura aritmética. Cuando estás vaciando una estructura entera o despejando un edificio de varias unidades, un contenedor más pequeño se llena rápido. La de 30 yardas es alta capacidad en un solo contenedor — tú la llenas, nosotros la llevamos, y terminaste.
 
 Lo único que la de 30 pide a cambio es espacio. Con 22 pies de caja más el camión, necesita un tramo de aproximación largo y recto para dejarla y recogerla sin problemas. En una ciudad tan apretada, ese tramo de aproximación es lo primero que preguntamos cuando llamas.
 
@@ -16,10 +16,10 @@ El parque de vivienda de College Park tiende a lo antiguo y variado — la mayor
 
 - **Demolición completa.** Bajar una estructura hasta la losa produce armazón, techo, yeso y molduras todo a la vez. La capacidad de catorce cargas está hecha para ese volumen, donde una caja más pequeña significaría acarrear en medio del trabajo. En las propiedades más antiguas de Calvert Hills y Old Town — muchas de ellas casas de principios del siglo XX convertidas en alquileres de varias unidades — un vaciado interior completo o un derribo mueve mucho material rápido.
 - **Obra comercial.** El corredor de Route 1 / Baltimore Avenue está en medio de una sostenida ola de remodelación "Greater College Park", con moteles y centros comerciales a lo largo de la franja de desarrollo siendo demolidos y reconstruidos en apartamentos orientados a estudiantes y de renta accesible. Ese tipo de construcción y demolición de corredor genera exactamente los escombros pesados y mixtos que una de 30 yardas maneja en un solo contenedor.
-- **Acarreos de desechos a granel.** Cuando una sola propiedad ha acumulado más que una carga del tamaño de una limpieza, la de 30 lo lleva en una sola pasada en lugar de dos.
+- **Acarreos de desechos a granel.** Cuando una sola propiedad ha acumulado más que una carga del tamaño de una limpieza, la de 30 lo lleva en una sola pasada.
 - **Limpiezas de varias unidades.** Aquí es donde se nota el calendario de College Park. La mayoría de las casas y apartamentos de estudiantes fuera del campus cerca del corredor de UMD manejan contratos de agosto a julio, así que el final del verano trae una ola de limpiezas de mudanza, acarreo de muebles y basura, y trabajo de rotación de inquilinos. Despejar varias unidades a la vez — entre inquilinos, tras una venta, o en una entrega rápida en Berwyn o Hollywood — llena una de 30 yardas más o menos justo y mantiene todo el trabajo en un solo contenedor.
 
-Si tu proyecto se parece más a la remodelación de una sola habitación, una remoción de techo, o una limpieza modesta de sótano, una caja más pequeña te ahorrará dinero, y te lo diremos. La de 30 es para el trabajo pesado y de alto volumen.
+Si tu proyecto se parece más a la remodelación de una sola habitación, una remoción de techo, o una limpieza modesta de sótano, una caja más pequeña es el mejor ajuste, y te lo diremos. La de 30 es para el trabajo pesado y de alto volumen.
 
 ## Logística local: colocación, espacio y permisos
 
@@ -37,4 +37,4 @@ Más cerca del campus y subiendo hacia North College Park, el reto cambia. Mucha
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con la gente que de verdad es dueña y opera JP Roll-Off — no con un centro de llamadas. Dinos tu dirección de College Park y qué estás enfrentando, ya sea una demolición completa en Old Town, un vaciado comercial en la franja de Route 1, o una rotación de varias unidades en agosto cerca del campus, y confirmaremos que la de 30 yardas es la decisión correcta, hablaremos contigo sobre la colocación, y te cotizaremos al instante. Búscanos en **(301) 252-3586**.
+Cuando llamas, hablas con la gente que de verdad es dueña y opera JP Roll-Off. Dinos tu dirección de College Park y qué estás enfrentando, ya sea una demolición completa en Old Town, un vaciado comercial en la franja de Route 1, o una rotación de varias unidades en agosto cerca del campus, y confirmaremos que la de 30 yardas es la decisión correcta, hablaremos contigo sobre la colocación, y te cotizaremos al instante. Búscanos en **(301) 252-3586**.

@@ -1,4 +1,4 @@
-When a project in Northridge gets big enough to need a 25-yard dumpster, you are usually past the point of a quick weekend cleanup. You are adding a room, gutting the whole house, re-roofing, or clearing out a building. We are JP Roll-Off Service, a family-owned hauler, and Northridge is an easy run for us up Route 197 or the BW Parkway. When you call, the family that runs JP Roll-Off answers the phone. No call center, no runaround, just a straight conversation about what you are building and which container fits.
+When a project in Northridge gets big enough to need a 25-yard dumpster, you are usually past the point of a quick weekend cleanup. You are adding a room, gutting the whole house, re-roofing, or clearing out a building. We are JP Roll-Off Service, a family-owned hauler, and Northridge is an easy run for us up Route 197 or the BW Parkway. When you call, the family that runs JP Roll-Off answers the phone. Just a straight conversation about what you are building and which container fits.
 
 Northridge sits in the 20720 corner of Bowie in Prince George's County, and it is one of the newer master-planned neighborhoods in town. Most of the homes went up between 1992 and 2001, so this is not Bowie's postwar Levitt grid — it is winding streets and cul-de-sacs like Northview Drive and Quill Point Drive, larger lots, attached garages, and wide private driveways. That layout matters a lot when you are dropping one of the bigger boxes we carry, and we plan every Northridge delivery with those streets and turnarounds in mind.
 
@@ -6,7 +6,7 @@ Northridge sits in the 20720 corner of Bowie in Prince George's County, and it i
 
 The 25-yard is our "major construction" container. It measures roughly 18 feet long, 8 feet wide, and 6 feet tall, and holds about 10.5 pickup-truck loads. Pricing is per material — priced by what you are putting in it, so call for a quote. Whatever the material, the rental includes delivery, pickup on request, and a 14-day rental. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 
-That extra height compared to our mid-size boxes is the whole point. On a whole-house remodel or a home addition, the volume adds up fast: framing offcuts, drywall, old cabinetry, flooring, insulation, and trim all stack higher than people expect. The 25-yard gives you room to keep working without calling for a swap halfway through. But that tall box means you want to measure twice before you book. An 18-foot box needs real room to set down and to haul away, and it is worth a two-minute look at your driveway before delivery day. If you are not sure it fits, tell us about your lot when you call and we will help you figure it out — that is the kind of thing a family shop is happy to talk through.
+That extra height compared to our mid-size boxes is the whole point. On a whole-house remodel or a home addition, the volume adds up fast: framing offcuts, drywall, old cabinetry, flooring, insulation, and trim all stack higher than people expect. The 25-yard gives you room to keep working. But that tall box means you want to measure twice before you book. An 18-foot box needs real room to set down and to haul away, and it is worth a two-minute look at your driveway before delivery day. If you are not sure it fits, tell us about your lot when you call and we will help you figure it out — that is the kind of thing a family shop is happy to talk through.
 
 ## Northridge jobs that actually need 25 yards
 
@@ -17,7 +17,7 @@ Northridge skews toward higher-value, owner-occupied homes — the kind of housi
 - **Large roofing tear-offs.** Many of these roofs are now 25 to 30 years old and reaching the end of their first or second shingle life. Shingles are heavy, so weight and volume both come into play here — talk to us about square footage so we get the size right.
 - **Commercial cleanouts.** Clearing out an office, retail space, or estate generates mixed bulk that fills a 25-yard quickly.
 
-If your job is smaller — a single-room refresh, a garage purge, a small bath remodel — we will happily steer you toward a smaller, cheaper container instead. We would rather get you the right box than oversell you the big one.
+If your job is smaller — a single-room refresh, a garage purge, a small bath remodel — we will happily steer you toward a smaller container instead. We would rather get you the right box than oversell you the big one.
 
 ## Permits and placement in Northridge
 

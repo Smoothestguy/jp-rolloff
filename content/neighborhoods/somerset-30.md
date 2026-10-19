@@ -1,4 +1,4 @@
-When a job in Somerset gets big enough that a smaller bin would just mean a second haul, the 30-yard roll-off is the box you want on site. It is one of the largest containers we run, the one folks around here call the "commercial and demo" size, and it is built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Somerset — the original Levitt section on the east side of Bowie — is an easy run via Route 197 or the BW Parkway. We dispatch every morning, and most addresses here are scheduled for next-day delivery when you order by 12 PM — an early call may still make a same-day run.
+When a job in Somerset gets big enough for one of the largest containers we run, the 30-yard roll-off is the box you want on site. It is one of the largest containers we run, the one folks around here call the "commercial and demo" size, and it is built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Somerset — the original Levitt section on the east side of Bowie — is an easy run via Route 197 or the BW Parkway. We dispatch every morning, and most addresses here are scheduled for next-day delivery when you order by 12 PM — an early call may still make a same-day run.
 
 ## What the 30-yard holds
 
@@ -14,12 +14,12 @@ That history shapes the work. Most dumpster jobs in Somerset are renovation and 
 
 ## Which Somerset jobs suit this size
 
-- **Full demolition.** Taking a tired 1960s Cape Cod or rancher down to the studs, pulling out a dated addition, or clearing a detached garage on one of these original Levitt lots generates more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers.
+- **Full demolition.** Taking a tired 1960s Cape Cod or rancher down to the studs, pulling out a dated addition, or clearing a detached garage on one of these original Levitt lots generates more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** A tenant build-out or store turnover near Somerset produces a continuous stream of fixtures, ceiling grid, flooring, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** A whole-house cleanout of a long-held Somerset home — decades of belongings, old appliances, and accumulated debris from a 65-year-old property — piles up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once, with old carpet, mattresses, appliances, and tenant debris, is exactly the volume the 30-yard is built for.
 
-For a single-room remodel or a routine garage clear-out in Somerset, a smaller container is almost always the better fit. The 30-yard earns its keep when capacity — not budget — is the thing that would otherwise cost you a second trip.
+For a single-room remodel or a routine garage clear-out in Somerset, a smaller container is almost always the better fit. The 30-yard earns its keep when the job calls for that much capacity.
 
 ## Placement and permits in Somerset
 
@@ -31,6 +31,6 @@ One small bonus for our driver: Belair's streets are arranged in alliterative se
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center. You can describe your demo, your site, or your cleanout and get a straight answer on whether the 30-yard is the right size for your Somerset job, what it will cost, and exactly how we will fit it onto an original Levitt driveway with a single-width approach.
+Because we are family-owned, the people who answer the phone are the family that runs it. You can describe your demo, your site, or your cleanout and get a straight answer on whether the 30-yard is the right size for your Somerset job, what it will cost, and exactly how we will fit it onto an original Levitt driveway with a single-width approach.
 
-If you have a big job in Somerset and a smaller bin would just mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched, and have it on your site in Somerset — most addresses here are scheduled for next-day delivery when you order by 12 PM.
+If you have a big job in Somerset, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched, and have it on your site in Somerset — most addresses here are scheduled for next-day delivery when you order by 12 PM.

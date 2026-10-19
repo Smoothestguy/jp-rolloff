@@ -12,10 +12,10 @@ El de 20 yardas es lo que llamamos el tamaño de "limpieza de casa completa", y 
 
 - **Limpiezas de casa completa.** Décadas de pertenencias acumuladas en una casa Levitt — sótano, cochera, ático, clósets — caben cómodamente en 20 yardas. Esta es la razón más común por la que los propietarios de Meadowbrook nos llaman.
 - **Remodelaciones de varias habitaciones.** Actualizar una cocina más un baño, o re-terminar varias habitaciones a la vez en uno de los diseños Levitt originales, genera más escombros de los que puede recibir un contenedor más pequeño pero rara vez más que un 20 yardas.
-- **Limpiezas de patrimonio.** Cuando una casa familiar en Meadowbrook cambia de manos, el de 20 yardas es el caballo de batalla para despejarla con respeto y en una sola pasada. La familia que opera JP Roll-Off contesta nuestro teléfono, así que trabajas con personas, no con un centro de llamadas, durante lo que suele ser una semana difícil.
+- **Limpiezas de patrimonio.** Cuando una casa familiar en Meadowbrook cambia de manos, el de 20 yardas es el caballo de batalla para despejarla con respeto y en una sola pasada. La familia que opera JP Roll-Off contesta nuestro teléfono, así que trabajas con personas durante lo que suele ser una semana difícil.
 - **Techos de tamaño mediano.** Volver a techar una casa ranch Levitt de un piso o una Cape Cod típicamente cae justo en el terreno del 20 yardas; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.
 
-Para una limpieza rápida de una sola habitación o un baño pequeño, un contenedor más pequeño es suficiente. Para una demolición estructural completa o un trabajo pesado de concreto y tierra, querrías subir de tamaño. Pero para el amplio punto medio — los proyectos que la mayoría de los propietarios de Meadowbrook realmente emprenden — el de 20 yardas es el que lo maneja sin un segundo viaje.
+Para una limpieza rápida de una sola habitación o un baño pequeño, un contenedor más pequeño es suficiente. Para una demolición estructural completa o un trabajo pesado de concreto y tierra, querrías subir de tamaño. Pero para el amplio punto medio — los proyectos que la mayoría de los propietarios de Meadowbrook realmente emprenden — el de 20 yardas es el que lo maneja.
 
 ## La colocación en el parqueo te mantiene libre de la regla de permisos de Bowie
 
@@ -33,7 +33,7 @@ Esa familiaridad es parte de por qué damos vuelta a las entregas rápido aquí.
 
 ## Precios claros
 
-Un 20 yardas en Meadowbrook para escombros de construcción **incluye entrega y un periodo de renta de 14 días — el precio depende del material, así que llama para una cotización** (otros materiales se cotizan por separado). La recogida es a solicitud, así que solo llama para programarla cuando termines. Los días adicionales están disponibles por un cargo diario, y los materiales densos o pesados como concreto, tierra, ladrillo y tejas se cotizan por separado porque el peso importa. Los agregados como concreto y tierra solo se aceptan en los contenedores de 10, 15 y 20 yardas. Si no estás seguro de si tu proyecto cabe en el de 20 yardas o de si un tamaño diferente te ahorraría dinero, solo pregunta. Preferimos guiarte al contenedor correcto que venderte de más.
+Un 20 yardas en Meadowbrook para escombros de construcción **incluye entrega y un periodo de renta de 14 días — el precio depende del material, así que llama para una cotización** (otros materiales se cotizan por separado). La recogida es a solicitud, así que solo llama para programarla cuando termines. Los días adicionales están disponibles por un cargo diario, y los materiales densos o pesados como concreto, tierra, ladrillo y tejas se cotizan por separado porque el peso importa. Los agregados como concreto y tierra solo se aceptan en los contenedores de 10, 15 y 20 yardas. Si no estás seguro de si tu proyecto cabe en el de 20 yardas o de si un tamaño diferente le quedaría mejor, solo pregunta. Preferimos guiarte al contenedor correcto que venderte de más.
 
 ## Habla con la familia dueña de los camiones
 

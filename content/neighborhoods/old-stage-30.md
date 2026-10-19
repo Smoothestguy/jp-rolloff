@@ -1,4 +1,4 @@
-When an Old Stage project is big enough that a smaller bin would only buy you a second haul, the 30-yard roll-off is the box you want staged and ready. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — built for full tear-outs, commercial site debris, bulk waste hauls, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Old Stage — the suburban subdivision that branches off Old Stage Road at the west end of Bowie — is an easy run via Route 197 or the BW Parkway. That puts it comfortably inside our regular morning run, and most drops here are scheduled for next-day delivery when you order by 12 PM.
+When an Old Stage project is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want staged and ready. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — built for full tear-outs, commercial site debris, bulk waste hauls, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Old Stage — the suburban subdivision that branches off Old Stage Road at the west end of Bowie — is an easy run via Route 197 or the BW Parkway. That puts it comfortably inside our regular morning run, and most drops here are scheduled for next-day delivery when you order by 12 PM.
 
 ## What the 30-yard holds
 
@@ -12,12 +12,12 @@ Old Stage is not one of Bowie's 1960s Levitt tracts. It is a newer, larger-home 
 
 That housing profile is exactly why projects here tend to reach one of the largest sizes we run. A split-level or Colonial that has been lived in for two to four decades is now hitting the point where renovations stop being cosmetic and start being structural — and that is where the 30-yard earns its keep:
 
-- **Full demolition.** Gutting a 1980s or 1990s split-level down to the studs throws off far more debris than most owners expect — drywall, dated cabinetry, flooring, trim, and built-ins come out in a steady stream. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** Gutting a 1980s or 1990s split-level down to the studs throws off far more debris than most owners expect — drywall, dated cabinetry, flooring, trim, and built-ins come out in a steady stream. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** Contractor tear-outs, additions, and whole-house remodels on these larger Colonials throw off a continuous run of fixtures, flooring, ceiling material, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** On a home held by one family since it was built, estate and downsizing cleanouts pile up fast — furniture, appliances, garage contents, and a finished basement all at once. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** When several units or properties turn over together — old appliances, carpet, mattresses, and accumulated debris in one push — the 30-yard is built for precisely that volume.
 
-For a single-room remodel, a bathroom refresh, or a routine garage cleanout in Old Stage, a smaller container is almost always the better fit. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For a single-room remodel, a bathroom refresh, or a routine garage cleanout in Old Stage, a smaller container is almost always the better fit. The 30-yard shines when the job calls for that much capacity.
 
 ## Placement is the easy part in Old Stage — with one phone call
 
@@ -35,6 +35,6 @@ One housekeeping item worth mentioning. Public listings and the Olde Stage HOA's
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Old Stage project — a full split-level gut, a contractor remodel on an aging Colonial, a bulk estate haul, or a multi-property turnover — and get a straight answer on whether the 30-yard is the right size, what it will cost for your specific material, and exactly how we will stage it on your driveway without crowding the street.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Old Stage project — a full split-level gut, a contractor remodel on an aging Colonial, a bulk estate haul, or a multi-property turnover — and get a straight answer on whether the 30-yard is the right size, what it will cost for your specific material, and exactly how we will stage it on your driveway without crowding the street.
 
-If you have a big job in Old Stage and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will help you confirm placement, get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Old Stage, call JP Roll-Off Service at **(301) 252-3586**. We will help you confirm placement, get a 30-yard scheduled and dispatched in the morning.

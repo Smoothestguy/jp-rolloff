@@ -1,6 +1,6 @@
-Cuando un trabajo en Landover es demasiado grande para que un segundo transporte tenga sentido, el contenedor roll-off de 30 yardas es el que quieres. Es uno de los contenedores más grandes que manejamos, y se conoce como el tamaño comercial y de demolición — el que buscas cuando un de 20 yardas solo significaría pedir otro. Landover ve más de ese tipo de trabajo que un suburbio tranquilo de recámaras, porque esta es una comunidad construida alrededor de sitios grandes: la columna comercial de la Route 202, los almacenes del Ardwick Industrial Park a lo largo de la Route 50, el corredor de FedExField/Northwest Stadium cerca de Brightseat Road, y filas de subdivisiones de los años 50 a 70 que han alcanzado la edad de las remodelaciones totales. El de 30 yardas está dimensionado exactamente para esos trabajos.
+Cuando un trabajo en Landover es lo bastante grande como para uno de los contenedores más grandes que manejamos, el contenedor roll-off de 30 yardas es el que quieres. Es uno de los contenedores más grandes que manejamos, y se conoce como el tamaño comercial y de demolición — el que buscas cuando un de 20 yardas solo significaría pedir otro. Landover ve más de ese tipo de trabajo que un suburbio tranquilo de recámaras, porque esta es una comunidad construida alrededor de sitios grandes: la columna comercial de la Route 202, los almacenes del Ardwick Industrial Park a lo largo de la Route 50, el corredor de FedExField/Northwest Stadium cerca de Brightseat Road, y filas de subdivisiones de los años 50 a 70 que han alcanzado la edad de las remodelaciones totales. El de 30 yardas está dimensionado exactamente para esos trabajos.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off — las personas que manejan los camiones — no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de transporte. Cuando llamas, hablas con la familia que opera JP Roll-Off — las personas que manejan los camiones.
 
 ## Qué cabe en un contenedor de 30 yardas
 
@@ -10,7 +10,7 @@ Esos dos pies extra de altura de pared sobre el de 20 yardas, repartidos a lo la
 
 ## Qué trabajos de Landover van con el de 30 yardas
 
-El de 30 yardas se gana su lugar cuando el volumen es genuinamente grande y un segundo transporte costaría más en tiempo y dinero que un solo contenedor más grande. Los trabajos para los que más lo dejamos por Landover:
+El de 30 yardas se gana su lugar cuando el volumen es genuinamente grande. Los trabajos para los que más lo dejamos por Landover:
 
 - **Demolición completa.** Tumbar una estructura hasta la losa — un garaje independiente, una construcción anexa, una casa demolida en una de las subdivisiones de mediados de siglo como Kentland, Palmer Park o Dodge Park — produce escombros por camionadas. La capacidad de aproximadamente catorce cargas del de 30 yardas está dimensionada para ese trabajo, donde los contenedores más pequeños se llenan antes de que hayas hecho mella.
 - **Obra comercial en sitio.** El corredor de la Route 202 / Ardwick-Ardmore lleva el Ardwick Industrial Park, una corrida densa de espacio de almacenes, distribución y manufactura a ambos lados de la Route 50. Las limpiezas de almacenes, las construcciones para inquilinos y los escombros de demolición surgen rápido y en grandes cantidades — territorio clásico del de 30 yardas.

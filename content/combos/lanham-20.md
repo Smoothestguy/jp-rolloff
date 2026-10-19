@@ -1,4 +1,4 @@
-When a job means clearing out a whole house in Lanham, the 20-yard roll-off is almost always the right call. It's one of our most versatile sizes, and it's the one they rarely regret. At 22 feet long, 8 feet wide, and 4 feet tall, it swallows roughly nine pickup-truck loads of debris. For most Lanham households, that's enough room to empty a house, gut a couple of rooms, or settle an estate without paying for capacity you'll never fill. We're JP Roll-Off Service, a family-owned hauler, and the 20-yard is the workhorse of our fleet.
+When a job means clearing out a whole house in Lanham, the 20-yard roll-off is almost always the right call. It's one of our most versatile sizes, and it's the one they rarely regret. At 22 feet long, 8 feet wide, and 4 feet tall, it swallows roughly nine pickup-truck loads of debris. For most Lanham households, that's enough room to empty a house, gut a couple of rooms, or settle an estate. We're JP Roll-Off Service, a family-owned hauler, and the 20-yard is the workhorse of our fleet.
 
 ## What fits in a 20-yard dumpster
 
@@ -8,7 +8,7 @@ A few realistic ways Lanham customers use the space:
 
 - **Whole-house cleanout** — furniture, appliances, closets, and the garage, all in one container.
 - **Multi-room remodel** — kitchen and bath demo, flooring, drywall, and cabinetry from a larger project.
-- **Estate cleanout** — clearing a family home after a move or a loss, where volume is unpredictable and a roomy box keeps you from stopping mid-job.
+- **Estate cleanout** — clearing a family home after a move or a loss, where volume is unpredictable and a roomy box helps.
 - **Mid-size roofing** — a moderate tear-off where shingle weight is the limiting factor.
 
 Two notes on weight. Shingles, plaster, wet debris, and dirt are heavy, and a box can get heavy well before it looks full. If your job is mostly dense material, give us a call and we'll talk through whether the 20-yard or a different setup makes more sense before anything gets delivered. We'd rather size it right the first time than surprise you on the back end.
@@ -37,4 +37,4 @@ A 20-yard rental in Lanham is priced per material rather than one flat rate, so 
 
 ## Let's get your container scheduled
 
-Because we're family-owned, the person who picks up the phone is part of the family that runs JP Roll-Off, not a call center reading from a script. That means you can ask real questions about your Lanham address, your driveway, or whether the 20-yard is genuinely the right size for what you're clearing, and get a straight answer. If a whole-house cleanout, a multi-room remodel, an estate clear-out, or a mid-size roofing job is on your plate, give JP Roll-Off Service a call at **(301) 252-3586**. We'll get the right box in the right spot and keep your project moving.
+Because we're family-owned, the person who picks up the phone is part of the family that runs JP Roll-Off. That means you can ask real questions about your Lanham address, your driveway, or whether the 20-yard is genuinely the right size for what you're clearing, and get a straight answer. If a whole-house cleanout, a multi-room remodel, an estate clear-out, or a mid-size roofing job is on your plate, give JP Roll-Off Service a call at **(301) 252-3586**. We'll get the right box in the right spot and keep your project moving.

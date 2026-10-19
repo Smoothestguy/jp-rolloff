@@ -1,12 +1,12 @@
 If you are taking one room of a Heather Hills home down to the studs, the 15-yard roll-off is almost always the right tool. It is the in-between size — bigger than a 10 but still driveway-friendly for most houses — and that profile fits this corner of Bowie unusually well. Heather Hills dates from 1965, and it is the one section of Belair at Bowie that sits south of U.S. Route 50, the John Hanson Highway. That puts these homes at right around 60 years old today, squarely in the renovation cycle where kitchens, baths, roofs, and basements come apart one room and one system at a time. The 15-yard is built for exactly that rhythm.
 
-We are JP Roll-Off Service, a family-owned hauler, and Heather Hills is an easy run by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, and not a national booking site.
+We are JP Roll-Off Service, a family-owned hauler, and Heather Hills is an easy run by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 15-yard dumpster
 
 The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall, and it holds roughly seven pickup-truck loads of debris. Pricing is per material: a 15-yard is **priced by what is going in, so call for a quote** (aggregates are available only in the 10-, 15-, and 20-yard sizes). The rental includes delivery, pickup, and a 14-day rental. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters. Pickup is on request, so just call to schedule the haul.
 
-The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters when you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to finish a real single-room job start to end. That is why the 15 is best known as the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 would leave you paying for air.
+The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters when you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to finish a real single-room job start to end. That is why the 15 is best known as the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 is more than the job needs.
 
 ## Which Heather Hills jobs suit the 15-yard
 

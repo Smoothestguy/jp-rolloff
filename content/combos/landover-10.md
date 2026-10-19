@@ -1,4 +1,4 @@
-If you have a single garage to clear out, a bathroom to gut, or a yard full of brush and downed limbs in Landover, the 10-yard roll-off is almost always the right call. It is the smallest container we run, and that is exactly its strength: a tight 12 ft by 8 ft by 4 ft footprint that drops into one standard car spot, handles a one-room project, and never leaves you paying for air. JP Roll-Off Service is a family-owned hauler, and when you call us at (301) 252-3586 you reach the family that runs JP Roll-Off, not a call center.
+If you have a single garage to clear out, a bathroom to gut, or a yard full of brush and downed limbs in Landover, the 10-yard roll-off is almost always the right call. It is the smallest container we run, and that is exactly its strength: a tight 12 ft by 8 ft by 4 ft footprint that drops into one standard car spot, and handles a one-room project. JP Roll-Off Service is a family-owned hauler, and when you call us at (301) 252-3586 you reach the family that runs JP Roll-Off.
 
 ## What fits in a 10-yard dumpster
 
@@ -27,8 +27,8 @@ Here is the part Landover folks get tripped up on, and it is worth getting right
 
 For most of the community, including the FedExField corridor near Northwest Stadium, the homes off Route 202 (Landover Road), and the subdivisions toward the Glenarden border, private-property placement keeps things simple. The Route 202 and Ardwick-Ardmore industrial strip tends to generate bigger jobs that outgrow a 10-yard, but for a tradesperson doing a single bathroom or a homeowner clearing a garage in that part of town, this is the box.
 
-As for getting there: Landover is an easy run right off the Capital Beltway. That closeness is part of why we can be flexible on drop-off and pickup timing and why you are dealing with a local family operation instead of a regional dispatcher who has never driven Landover Road.
+As for getting there: Landover is an easy run right off the Capital Beltway. That closeness is part of why we can be flexible on drop-off and pickup timing.
 
 ## Ready when you are
 
-A 10-yard is the no-overpaying choice for a Landover garage cleanout, bathroom remodel, yard cleanup, or single-room estate downsize. Tell us whether your address sits in unincorporated county territory or inside Landover Hills, and we will help you decide between driveway and street placement and get a clean container dropped where you need it. Call the family directly at (301) 252-3586 — we answer the phone, we know the neighborhoods, and we will make sure you get the right size the first time.
+A 10-yard is the right-sized choice for a Landover garage cleanout, bathroom remodel, yard cleanup, or single-room estate downsize. Tell us whether your address sits in unincorporated county territory or inside Landover Hills, and we will help you decide between driveway and street placement and get a clean container dropped where you need it. Call the family directly at (301) 252-3586 — we answer the phone, we know the neighborhoods, and we will make sure you get the right size the first time.

@@ -1,4 +1,4 @@
-Old Stage isn't one of Bowie's old Levitt tracts — it's a smaller, newer enclave that branches off Old Stage Road at the west end of the city, built out mostly from the 1980s through the 2000s. The homes here are split-levels and Colonial Revivals, larger than the 1960s midcentury houses that fill the rest of Bowie, and almost all of them sit on generous lots with attached garages. We're JP Roll-Off Service, a family-owned hauler, and the 10-yard dumpster is the can we drop when the project is focused on one room, one bathroom, or one corner of the yard. It's the smallest container we run, and on an Old Stage driveway there's almost always room to set it without ever touching the street. When you call, you get the family that runs JP Roll-Off — not a call center.
+Old Stage isn't one of Bowie's old Levitt tracts — it's a smaller, newer enclave that branches off Old Stage Road at the west end of the city, built out mostly from the 1980s through the 2000s. The homes here are split-levels and Colonial Revivals, larger than the 1960s midcentury houses that fill the rest of Bowie, and almost all of them sit on generous lots with attached garages. We're JP Roll-Off Service, a family-owned hauler, and the 10-yard dumpster is the can we drop when the project is focused on one room, one bathroom, or one corner of the yard. It's the smallest container we run, and on an Old Stage driveway there's almost always room to set it without ever touching the street. When you call, you get the family that runs JP Roll-Off.
 
 ## Why the 10-yard fits Old Stage homes
 
@@ -8,14 +8,14 @@ That's exactly the setting the 10-yard is built for. Its footprint is just 12 fe
 
 ## The right jobs for a 10-yard here
 
-We call the 10-yard the "garage cleanout" size because it's the smallest footprint we run — you handle a one-area job without paying for cubic yards you'll never fill. On Old Stage's mature 1980s-2000s homes, the projects that fit it cleanly tend to be these:
+We call the 10-yard the "garage cleanout" size because it's the smallest footprint we run — you handle a one-area job. On Old Stage's mature 1980s-2000s homes, the projects that fit it cleanly tend to be these:
 
 - **Garage cleanout.** Nearly every home here has an attached garage, and after twenty or thirty years they fill up. One 10-yard empties a garage neatly and tucks into a single driveway spot while you work.
 - **Bathroom remodel.** Updating one of these original 1980s or '90s baths — tile, vanity, tub, subfloor — throws off heavy debris but not high volume. That's where the low 4-foot walls earn their keep — just mention the heavy material when you call, since it is quoted separately.
 - **Yard waste and trees.** On the larger Old Stage lots, mature trees, overgrown beds and brush add up fast when you're reclaiming a side or back yard. A 10-yard handles a focused cleanup.
 - **Estate downsize.** When a long-held Old Stage home changes hands or a family clears it room by room, the 10-yard moves the job along at a respectful pace without dominating the driveway.
 
-A quick honest note specific to this neighborhood. Because Old Stage homes are larger and now reaching the age where owners modernize them, plenty of folks here are actually planning bigger projects — a full kitchen gut, a finished basement, a roof, or a whole-house refresh. Those throw off far more drywall, cabinetry and shingle debris than a 10-yard holds, and you'll fill it fast. If that's your project, tell us on the phone and we'll point you to a larger size. The 10-yard is the no-waste choice when the work genuinely stays in one room or one corner of the lot.
+A quick honest note specific to this neighborhood. Because Old Stage homes are larger and now reaching the age where owners modernize them, plenty of folks here are actually planning bigger projects — a full kitchen gut, a finished basement, a roof, or a whole-house refresh. Those throw off far more drywall, cabinetry and shingle debris than a 10-yard holds, and you'll fill it fast. If that's your project, tell us on the phone and we'll point you to a larger size. The 10-yard is the right-sized choice when the work genuinely stays in one room or one corner of the lot.
 
 ## Staging it on your property — the HOA approval that matters here
 
@@ -31,6 +31,6 @@ One detail worth knowing: public listings consistently place Old Stage and Old S
 
 ## Get a 10-yard on your Old Stage driveway
 
-Whether it's an attached garage that's been filling up for two decades, an original 1990s bathroom finally getting its remodel, a wooded back lot you're clearing, or an estate cleanout that needs to move at a respectful pace, the 10-yard dumpster is the no-waste choice for a one-area job in Old Stage. Pricing is per material, so call for a quote — and that quote includes delivery and a 14-day rental. Extra days are available for a daily charge, dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, and pickup is on request — just call to schedule it.
+Whether it's an attached garage that's been filling up for two decades, an original 1990s bathroom finally getting its remodel, a wooded back lot you're clearing, or an estate cleanout that needs to move at a respectful pace, the 10-yard dumpster is the right-sized choice for a one-area job in Old Stage. Pricing is per material, so call for a quote — and that quote includes delivery and a 14-day rental. Extra days are available for a daily charge, dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, and pickup is on request — just call to schedule it.
 
 Call the family at **(301) 252-3586** and we'll get you scheduled — most addresses for next-day delivery when you order by 12 PM. You'll talk to the family that runs JP Roll-Off, get honest answers about sizing and HOA placement, and have your dumpster staged right there on your own Old Stage driveway.

@@ -8,13 +8,13 @@ The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall and holds about seven 
 
 We call this the "single-room reno" size, and that name is the key to using it well out here. Jericho Park's big lots and older midcentury-plus-custom homes tend to drive heavier whole-house renovations, additions, and land cleanouts — the kind of work that often calls for a 25- or 30-yard box. The 15 is the opposite end of that range: the in-between container, bigger than a 10-yard quick cleanup but still short and low enough to stay driveway-friendly. It is the size you reach for when the project is one defined piece of the house rather than the whole property at once.
 
-That distinction matters more here than in Bowie's tighter subdivisions. On a Jericho Park lot you almost always *could* fit a larger box — but if you are only redoing the kitchen or tearing off one roof, paying for a 30-yard means paying for air. The 15 keeps the cost matched to the work. Tackling a full gut, an addition, or a multi-acre lot cleanout? Step up. Knocking out one room or one system? The 15 is the one we drop most often for that.
+That distinction matters more here than in Bowie's tighter subdivisions. On a Jericho Park lot you almost always *could* fit a larger box — but if you are only redoing the kitchen or tearing off one roof, a 30-yard is more container than the job needs. The 15 keeps the container matched to the work. Tackling a full gut, an addition, or a multi-acre lot cleanout? Step up. Knocking out one room or one system? The 15 is the one we drop most often for that.
 
 ## Which Jericho Park projects suit the 15-yard
 
 Because the housing stock here skews midcentury single-family — homes now well into renovation territory — the work that comes up tends to be modernization of one part of an aging house at a time. A 15-yard is sized right for exactly those contained projects:
 
-- **Kitchen remodel.** Pulling original cabinets, counters, flooring, and a wall of dated drywall out of a midcentury Jericho Park kitchen fills a 15-yard about right, without paying for space you will not use on a single-room job.
+- **Kitchen remodel.** Pulling original cabinets, counters, flooring, and a wall of dated drywall out of a midcentury Jericho Park kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over a typical detached roof sits comfortably in this size. On larger custom homes with bigger roof spans, call us first — we will tell you honestly whether the weight points you to a 20.
 - **Two-bath gut.** Tile, vanities, tubs, and subfloor from a pair of bathrooms in one of these older homes is a classic 15-yard load.
 - **Basement cleanout.** Clearing decades of accumulation, old paneling, and carpet from a lower level lands neatly in a 15 — a common need as long-held Jericho Park homes change hands or get refreshed.

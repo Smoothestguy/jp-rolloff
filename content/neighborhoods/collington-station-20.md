@@ -1,6 +1,6 @@
 Collington Station is a planned community of about 528 single-family homes at the south end of Bowie, tucked against the tree line that separates it from the Oak Creek Golf Club. The development dates to roughly 1990, which means the bulk of these homes are now 30 to 35 years old — squarely in the window where roofs, kitchens, baths, and basements all start coming due at the same time. That is exactly why the 20-yard roll-off is the size most projects here end up needing. It is big enough to swallow a real renovation or a full cleanout, but it still tucks neatly onto the paved, attached-garage driveways that nearly every home in this neighborhood has.
 
-We are JP Roll-Off Service, a family-owned hauler, and Collington Station is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, not a dispatcher reading off a script.
+We are JP Roll-Off Service, a family-owned hauler, and Collington Station is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,12 +14,12 @@ Collington Station is an unusually uniform neighborhood. It went up as a single 
 
 That full-basement, three-level layout is the other reason the 20-yard fits so well. A finished or cleared-out basement on one of these colonials produces real volume — old carpet, paneling, drywall, framing, and decades of stored belongings — and the 20-yard is sized to take that down to the slab in one container. Here are the jobs that come up most often:
 
-- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing one of these colonials top to bottom — or readying it for sale after years of accumulation — fills a 20-yard about right without paying for space you will not use. Furniture, boxes, old carpet, and household debris all go in one drop.
+- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing one of these colonials top to bottom — or readying it for sale after years of accumulation — fills a 20-yard about right. Furniture, boxes, old carpet, and household debris all go in one drop.
 - **Multi-room remodels.** Modernizing a 30-year-old colonial usually means hitting the kitchen and a bath or two in one push. The drywall, tile, cabinetry, and trim debris from a multi-room gut is exactly the volume a 20 was built to hold.
 - **Estate cleanouts.** Many Collington Station homes have had the same owners since the neighborhood was new. When one of those longtime homes changes hands, the 20-yard handles a full clear-out in a single container.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these three-level colonials fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.
 
-If your project is smaller — a single bathroom, a closet purge, a few rooms of flooring — a 15-yard may serve you better and save you a little. If you are combining a gut renovation with a full basement clear-out and a roof all at once, we will talk through whether a 30 makes more sense. Tell us the address and the scope and we will steer you straight. We would rather size it right than oversell you.
+If your project is smaller — a single bathroom, a closet purge, a few rooms of flooring — a 15-yard may serve you better. If you are combining a gut renovation with a full basement clear-out and a roof all at once, we will talk through whether a 30 makes more sense. Tell us the address and the scope and we will steer you straight. We would rather size it right than oversell you.
 
 ## Placement, permits, and the HOA
 

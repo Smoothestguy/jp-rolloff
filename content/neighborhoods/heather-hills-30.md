@@ -1,4 +1,4 @@
-When a job in Heather Hills is big enough that a smaller bin would just mean a second haul, the 30-yard roll-off is the box you want sitting in the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Heather Hills — the 1965 "H section" of Belair at Bowie, tucked south of US Route 50 next to New Town Park — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, so most addresses are scheduled for next-day delivery when you order by 12 PM and an early call may still make a same-day drop.
+When a job in Heather Hills is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want sitting in the driveway. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Heather Hills — the 1965 "H section" of Belair at Bowie, tucked south of US Route 50 next to New Town Park — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, so most addresses are scheduled for next-day delivery when you order by 12 PM and an early call may still make a same-day drop.
 
 ## What the 30-yard holds
 
@@ -10,12 +10,12 @@ One honest word on weight. The 30-yard's volume fills up fastest with bulky, lig
 
 Heather Hills dates from 1965 and was among the later sections completed when Levitt and Sons built out Belair at Bowie — the firm's fourth and final mega-community, opened for home sales in October 1960 and totaling roughly 7,500 houses. Like the rest of the Levitt portions of Belair, Heather Hills is single-family detached homes on roughly quarter-acre lots along tree-lined streets, built from the original model lineup: the Cape Cod, the Rancher, the Colonial, the Country Clubber, and the Manor House. Those homes are now around 60 years old, and that age is what drives the work the 30-yard was made for:
 
-- **Full demolition.** Gutting a 1965 Levitt home down to the studs — pulling the original kitchen, taking out interior walls, clearing a finished basement, or removing a roof's worth of tear-off — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** Gutting a 1965 Levitt home down to the studs — pulling the original kitchen, taking out interior walls, clearing a finished basement, or removing a roof's worth of tear-off — produces far more debris than most owners expect. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** Contractor tear-outs and tenant turnovers throw off a continuous stream of fixtures, flooring, ceiling material, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** Whole-house clear-outs, estate and downsizing cleanouts, and decades of accumulated material in a long-held family home pile up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once — old appliances, carpet, mattresses, and tenant debris together — is exactly the volume the 30-yard was built to handle.
 
-For a single-room remodel or a routine garage cleanout in Heather Hills, a smaller container is almost always the better fit. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+For a single-room remodel or a routine garage cleanout in Heather Hills, a smaller container is almost always the better fit. The 30-yard shines when the job calls for that much capacity.
 
 ## Getting a big box into a section across the bridge
 
@@ -31,6 +31,6 @@ Placement also decides whether a permit even enters the picture. The City of Bow
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Heather Hills project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, how the 14-day rental works, and exactly how we will route the truck across into the section and set the box on your driveway off one of the H streets.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Heather Hills project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material, how the 14-day rental works, and exactly how we will route the truck across into the section and set the box on your driveway off one of the H streets.
 
-If you have a big job in Heather Hills and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Heather Hills, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.

@@ -14,7 +14,7 @@ So the 15 fits on two counts: it swallows a contained, single project in a Willo
 
 Because the whole subdivision went up in the same late-1970s-to-early-1980s window, the housing stock is hitting its big-ticket replacement years all at once. Original roofs, original kitchens, original baths, and original decks across a uniform-age neighborhood tend to come due on a similar timeline — neighbors often find themselves tackling the same project a season or two apart. That is exactly what a 15-yard is built for: the larger renovation debris from one part of the house at a time.
 
-- **Kitchen remodel.** Tearing out the original cabinets, counters, and flooring from one of these 1970s-80s kitchens — drywall included — fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original cabinets, counters, and flooring from one of these 1970s-80s kitchens — drywall included — fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over one of these midsize rooflines sits comfortably in this size. On 40-plus-year-old homes, the first or second roof replacement is one of the most common reasons we roll out here.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of original bathrooms is a classic 15-yard job on a home in its first serious refresh.
 - **Basement cleanout.** Clearing decades of accumulated storage — old carpet, framing, paneling, and the contents that pile up over 40 years of ownership — lands neatly in a 15.

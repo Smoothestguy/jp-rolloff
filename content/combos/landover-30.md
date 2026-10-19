@@ -1,6 +1,6 @@
-When a Landover job is too big for a second haul to make sense, the 30-yard roll-off is the container you want. It is one of the largest bins we run, and it is best known as the commercial and demo size — the one you reach for when a 20-yard would only mean ordering another one. Landover sees more of that kind of work than a quiet bedroom suburb would, because this is a community built around big sites: the Route 202 commercial spine, the Ardwick Industrial Park warehouses along Route 50, the FedExField/Northwest Stadium corridor near Brightseat Road, and rows of 1950s-to-1970s subdivisions that have reached the age of full gut-outs. The 30-yard is sized for exactly those jobs.
+When a Landover job is big enough for one of the largest containers we run, the 30-yard roll-off is the container you want. It is one of the largest bins we run, and it is best known as the commercial and demo size — the one you reach for when a 20-yard would only mean ordering another one. Landover sees more of that kind of work than a quiet bedroom suburb would, because this is a community built around big sites: the Route 202 commercial spine, the Ardwick Industrial Park warehouses along Route 50, the FedExField/Northwest Stadium corridor near Brightseat Road, and rows of 1950s-to-1970s subdivisions that have reached the age of full gut-outs. The 30-yard is sized for exactly those jobs.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off — the people who run the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off — the people who run the trucks.
 
 ## What fits in a 30-yard dumpster
 
@@ -10,12 +10,12 @@ Those extra two feet of wall height over the 20-yard, carried across 22 feet of 
 
 ## Which Landover jobs suit the 30-yard
 
-The 30-yard earns its keep when the volume is genuinely large and a second haul would cost more in time and money than one bigger container. The jobs we drop it for most around Landover:
+The 30-yard earns its keep when the volume is genuinely large. The jobs we drop it for most around Landover:
 
 - **Full demolition.** Taking a structure down to the slab — a detached garage, an outbuilding, a gutted house in one of the mid-century subdivisions like Kentland, Palmer Park, or Dodge Park — produces debris by the truckload. The 30-yard's roughly fourteen-load capacity is sized for that work, where smaller bins fill before you have made a dent.
 - **Commercial site work.** The Route 202 / Ardwick-Ardmore corridor carries the Ardwick Industrial Park, a dense run of warehouse, distribution, and manufacturing space along both sides of Route 50. Warehouse cleanouts, tenant build-outs, and demolition debris come up fast and in bulk — classic 30-yard territory.
 - **Bulk waste hauls.** When the job is clearing a large volume of mixed debris in one shot — a property clear-off near the FedExField corridor, a large-scale junk removal — the 30-yard takes it in a single container instead of a string of smaller pickups.
-- **Multi-family cleanouts.** Landover's 20785 area carries a high share of rental and investor-owned homes, which means frequent turnover and rehab work. Clearing several units at once, or a full multi-family turnover, generates far more than a single-family job, and the 30-yard handles it without swapping bins back and forth.
+- **Multi-family cleanouts.** Landover's 20785 area carries a high share of rental and investor-owned homes, which means frequent turnover and rehab work. Clearing several units at once, or a full multi-family turnover, generates far more than a single-family job, and the 30-yard handles it.
 
 Much of Landover's housing was built between roughly 1955 and 1975 — split-levels, brick ramblers, and modest two-story colonials now hitting the age of kitchen and bath gut-remodels, roof tear-offs, and whole-house cleanouts. Plenty of those jobs fit a smaller bin just fine. The 30-yard comes in when a project goes all the way: a full teardown, or a cleanout where everything goes at once. If your job is not quite big enough to fill this size, we will tell you straight rather than rent you more bin than you need.
 

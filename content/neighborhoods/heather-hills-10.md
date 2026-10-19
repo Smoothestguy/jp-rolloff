@@ -1,4 +1,4 @@
-Heather Hills is the odd one out among Bowie's Levitt sections, and that's exactly why a dumpster drop here takes a little local knowledge. Built in 1965, it's the only piece of Levitt's Belair at Bowie that sits south of U.S. Route 50 — physically cut off from the rest of the community, with no road connection across the highway and a pedestrian bridge for foot and bike traffic instead. We're JP Roll-Off Service, a family-owned hauler, and the 10-yard dumpster is the container we drop in Heather Hills for a focused, one-area project. It's the smallest can we run, and on these quarter-acre Levitt lots it's usually the right call when the work stays in a single room or one corner of the yard. When you phone us, you get the family that runs JP Roll-Off — not a call center.
+Heather Hills is the odd one out among Bowie's Levitt sections, and that's exactly why a dumpster drop here takes a little local knowledge. Built in 1965, it's the only piece of Levitt's Belair at Bowie that sits south of U.S. Route 50 — physically cut off from the rest of the community, with no road connection across the highway and a pedestrian bridge for foot and bike traffic instead. We're JP Roll-Off Service, a family-owned hauler, and the 10-yard dumpster is the container we drop in Heather Hills for a focused, one-area project. It's the smallest can we run, and on these quarter-acre Levitt lots it's usually the right call when the work stays in a single room or one corner of the yard. When you phone us, you get the family that runs JP Roll-Off.
 
 ## Why the 10-yard fits Heather Hills homes
 
@@ -8,14 +8,14 @@ At about 60 years old now, these houses are squarely in the renovation and clean
 
 ## The right jobs for a 10-yard here
 
-We call the 10-yard the "garage cleanout" size for good reason: it's the smallest footprint we offer, so you handle a one-room job without paying for cubic yards you'll never fill. On 60-year-old Heather Hills homes, the projects that fit it cleanly tend to be these:
+We call the 10-yard the "garage cleanout" size for good reason: it's the smallest footprint we offer, so you handle a one-room job. On 60-year-old Heather Hills homes, the projects that fit it cleanly tend to be these:
 
 - **Garage cleanout.** Decades of original-owner storage in a Levitt garage empties neatly into one 10-yard. It's the classic use, and the compact can tucks into a single driveway spot without crowding the rest of the drive.
 - **Bathroom remodel.** Tearing out one of these original 1960s baths — tile, vanity, tub, subfloor — makes heavy debris but not high volume. That's exactly where the low 4-foot walls earn their keep — just mention the heavy material when you call, since it is quoted separately.
 - **Yard waste and trees.** Heather Hills sits among mature, oak-shaded quarter-acre lots, with New Town Park along its western edge and Heather Hills Park nearby. Reclaiming an overgrown bed or taking down brush and limbs fills a 10-yard fast.
 - **Estate downsize.** Many of these homes are still held by original owners or their families. When it's time to clear out a long-held Levitt rambler room by room, the 10-yard moves the job along at a respectful pace without overwhelming a modest driveway.
 
-A quick honest note. If your project is a whole-house gut — a full interior demo, a finished basement, an addition, or a roof tear-off — a 10-yard will fill faster than you'd like. Those throw off far more drywall, plaster, cabinetry, and shingle debris than this size holds. Tell us on the phone what you're tackling and we'll point you to a larger container if that's the smarter buy. The 10-yard is the no-waste choice when the work stays in one room or one corner of the lot.
+A quick honest note. If your project is a whole-house gut — a full interior demo, a finished basement, an addition, or a roof tear-off — a 10-yard will fill faster than you'd like. Those throw off far more drywall, plaster, cabinetry, and shingle debris than this size holds. Tell us on the phone what you're tackling and we'll point you to a larger container if that's the better fit. The 10-yard is the right-sized choice when the work stays in one room or one corner of the lot.
 
 ## Getting the can in — and the Bowie permit rule
 
@@ -31,6 +31,6 @@ Give us the H-street address — that's the surest way to find you in a section 
 
 ## Get a 10-yard on your Heather Hills driveway
 
-Whether it's a garage that's been collecting since 1965, an original Levitt bathroom finally getting its remodel, a quarter-acre lot you're clearing of overgrown trees and brush, or an estate cleanout that needs to move at a respectful pace, the 10-yard dumpster is the no-waste choice for a one-area job in Heather Hills. Delivery, pickup, and a 14-day rental are all included; the 10-yard is priced by material, so call for a quote. Extra days are available for a daily charge, dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, and pickup is on request — just call to schedule.
+Whether it's a garage that's been collecting since 1965, an original Levitt bathroom finally getting its remodel, a quarter-acre lot you're clearing of overgrown trees and brush, or an estate cleanout that needs to move at a respectful pace, the 10-yard dumpster is the right-sized choice for a one-area job in Heather Hills. Delivery, pickup, and a 14-day rental are all included; the 10-yard is priced by material, so call for a quote. Extra days are available for a daily charge, dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters, and pickup is on request — just call to schedule.
 
 Call the family at **(301) 252-3586** and we'll get you scheduled — most jobs for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. You'll talk to the family that runs JP Roll-Off, get honest answers about sizing and placement, and have your dumpster staged right there on your own Heather Hills driveway.

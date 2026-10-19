@@ -1,12 +1,12 @@
 Bladensburg packs roughly 9,657 people onto about one square mile of land, which works out to a density near 9,000 residents per square mile — and that single number tells you almost everything about how a roll-off job goes here. Lots are narrow, driveways are short, and curbside frontage is at a premium. On a town this tight, the smallest container we run, the 10-yard, is usually the right call: it fits a single car spot, handles a one-room project, and stays entirely on your driveway so you never have to chase a town permit. It is the size we reach for most when a Bladensburg homeowner is clearing a garage or gutting a single bathroom.
 
-We are JP Roll-Off Service, a family-owned hauler, and Bladensburg is an easy run for us. When you call, you get the people who own the trucks, not a call center, and we know the Port Towns blocks well enough to talk through where a container can actually sit before we ever load it onto the truck.
+We are JP Roll-Off Service, a family-owned hauler, and Bladensburg is an easy run for us. When you call, you get the people who own the trucks, and we know the Port Towns blocks well enough to talk through where a container can actually sit before we ever load it onto the truck.
 
 ## What fits in a 10-yard dumpster
 
 The 10-yard is the smallest footprint in our lineup, and on a town built this densely that is a feature, not a limitation. It measures 12 ft long by 8 ft wide by 4 ft tall and holds roughly three pickup-truck loads of debris. In Bladensburg a 10-yard **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote**. Pricing is per material, not one price for everything — additional days are available for a daily charge, and dense, heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters.
 
-The low 4-foot walls are the part people appreciate once it is on the ground: you can walk debris right up and drop it over the side without a ramp, which makes it the easy choice for one-room work. It is best known as the "garage cleanout" size, and the reason is simple — it handles a single concentrated job without making you pay for cubic feet of empty space you were never going to fill. If you are gutting a whole house or tearing off a full roof, you want something larger; for the focused projects below, the 10-yard is exactly right.
+The low 4-foot walls are the part people appreciate once it is on the ground: you can walk debris right up and drop it over the side without a ramp, which makes it the easy choice for one-room work. It is best known as the "garage cleanout" size, and the reason is simple — it handles a single concentrated job. If you are gutting a whole house or tearing off a full roof, you want something larger; for the focused projects below, the 10-yard is exactly right.
 
 ## Which Bladensburg jobs suit the 10-yard
 
@@ -31,4 +31,4 @@ Because so many Bladensburg homes are modest in size and sit on small lots, the 
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Bladensburg address and what you are tackling, whether it is a garage cleanout near the Port Towns, a single-bath remodel in a 1960s rancher, or a tree-and-yard cleanup over by the Edmonston border, and we will confirm the 10-yard is the right size, sort out the driveway-versus-street question, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Bladensburg address and what you are tackling, whether it is a garage cleanout near the Port Towns, a single-bath remodel in a 1960s rancher, or a tree-and-yard cleanup over by the Edmonston border, and we will confirm the 10-yard is the right size, sort out the driveway-versus-street question, and quote you on the spot. Reach us at **(301) 252-3586**.

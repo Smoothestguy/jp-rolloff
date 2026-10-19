@@ -1,6 +1,6 @@
 Kenilworth is the "K" section of Levitt & Sons' Belair at Bowie — the signature mid-century planned community where each neighborhood's streets share a starting letter, and where Kenilworth's all begin with K. It was one of the earliest sections to go up, built right behind Somerset and Buckingham after Levitt opened Belair sales in October 1960, so nearly every house here dates to a tight 1960-to-1964 window. That makes Kenilworth one of the most predictable neighborhoods we serve: a block of roughly 60-year-old, owner-occupied, single-family Levitt homes, each with its own integral garage and private driveway. When a homeowner here calls for a 15-yard roll-off, we already have a good picture of the house before we roll out.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the people who own the trucks — not a call center — and we run the same container to your driveway ourselves.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the people who own the trucks, and we run the same container to your driveway ourselves.
 
 ## Why the 15-yard fits Kenilworth
 
@@ -8,7 +8,7 @@ The 15-yard is the in-between size: bigger than a 10 but still small enough to s
 
 The container measures 16 ft long by 8 ft wide by 4 ft tall and holds roughly seven pickup-truck loads of debris. Pricing is per material, so the 15-yard is quote-based — call and tell us what is going in and we will price it for your material. **Every 15-yard includes delivery, pickup on request, and a 14-day rental**. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters.
 
-The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters on a project where you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to finish a real single-room job. That is why we call the 15 the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 would leave you paying for air.
+The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters on a project where you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to finish a real single-room job. That is why we call the 15 the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 is more than the job needs.
 
 ## Which Kenilworth jobs suit the 15-yard
 

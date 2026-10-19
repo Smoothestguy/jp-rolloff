@@ -1,12 +1,12 @@
 Pointer Ridge is a southern Bowie subdivision off ZIP 20716 where the houses were built mostly in the 1970s and 1980s — ranches, ramblers, and Colonial Revivals sitting on roughly third-of-an-acre lots with mature trees and private driveways. That housing stock is now hitting the 40-to-50-year mark, which is exactly the age when kitchens, baths, roofs, and basements stop getting touched up and start getting gutted. So when a 25-yard roll-off rolls out bound for a "P-street" address — Pointer Ridge Drive, Pointer Ridge Place, Parkington Lane — it is usually headed to something major: a home addition, a whole-house gut, a large roof tear-off, or a commercial cleanout. The 25-yard is one of our larger containers, and in a neighborhood full of detached homes hitting peak renovation age, it earns its keep.
 
-We are JP Roll-Off Service, a family-owned hauler, and Pointer Ridge is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's "P section" to know how the big jobs here actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Pointer Ridge is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's "P section" to know how the big jobs here actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Pointer Ridge a 25-yard for construction debris **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote (other materials priced separately)**. Need it longer? Additional days are available for a daily charge. Heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container — and when you are ready, call to schedule the pickup.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps one container on site through a project that would otherwise force a second haul partway through — a whole-house remodel, a substantial addition, a big roof, or a full cleanout. The six-foot walls give meaningfully more room than the mid-size containers offer, so one drop carries a major job from start to finish.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a big roof, or a full cleanout. The six-foot walls give meaningfully more room than the mid-size containers offer, so one drop carries a major job from start to finish.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. The good news in Pointer Ridge is that the lots and driveways were laid out for it — but it is still worth confirming the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 The neighborhood's housing stock is the whole story here. These are 1970s and 1980s ranches, ramblers, and Colonials, now four and five decades old. A house at that age is overdue for the kind of work that fills a big box, and that is what drives demand for a container this size. These are the jobs the 25-yard is built for:
 
-- **Home additions.** Bumping out a rambler or adding onto a Colonial Revival throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a mid-project swap.
+- **Home additions.** Bumping out a rambler or adding onto a Colonial Revival throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** A full gut of a 40-to-50-year-old Pointer Ridge home — kitchen, baths, flooring, and drywall all coming out at once — is a textbook 25-yard job. When a Levitt-era house gets modernized down to the studs, the debris adds up fast, and one large container beats two trips.
 - **Large roofing tear-offs.** After four or five decades, original and second-generation roofs reach the end of the line. Bigger or multi-layer tear-offs run heavy, and the taller box gives more room for shingles than the smaller sizes — shingle weight is quoted separately.
 - **Commercial cleanouts.** Pointer Ridge Place includes some attached and commercial addresses, and when a larger property or business clearout throws off material in bulk, the 25-yard handles it in one go.
 
-If your Pointer Ridge project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage cleanout — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Pointer Ridge project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage cleanout — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -35,4 +35,4 @@ If your Pointer Ridge project is on the smaller side — a single-room redo, a b
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Pointer Ridge address and what you are tackling — an addition on one of the P-named streets, a whole-house gut of a 1970s rambler, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Pointer Ridge address and what you are tackling — an addition on one of the P-named streets, a whole-house gut of a 1970s rambler, a large roof tear-off, or a bigger cleanout — and we will confirm whether the 25-yard is the right size and quote you on the spot. Reach us at **(301) 252-3586**.

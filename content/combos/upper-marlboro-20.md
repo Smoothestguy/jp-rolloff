@@ -1,6 +1,6 @@
 Upper Marlboro is a town with two faces, and the size dumpster you need often depends on which one you live in. The small historic core has been the county seat of Prince George's County since 1721, with the courthouse and its landmark stone Ionic columns, the County Administration Building, and tight residential streets that sit inside the federally listed Upper Marlboro Residential Historic District. Step outside that core and the rest of 20772 and 20774 opens up into sprawling county land — 1970s-and-80s single-family homes on large lots, working horse farms in the Rural Tier, and master-planned new construction in Westphalia and Marlton. The 20-yard roll-off is the size that fits the broadest stretch of those projects, and it is one of our most versatile sizes — and one customers rarely regret.
 
-We are JP Roll-Off Service, a family-owned hauler, and most Upper Marlboro addresses are an easy run for us by way of Route 4 or the Capital Beltway. When you call, you get the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and most Upper Marlboro addresses are an easy run for us by way of Route 4 or the Capital Beltway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ Those four feet of wall height are the part people underestimate. It is low enou
 
 This is the size people reach for when the work is real but contained to one home. Around Upper Marlboro, that means a few jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. Much of 20772 and 20774 was built between 1970 and 1999, so a lot of these are decades-lived-in single-family homes being cleared between owners or after years of accumulation — and a whole-house clear-out fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. Much of 20772 and 20774 was built between 1970 and 1999, so a lot of these are decades-lived-in single-family homes being cleared between owners or after years of accumulation — and a whole-house clear-out fills a 20-yard about right.
 - **Multi-room remodels.** That 1970s-and-80s housing stock is squarely in its renovation cycle, which around here means kitchen-and-bath guts, basement finishes, and runs of bedrooms getting new flooring and drywall. The multi-room remodel is the classic 20-yard job in these homes.
 - **Estate cleanouts.** When a longtime family home changes hands — in the historic core or out on one of the large lots and long driveways toward Rosaryville Road — the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical single-family roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

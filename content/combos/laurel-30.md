@@ -1,6 +1,6 @@
 When someone in Laurel calls us for one of the biggest containers we run, it is usually because the job is past the point where a smaller bin makes sense. The 30-yard roll-off is the commercial and demo size — the one you order when a single haul is the whole idea, and a 20-yard would just mean paying for a second pull. Laurel has more of that kind of work than most towns its size, because it is not a uniform bedroom suburb. Only about a quarter of its housing is detached single-family; the rest leans heavily toward apartment and high-rise complexes (roughly 42% of units) and attached row houses and townhomes (about 29%), most of it built between the 1970s and the 1990s and now hitting renovation age. Add a historic Old Town core of 1840s mill-workers' homes and 1890s Victorians, and the projects that fill a 30-yard here split cleanly: big multi-family turnovers and commercial work on one side, full gut demolitions of older housing on the other.
 
-We are JP Roll-Off Service, a family-owned hauler, and Laurel is a straight shot up Route 1 for us. When you call, you reach the family that runs JP Roll-Off — the same people who run the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Laurel is a straight shot up Route 1 for us. When you call, you reach the family that runs JP Roll-Off — the same people who run the trucks.
 
 ## What fits in a 30-yard dumpster
 
@@ -10,12 +10,12 @@ Those extra two feet of wall height over the 20-yard, stretched across 22 feet o
 
 ## Which Laurel jobs suit the 30-yard
 
-The 30-yard earns its keep when the volume is genuinely large and a second haul would cost you more in time and money than one bigger container. The jobs we drop it for most around Laurel:
+The 30-yard earns its keep when the volume is genuinely large. The jobs we drop it for most around Laurel:
 
 - **Full demolition.** Tearing a structure down to the slab — a detached garage, an outbuilding, or a gutted house in the Old Town historic core — produces debris fast. Those Main Street-area homes date to the 1840s through the 1890s, so a deep gut often means plaster-and-lath, knob-and-tube wiring, and other older-housing debris that piles up by the truckload. The 30-yard's fourteen-load capacity is sized for exactly that.
-- **Commercial site work.** Tenant fit-outs, build-out demolition, and bulk construction debris along the Route 1 corridor and around the redeveloped Laurel Towne Centre come up in volume. When a commercial project generates debris all at once, the 30-yard takes it in one container instead of a string of smaller pulls.
+- **Commercial site work.** Tenant fit-outs, build-out demolition, and bulk construction debris along the Route 1 corridor and around the redeveloped Laurel Towne Centre come up in volume. When a commercial project generates debris all at once, the 30-yard takes it in one container.
 - **Bulk waste hauls.** When a job means clearing a large volume of mixed debris in a single shot — a full property clear-off or a large-scale junk removal — the 30-yard does it in one drop rather than a series of trips.
-- **Multi-family cleanouts.** Laurel's housing is dominated by apartments and townhomes, and turning over a building or clearing several units at once generates far more than a single-family job. The 30-yard handles a multi-unit cleanout without the back-and-forth of swapping bins. In the 55+ communities up in North Laurel around Maple Lawn and Maple Highlands, downsizing cleanouts can run the same way — a whole household at once.
+- **Multi-family cleanouts.** Laurel's housing is dominated by apartments and townhomes, and turning over a building or clearing several units at once generates far more than a single-family job. The 30-yard handles a multi-unit cleanout. In the 55+ communities up in North Laurel around Maple Lawn and Maple Highlands, downsizing cleanouts can run the same way — a whole household at once.
 
 South Laurel's mid-century ranches and split-levels, on the other hand, are the easiest scenario we see: standalone lots with private driveways, where a smaller bin usually does the job for a roof tear-off or a kitchen remodel. The 30-yard comes in when one of those projects goes all the way — a whole-structure teardown or a full-property cleanout. If you are not sure your job is big enough to justify this size, we will tell you straight rather than rent you more bin than you will fill.
 
@@ -31,4 +31,4 @@ Where that line falls depends on your exact street. Inside the **City of Laurel*
 
 ## Talk to the family that runs the trucks
 
-When you call JP Roll-Off, you reach the people who actually own and operate the company — the same family that loads the trucks and answers the phone, with no call center in between. Tell us your Laurel address and what you are tackling, whether it is a full gut on Main Street, a fit-out along Route 1, or a multi-unit cleanout in Russett, and we will confirm the 30-yard is the right size and quote you on the spot. Call **(301) 252-3586** and we will get a container headed your way.
+When you call JP Roll-Off, you reach the people who actually own and operate the company — the same family that loads the trucks and answers the phone. Tell us your Laurel address and what you are tackling, whether it is a full gut on Main Street, a fit-out along Route 1, or a multi-unit cleanout in Russett, and we will confirm the 30-yard is the right size and quote you on the spot. Call **(301) 252-3586** and we will get a container headed your way.

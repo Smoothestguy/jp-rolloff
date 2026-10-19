@@ -1,6 +1,6 @@
 Most projects in Cheverly arrive one room at a time, not as whole-house gut jobs. It is the kitchen that finally gets its dated cabinets pulled, the tear-off on a Cape Cod that has worn through another roof, a two-bath gut in a 1950s rambler, or a basement cleared before it gets finished. That is exactly where the 15-yard roll-off earns its keep. It is the in-between size — a step up from the small 10-yard, still compact enough to live on a driveway, and sized for the single-room renovation that defines so much of the work happening across this small, tree-lined bedroom community of historic single-family homes.
 
-We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, not a call center, and Cheverly is a short 20-minute run for us, so we know how these jobs actually unfold on the town's winding, wooded streets.
+We are JP Roll-Off Service, a family-owned hauler. When you call, you reach the family that runs JP Roll-Off, and Cheverly is a short 20-minute run for us, so we know how these jobs actually unfold on the town's winding, wooded streets.
 
 ## What fits in a 15-yard dumpster
 
@@ -12,7 +12,7 @@ Four feet of wall height is the part people come to appreciate once the work sta
 
 Cheverly's housing stock is dominated by detached single-family homes built largely between 1921 and the 1960s — starting with 34 developer-built houses from 1921 to 1925, then filling in with Cape Cods, Colonial Revivals, ramblers, and mid-century ranch and split-level homes. That mix puts a lot of the town's renovation work squarely in 15-yard territory: not the whole-house gut, but the single room or the single system being redone in a house that is decades, sometimes a century, old.
 
-- **Kitchen remodel.** Pulling original cabinets, countertops, flooring, and drywall from one kitchen fills a 15-yard about right without paying for space you won't use.
+- **Kitchen remodel.** Pulling original cabinets, countertops, flooring, and drywall from one kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off on one of these older roofs fits comfortably — shingles are heavy, so tell us it is a roof job when you call and we will quote it accordingly. Heavier or multi-layer tear-offs may need the next size up, and we will tell you straight.
 - **Two-bath gut.** Tile, fixtures, vanities, and subfloor from a pair of bathrooms is a textbook 15-yard load.
 - **Basement cleanout.** Clearing a storage or finished basement before a remodel or a sale.
@@ -29,4 +29,4 @@ Cheverly also holds Prince George's County's largest documented collection of 19
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off — not a call center. Tell us your Cheverly address and what you are tackling, whether it is a kitchen remodel, a roof tear-off, a two-bath gut, or a basement cleanout in one of the town's historic homes, and we will confirm the 15-yard is the right size, talk through tree clearance and driveway grade, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Cheverly address and what you are tackling, whether it is a kitchen remodel, a roof tear-off, a two-bath gut, or a basement cleanout in one of the town's historic homes, and we will confirm the 15-yard is the right size, talk through tree clearance and driveway grade, and quote you on the spot. Reach us at **(301) 252-3586**.

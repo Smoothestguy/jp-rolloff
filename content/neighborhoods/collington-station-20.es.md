@@ -1,6 +1,6 @@
 Collington Station es una comunidad planificada de unas 528 casas unifamiliares en el extremo sur de Bowie, acomodada contra la línea de árboles que la separa del Oak Creek Golf Club. El desarrollo data de aproximadamente 1990, lo que significa que la mayor parte de estas casas tienen ahora entre 30 y 35 años, justo en la etapa donde techos, cocinas, baños y sótanos empiezan a vencerse todos al mismo tiempo. Por eso exactamente el roll-off de 20 yardas es el tamaño que la mayoría de los proyectos aquí terminan necesitando. Es lo bastante grande para tragarse una verdadera renovación o una limpieza completa, pero todavía cabe con holgura en los parqueos pavimentados de garaje adosado que casi toda casa de este vecindario tiene.
 
-Somos JP Roll-Off Service, una empresa familiar, y Collington Station nos queda a un trayecto fácil por la Ruta 197 o el BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones, no con un centro de llamadas ni con un despachador leyendo un guion.
+Somos JP Roll-Off Service, una empresa familiar, y Collington Station nos queda a un trayecto fácil por la Ruta 197 o el BW Parkway. Cuando llamas, hablas con la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,12 +14,12 @@ Collington Station es un vecindario inusualmente uniforme. Se levantó como un s
 
 Esa distribución de sótano completo y tres niveles es la otra razón por la que el de 20 yardas encaja tan bien. Un sótano terminado o vaciado en una de estas coloniales produce volumen real (alfombra vieja, paneles, tablaroca, estructura y décadas de pertenencias guardadas) y el de 20 yardas está dimensionado para llevar eso hasta la losa en un solo contenedor. Estos son los trabajos que aparecen con más frecuencia:
 
-- **Limpiezas de casa completa.** Este es el papel estelar del 20 yardas. Despejar una de estas coloniales de arriba abajo (o prepararla para la venta tras años de acumulación) llena un 20 yardas más o menos justo sin pagar por espacio que no usarás. Muebles, cajas, alfombra vieja y basura del hogar van todos en una sola entrega.
+- **Limpiezas de casa completa.** Este es el papel estelar del 20 yardas. Despejar una de estas coloniales de arriba abajo (o prepararla para la venta tras años de acumulación) llena un 20 yardas más o menos justo. Muebles, cajas, alfombra vieja y basura del hogar van todos en una sola entrega.
 - **Remodelaciones de varias habitaciones.** Modernizar una colonial de 30 años suele significar atacar la cocina y uno o dos baños de una sola vez. La tablaroca, el azulejo, los gabinetes y los remates de una demolición de varias habitaciones son justo el volumen para el que se construyó un 20.
 - **Limpiezas de patrimonio.** Muchas casas de Collington Station han tenido los mismos dueños desde que el vecindario era nuevo. Cuando una de esas casas de toda la vida cambia de manos, el de 20 yardas resuelve un vaciado completo en un solo contenedor.
 - **Remociones de techo medianas.** Una remoción de asfalto de una sola capa en una de estas coloniales de tres niveles cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.
 
-Si tu proyecto es más pequeño (un solo baño, una purga de clóset, algunas habitaciones de piso), un 15 yardas puede servirte mejor y ahorrarte un poco. Si vas a combinar una renovación a fondo con un vaciado de sótano completo y un techo todo a la vez, repasaremos si un 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos directo. Preferimos dimensionarlo bien que venderte de más.
+Si tu proyecto es más pequeño (un solo baño, una purga de clóset, algunas habitaciones de piso), un 15 yardas puede servirte mejor. Si vas a combinar una renovación a fondo con un vaciado de sótano completo y un techo todo a la vez, repasaremos si un 30 tiene más sentido. Dinos la dirección y el alcance y te orientaremos directo. Preferimos dimensionarlo bien que venderte de más.
 
 ## Colocación, permisos y la HOA
 

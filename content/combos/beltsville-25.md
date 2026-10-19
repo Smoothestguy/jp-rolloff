@@ -1,12 +1,12 @@
 A 25-yard roll-off bound for a Powder Mill addition or a warehouse fit-out off Ammendale Road is a regular morning run for us, and that matters here more than in most towns, because Beltsville's work runs big. This is not a tidy bedroom suburb with one kind of house and one kind of job. It is an unincorporated community wrapped around the 6,500-acre USDA Beltsville Agricultural Research Center — the world's largest ag-research campus — and laced with a dense I-95 and Route 1 warehouse-and-distribution corridor through the Beltsville Industrial Park and Konterra. So the jobs split two ways: aging mid-century homes getting major remodels and additions, and a steady commercial pipeline of fit-outs, cleanouts, and demolition. The 25-yard is the size that handles the larger end of both.
 
-We are JP Roll-Off Service, a family-owned hauler. The family that runs JP Roll-Off answers the phone — no call center — and we have run enough containers along Powder Mill Road, through Calverton and Vansville, and into the industrial park to know how the big jobs actually go.
+We are JP Roll-Off Service, a family-owned hauler. The family that runs JP Roll-Off answers the phone and we have run enough containers along Powder Mill Road, through Calverton and Vansville, and into the industrial park to know how the big jobs actually go.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and swallows roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Beltsville a 25-yard is **priced by material, so call for a quote**, and that rate includes delivery, pickup on request, and a **14-day rental**. Additional days are available for a daily charge, and heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container. Pickup is on request — just call us to schedule when you are ready.
 
-The jump from a 20-yard is real volume, not just a little extra room. That extra capacity is what keeps a single container on site through a project that would otherwise need a second haul — a whole-house remodel, a home addition, a large roof, or a full commercial cleanout. The six-foot walls are taller than our other sizes, so you get meaningfully more depth behind them — a ramp or a little extra reach helps for the heaviest pieces.
+The jump from a 20-yard is real volume, not just a little extra room. That capacity is sized for a whole-house remodel, a home addition, a large roof, or a full commercial cleanout. The six-foot walls are taller than our other sizes, so you get meaningfully more depth behind them — a ramp or a little extra reach helps for the heaviest pieces.
 
 A word of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container plus clearance for the truck and the rear swing door is a long footprint. On a generous Beltsville driveway it is no problem, but it is worth confirming before delivery day rather than after.
 
@@ -15,11 +15,11 @@ A word of advice we give every customer on this size: **measure twice before boo
 Beltsville's housing stock is heavily mid-20th-century. Intensive build-out came after World War II — Cape Cods first, then ranchers and split-levels through the late 1950s and 1960s, layered over older Victorian, Colonial Revival, and Craftsman homes from the railroad-suburb era that started with the B&O stop on Truman Belt's land. That older-but-modest stock is exactly what generates the larger residential jobs the 25-yard is built for:
 
 - **Home additions.** Bumping out a 1960s rancher in Calverton or adding a second story to a Cherry Hill split-level produces framing, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
-- **Whole-house remodels.** A full gut down to the studs across a Powder Mill or Sellman home — kitchen, baths, flooring, and drywall all at once — is a classic 25-yard job, where a smaller container would mean a mid-project swap.
+- **Whole-house remodels.** A full gut down to the studs across a Powder Mill or Sellman home — kitchen, baths, flooring, and drywall all at once — is a classic 25-yard job.
 - **Large roofing tear-offs.** Bigger or multi-layer roofs run heavy; just keep in mind that heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, so the 25-yard's volume is best matched to bulkier, lighter tear-out.
 - **Commercial cleanouts.** Out in the Beltsville Industrial Park along Ammendale Road and over toward Konterra, warehouse cleanouts and tenant fit-outs throw off a lot of material fast. The 25-yard handles those.
 
-If your project is smaller — a single-room redo or a routine cleanout — a 20-yard or 15-yard is usually the smarter spend, and we will tell you so. The 25-yard earns its keep when the job is genuinely big.
+If your project is smaller — a single-room redo or a routine cleanout — a 20-yard or 15-yard is usually the right size, and we will tell you so. The 25-yard earns its keep when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -31,4 +31,4 @@ If your project is smaller — a single-room redo or a routine cleanout — a 20
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Beltsville address and what you are tackling — a Powder Mill addition, a whole-house gut in Calverton, a large roofing tear-off, or a warehouse cleanout in the industrial park — and we will confirm whether the 25-yard is the right call and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Beltsville address and what you are tackling — a Powder Mill addition, a whole-house gut in Calverton, a large roofing tear-off, or a warehouse cleanout in the industrial park — and we will confirm whether the 25-yard is the right call and quote you on the spot. Reach us at **(301) 252-3586**.

@@ -1,4 +1,4 @@
-Cuando un trabajo significa vaciar una casa entera en Lanham, el contenedor roll-off de 20 yardas casi siempre es la decisión correcta. Es uno de nuestros tamaños más versátiles, y el que rara vez cuestionan después. Con 22 pies de largo, 8 pies de ancho y 4 pies de alto, se traga aproximadamente nueve cargas de camioneta de escombros. Para la mayoría de los hogares de Lanham, eso es espacio suficiente para vaciar una casa, destripar un par de cuartos o resolver un patrimonio sin pagar por capacidad que nunca llenarás. Somos JP Roll-Off Service, una empresa familiar de transporte, y el de 20 yardas es el caballo de batalla de nuestra flota.
+Cuando un trabajo significa vaciar una casa entera en Lanham, el contenedor roll-off de 20 yardas casi siempre es la decisión correcta. Es uno de nuestros tamaños más versátiles, y el que rara vez cuestionan después. Con 22 pies de largo, 8 pies de ancho y 4 pies de alto, se traga aproximadamente nueve cargas de camioneta de escombros. Para la mayoría de los hogares de Lanham, eso es espacio suficiente para vaciar una casa, destripar un par de cuartos o resolver un patrimonio. Somos JP Roll-Off Service, una empresa familiar de transporte, y el de 20 yardas es el caballo de batalla de nuestra flota.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -8,7 +8,7 @@ Algunas formas realistas en que los clientes de Lanham usan el espacio:
 
 - **Limpieza de casa completa** — muebles, electrodomésticos, clósets y el garaje, todo en un solo contenedor.
 - **Remodelación de varios cuartos** — demolición de cocina y baño, pisos, panel de yeso y gabinetería de un proyecto más grande.
-- **Limpieza de patrimonio** — vaciar una casa familiar después de una mudanza o una pérdida, donde el volumen es impredecible y una caja amplia te evita tener que parar a medio trabajo.
+- **Limpieza de patrimonio** — vaciar una casa familiar después de una mudanza o una pérdida, donde el volumen es impredecible y una caja amplia ayuda.
 - **Techado mediano** — una remoción moderada donde el peso de las tejas es el factor limitante.
 
 Dos notas sobre el peso. Las tejas, el yeso, los escombros húmedos y la tierra son pesados, y la caja puede pesar mucho antes de que se vea llena. Si tu trabajo es en su mayoría material denso, llámanos y platicaremos si el de 20 yardas u otra configuración tiene más sentido antes de entregar nada. Preferimos acertar con el tamaño la primera vez que sorprenderte al final.
@@ -37,4 +37,4 @@ Una renta de 20 yardas en Lanham se cobra por material en lugar de una sola tari
 
 ## Programemos tu contenedor
 
-Como somos una empresa familiar, la persona que contesta el teléfono es parte de la familia que opera JP Roll-Off, no un centro de llamadas leyendo un guion. Eso significa que puedes hacer preguntas reales sobre tu dirección en Lanham, tu parqueo, o si el de 20 yardas es de verdad el tamaño correcto para lo que estás sacando, y recibir una respuesta directa. Si tienes en puerta una limpieza de casa completa, una remodelación de varios cuartos, un vaciado de patrimonio o un trabajo de techado mediano, llama a JP Roll-Off Service al **(301) 252-3586**. Pondremos la caja correcta en el lugar correcto y mantendremos tu proyecto en marcha.
+Como somos una empresa familiar, la persona que contesta el teléfono es parte de la familia que opera JP Roll-Off. Eso significa que puedes hacer preguntas reales sobre tu dirección en Lanham, tu parqueo, o si el de 20 yardas es de verdad el tamaño correcto para lo que estás sacando, y recibir una respuesta directa. Si tienes en puerta una limpieza de casa completa, una remodelación de varios cuartos, un vaciado de patrimonio o un trabajo de techado mediano, llama a JP Roll-Off Service al **(301) 252-3586**. Pondremos la caja correcta en el lugar correcto y mantendremos tu proyecto en marcha.

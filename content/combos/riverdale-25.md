@@ -1,4 +1,4 @@
-When a project in the Town of Riverdale Park grows past a kitchen tear-out or a single room, the 25-yard roll-off is usually the right call. It's our major-construction size: an 18 ft by 8 ft by 6 ft container that holds roughly 10.5 pickup-truck loads and includes a 14-day rental. For a home addition, a whole-house remodel, a large roof, or a commercial cleanout, it gives you the volume to keep working without stacking debris on the lawn or calling for a second swap. We're JP Roll-Off Service, a family-owned hauler, and Riverdale Park is an easy run for us, so getting one of these out to you is straightforward.
+When a project in the Town of Riverdale Park grows past a kitchen tear-out or a single room, the 25-yard roll-off is usually the right call. It's our major-construction size: an 18 ft by 8 ft by 6 ft container that holds roughly 10.5 pickup-truck loads and includes a 14-day rental. For a home addition, a whole-house remodel, a large roof, or a commercial cleanout, it gives you the volume to keep working without stacking debris on the lawn. We're JP Roll-Off Service, a family-owned hauler, and Riverdale Park is an easy run for us, so getting one of these out to you is straightforward.
 
 ## What fits in a 25-yard dumpster
 
@@ -19,7 +19,7 @@ A few of the jobs where this size earns its keep around town:
 - **Commercial cleanouts.** Near the Town Center and the MARC station, the Station at Riverdale Park development brought roughly 160,000 square feet of retail and office space, a 231-unit apartment building, and 119 townhomes to the Route 1 corridor. Tenant turnovers and buildouts in that kind of space need a major-size container.
 - **Flood cleanouts.** This is Riverdale Park's distinctive driver. The Northeast Branch of the Anacostia runs straight through town, and the area is one of the most flood-prone in the DMV. Heavy storms have repeatedly caused flash flooding and pushed town officials to demand better county stormwater infrastructure. When a basement or ground floor takes on water, the cleanout is bulky and heavy: soaked drywall and insulation, ruined flooring, waterlogged furniture, appliances. The 25-yard swallows a serious flood cleanout in one drop, which is exactly what you want when you're racing to dry a house out.
 
-If your project is closer to a single-room refresh, one of our smaller sizes will likely serve you better and cost less. The 25-yard shines when the volume is real.
+If your project is closer to a single-room refresh, one of our smaller sizes will likely fit the job better. The 25-yard shines when the volume is real.
 
 ## Local logistics, permits, and drive time
 
@@ -31,6 +31,6 @@ Riverdale Park is an easy run for us, whether you're near the historic Riversdal
 
 ## Booking your 25-yard with JP Roll-Off
 
-We're family-owned, and when you call, you reach the family that runs JP Roll-Off, not a call center. That means you can ask a real question about weight, placement, or the right-of-way permit and get a straight answer from someone who'll be involved in getting your container there. Whether you're adding onto a 1920s home, tearing off a big roof, clearing a commercial space near the Station, or digging out after the Anacostia backs up, the 25-yard is ready when you are.
+We're family-owned, and when you call, you reach the family that runs JP Roll-Off. That means you can ask a real question about weight, placement, or the right-of-way permit and get a straight answer from someone who'll be involved in getting your container there. Whether you're adding onto a 1920s home, tearing off a big roof, clearing a commercial space near the Station, or digging out after the Anacostia backs up, the 25-yard is ready when you are.
 
 Call us at (301) 252-3586 to check availability, talk through your job, and schedule delivery to Riverdale Park. We'll get the right size to the right spot and make the whole thing easy.

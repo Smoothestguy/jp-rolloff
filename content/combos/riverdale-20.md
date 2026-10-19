@@ -1,6 +1,6 @@
 Riverdale Park was platted in 1889 as a planned railroad "villa park," its streets named for U.S. presidents and laid out in a grid around the central ellipse that once held the commuter station. The houses that filled it are old — the median home here went up in 1943, and construction started as far back as 1890 — so the work that needs a dumpster is almost never new construction. It is renovations, additions, plaster and knob-and-tube tear-out, full gut-rehabs of pre-WWII frame houses, and the flood cleanouts this riverside town knows all too well. For most of that work, the 20-yard roll-off is the size that fits: big enough for a real project, small enough to land in a driveway. It is one of the most versatile sizes we drop in Riverdale Park.
 
-We are JP Roll-Off Service, a family-owned hauler, and most Riverdale Park addresses are a short run for us. When you call, you reach the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and most Riverdale Park addresses are a short run for us. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ The four-foot walls are the part people underestimate. They are low enough that 
 
 This is the size people reach for when the work is real but still contained to one home. Around Riverdale Park, a handful of jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. The town's pre-1943 housing collects a lifetime of belongings, and clearing one of these homes between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. The town's pre-1943 housing collects a lifetime of belongings, and clearing one of these homes between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in these older frame houses. The Riverdale Park Historic District — listed on the National Register in 2002 — is an eclectic mix of Queen Anne, Colonial Revival, Craftsman, Tudor Revival, American Foursquares, and bungalows, and those larger 2.5-story houses generate bigger tear-out volumes than a compact cottage. Plaster, lath, and old knob-and-tube wiring add up fast.
 - **Estate cleanouts.** When a longtime family home around the historic Riversdale Mansion neighborhood changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical single-family roof tear-off on one of these older homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

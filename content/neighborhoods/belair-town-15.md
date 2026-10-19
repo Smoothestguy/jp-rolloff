@@ -14,7 +14,7 @@ So the 15 fits on two counts: it swallows a contained, one-room project in a 50-
 
 Belair Town II receives municipal trash, recycling, and yard-waste pickup, plus public water and sewer, so routine household garbage is already handled at the curb. What that leaves is exactly what a roll-off is for: larger renovation debris, bulk cleanouts, and construction loads that blow past what curbside service will take. And because the housing stock is original late-1960s Levitt — attached homes now past the half-century mark — the work that comes up is aging-home modernization and turnover, not new-build debris. A 15-yard is sized right for the projects that hit one part of one of these townhouses at a time:
 
-- **Kitchen remodel.** Tearing out original cabinets, counters, flooring, and a wall of dated drywall from a Belair Town kitchen fills a 15-yard about right, without paying for space you will not use in a home of this size.
+- **Kitchen remodel.** Tearing out original cabinets, counters, flooring, and a wall of dated drywall from a Belair Town kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over the modest roof span of an attached townhouse sits comfortably in this size — these are shared-wall rooflines, not sprawling detached spreads.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms in a 2-3 bedroom townhouse is a classic 15-yard job on a home in its second or third round of renovation.
 - **Basement cleanout.** Clearing decades of accumulation, old paneling, and carpet from a lower level lands neatly in a 15 — a common need as these long-held Belair Town homes change hands or get refreshed.

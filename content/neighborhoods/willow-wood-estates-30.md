@@ -1,4 +1,4 @@
-When a Willow Wood Estates job is big enough that a smaller bin would just mean a second haul, the 30-yard roll-off is the box you want staged and ready. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full demolition, contractor site debris, bulk waste hauls, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Willow Wood Estates — the well-established midsize-home community in Bowie, in Prince George's County — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, and most addresses here are scheduled for next-day delivery when you order by 12 PM, with an early call sometimes still making a same-day run.
+When a Willow Wood Estates job is big enough for one of the largest containers we run, the 30-yard roll-off is the box you want staged and ready. It is one of the largest containers we run, and around here it earns the nickname the "commercial and demo" size — the one built for full demolition, contractor site debris, bulk waste hauls, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Willow Wood Estates — the well-established midsize-home community in Bowie, in Prince George's County — is an easy run via Route 197 or the BW Parkway. That puts it well inside our regular morning run, and most addresses here are scheduled for next-day delivery when you order by 12 PM, with an early call sometimes still making a same-day run.
 
 ## What the 30-yard holds
 
@@ -8,16 +8,16 @@ One honest word on weight. The 30-yard's volume fills up fastest with bulky, lig
 
 ## Why a Willow Wood Estates job reaches this size
 
-It is worth being straight with you up front: Willow Wood Estates is not where the 30-yard sees the most work. This is a compact, owner-occupied community of midsize single-family homes — roughly 894 to 2,790 square feet, with three to five bedrooms — and the bulk of it was built in a tight window from about 1977 to 1983. That housing stock points most jobs here toward our 10-, 15-, and 20-yard containers: interior renovations, roof tear-offs, and garage or basement cleanouts on private homes rather than ground-up new construction. For most Willow Wood projects, one of those smaller sizes is the better, more economical fit.
+It is worth being straight with you up front: Willow Wood Estates is not where the 30-yard sees the most work. This is a compact, owner-occupied community of midsize single-family homes — roughly 894 to 2,790 square feet, with three to five bedrooms — and the bulk of it was built in a tight window from about 1977 to 1983. That housing stock points most jobs here toward our 10-, 15-, and 20-yard containers: interior renovations, roof tear-offs, and garage or basement cleanouts on private homes rather than ground-up new construction. For most Willow Wood projects, one of those smaller sizes is the better fit.
 
 But a 30-yard still has its place here, and when it is the right call it is decisively the right call:
 
-- **Full demolition.** When a homeowner takes one of these 40-plus-year-old houses down to the studs — or clears a detached garage or large addition entirely — the debris comes out in a steady stream of drywall, lath, plaster, dated cabinetry, flooring, and trim. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
+- **Full demolition.** When a homeowner takes one of these 40-plus-year-old houses down to the studs — or clears a detached garage or large addition entirely — the debris comes out in a steady stream of drywall, lath, plaster, dated cabinetry, flooring, and trim. The 30-yard keeps a demo crew moving.
 - **Commercial site work.** For the occasional contractor turnover or larger build in and around the neighborhood, a continuous run of fixtures, flooring, ceiling material, and packaging is exactly what one large box is meant to absorb, keeping the dumpster off the critical path.
 - **Bulk waste hauls.** On a home held by one family since the neighborhood was built, an estate or whole-house cleanout piles up fast — furniture, appliances, and the contents of a finished basement all at once. About 14 truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** When several units or a group of homes turn over at the same time — old appliances, carpet, mattresses, and accumulated debris together — that is precisely the volume the 30-yard was built to handle.
 
-If your project is a single-room remodel, a bathroom refresh, a single-layer roof tear-off, or a routine cleanout, please ask us about a 10-, 15-, or 20-yard before you commit to this size. The 30-yard shines when capacity, not budget, is the thing that would otherwise cost you a second trip.
+If your project is a single-room remodel, a bathroom refresh, a single-layer roof tear-off, or a routine cleanout, please ask us about a 10-, 15-, or 20-yard before you commit to this size. The 30-yard shines when the job calls for that much capacity.
 
 ## Placement is straightforward in Willow Wood Estates
 
@@ -29,6 +29,6 @@ One thing worth knowing about this particular community: because it is a uniform
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. That means you can describe your Willow Wood Estates project — a full tear-down, a contractor turnover, a bulk estate haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is actually the right size or whether a smaller, cheaper bin would do the job. We would rather send you the container that fits than the biggest one on the lot.
+Because we are family-owned, the people who answer the phone are the family that runs it. That means you can describe your Willow Wood Estates project — a full tear-down, a contractor turnover, a bulk estate haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is actually the right size or whether a smaller bin would do the job. We would rather send you the container that fits than the biggest one on the lot.
 
-If you have a job in Willow Wood Estates large enough that a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will help you settle on the right size, talk through a driveway spot, and get a 30-yard scheduled and dispatched in the morning.
+If you have a job in Willow Wood Estates large enough for one of the largest containers we run, call JP Roll-Off Service at **(301) 252-3586**. We will help you settle on the right size, talk through a driveway spot, and get a 30-yard scheduled and dispatched in the morning.

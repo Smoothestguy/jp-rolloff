@@ -1,4 +1,4 @@
-Cuando un trabajo en Bowie es lo bastante grande como para que un contenedor más pequeño signifique un segundo acarreo, el contenedor roll-off de 30 yardas es el que quieres en el sitio. Es uno de los contenedores más grandes que manejamos, y por aquí se gana su lugar como el contenedor "comercial y de demolición" — el que maneja demoliciones completas, escombros de obra de contratistas, basura voluminosa y limpiezas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de acarreo, y Bowie queda a un trayecto fácil por la Route 197 o el BW Parkway, así que está bien dentro de nuestra ruta habitual.
+Cuando un trabajo en Bowie es lo bastante grande como para uno de los contenedores más grandes que manejamos, el contenedor roll-off de 30 yardas es el que quieres en el sitio. Es uno de los contenedores más grandes que manejamos, y por aquí se gana su lugar como el contenedor "comercial y de demolición" — el que maneja demoliciones completas, escombros de obra de contratistas, basura voluminosa y limpiezas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de acarreo, y Bowie queda a un trayecto fácil por la Route 197 o el BW Parkway, así que está bien dentro de nuestra ruta habitual.
 
 ## Qué aguanta el de 30 yardas
 
@@ -10,12 +10,12 @@ Una palabra rápida sobre el peso: el volumen de 30 yardas se llena con material
 
 Bowie es el municipio más grande del condado de Prince George's, extendido por aproximadamente 18.8 millas cuadradas en el cruce de las Routes 3/301 y la US 50, así que el trabajo aquí va desde demolición residencial completa hasta limpieza de sitios comerciales. El de 30 yardas encaja en el extremo más pesado de ese rango.
 
-- **Demolición completa.** Demoler una casa hasta los montantes, quitar una ampliación o despejar un garaje independiente o una construcción anexa grande genera más escombros de los que la mayoría de la gente espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento sin parar a cambiar contenedores.
+- **Demolición completa.** Demoler una casa hasta los montantes, quitar una ampliación o despejar un garaje independiente o una construcción anexa grande genera más escombros de los que la mayoría de la gente espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento.
 - **Obra comercial de sitio.** Adecuaciones de locales para inquilinos, cambios de tienda y renovaciones a lo largo del corredor comercial de Bowie Town Center junto a la US 50 producen un flujo continuo de accesorios, rejilla de plafón, pisos y empaques. Un contenedor grande mantiene el contenedor fuera de la ruta crítica.
 - **Acarreos de basura voluminosa.** Las limpiezas de patrimonio, las limpiezas por acumulación y la remoción de basura de una propiedad completa se acumulan rápido. Catorce cargas de camión de capacidad significan que cargas una vez y nosotros acarreamos una vez.
 - **Limpiezas multifamiliares.** Desocupar unidades en una hilera de townhomes, un edificio de apartamentos o un grupo de condos — electrodomésticos viejos, alfombra, colchones y escombros acumulados de inquilinos — es exactamente el volumen para el que se hizo el de 30 yardas.
 
-Para la mayoría de las remodelaciones de una sola habitación o una limpieza de garaje de rutina, un contenedor más pequeño suele ser la mejor opción. El de 30 yardas brilla cuando la capacidad, no el presupuesto, es lo que de otro modo te costaría un segundo viaje.
+Para la mayoría de las remodelaciones de una sola habitación o una limpieza de garaje de rutina, un contenedor más pequeño suele ser la mejor opción. El de 30 yardas brilla cuando el trabajo pide esa capacidad.
 
 ## Colocación y permisos en Bowie
 
@@ -33,6 +33,6 @@ Unas cuantas notas de vecindario que vale la pena mencionar cuando llames:
 
 ## Habla con la familia antes de reservar
 
-Damos servicio a Bowie y a los ZIP circundantes de Prince George's — 20715, 20716, 20720 y 20721 — y como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera, no un centro de llamadas. Eso significa que puedes describir tu demolición, tu sitio o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el tamaño correcto, cuánto costará y cómo lo colocaremos en tu parqueo en Belair, Mitchellville, Pointer Ridge, Fairwood u Old Town. Cuando el contenedor esté lleno, solo llámanos para programar la recogida — lo acarreamos a solicitud.
+Damos servicio a Bowie y a los ZIP circundantes de Prince George's — 20715, 20716, 20720 y 20721 — y como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera. Eso significa que puedes describir tu demolición, tu sitio o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el tamaño correcto, cuánto costará y cómo lo colocaremos en tu parqueo en Belair, Mitchellville, Pointer Ridge, Fairwood u Old Town. Cuando el contenedor esté lleno, solo llámanos para programar la recogida — lo acarreamos a solicitud.
 
-Si tienes un trabajo grande en Bowie y un contenedor más pequeño solo significaría un segundo acarreo, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos y despacharemos un de 30 yardas.
+Si tienes un trabajo grande en Bowie, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos y despacharemos un de 30 yardas.

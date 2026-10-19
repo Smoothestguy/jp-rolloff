@@ -13,7 +13,7 @@ Este tamaño tiene sentido para los proyectos más grandes que las casas de made
 - **Remociones de techo grandes** — múltiples capas de tejas arrancadas de un techo viejo de pendiente pronunciada, que se pone pesado rápidamente (el peso de las tejas se cotiza por separado porque el peso importa).
 - **Limpiezas comerciales** — rotaciones de locales y vaciados de edificios a lo largo del eje comercial de 9th Street.
 
-Si tu trabajo es más pequeño — una sola habitación, un baño, un techo de una capa, o una purga de garaje — preferiríamos orientarte hacia un contenedor de 10, 15 o 20 yardas para que no estés pagando por aire. La respuesta honesta en este vecindario es medir dos veces antes de reservar el grande. Llámanos y describe el proyecto, y te diremos directamente si el de 25 es el adecuado.
+Si tu trabajo es más pequeño — una sola habitación, un baño, un techo de una capa, o una purga de garaje — preferiríamos orientarte hacia un contenedor de 10, 15 o 20 yardas. La respuesta honesta en este vecindario es medir dos veces antes de reservar el grande. Llámanos y describe el proyecto, y te diremos directamente si el de 25 es el adecuado.
 
 ## Lotes apretados y calles angostas: aquí la colocación importa
 
@@ -33,4 +33,4 @@ También vale la pena notar que el distrito está en alza. Una revitalización r
 
 Despachamos cada mañana, y Old Town Bowie es un trayecto fácil subiendo por la Route 197 o la BW Parkway. Como estamos cerca, la mayoría de las direcciones aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM — y si llamas temprano y tenemos un contenedor libre, una llamada temprana puede aún lograr una entrega el mismo día. Dejamos atrás el enfoque de molde estándar hace mucho tiempo: cada cotización es para tu lote específico y tu proyecto específico.
 
-Ser una empresa familiar significa que cuando llamas, alcanzas a las personas que de verdad son dueñas de los camiones. Sin centro de llamadas, sin vueltas — solo una respuesta directa sobre tamaño, precio, y dónde debe ir el contenedor. Si estás planeando una ampliación, una remodelación de casa completa, un trabajo de techo grande, o una limpieza comercial en Old Town Bowie y crees que el de 25 yardas es tu tamaño, márcanos al **(301) 252-3586**. Te ayudaremos a confirmar que cabe en tu lote, te daremos el precio por material, y lo dejaremos — usualmente al día siguiente.
+Ser una empresa familiar significa que cuando llamas, alcanzas a las personas que de verdad son dueñas de los camiones. Solo una respuesta directa sobre tamaño, precio, y dónde debe ir el contenedor. Si estás planeando una ampliación, una remodelación de casa completa, un trabajo de techo grande, o una limpieza comercial en Old Town Bowie y crees que el de 25 yardas es tu tamaño, márcanos al **(301) 252-3586**. Te ayudaremos a confirmar que cabe en tu lote, te daremos el precio por material, y lo dejaremos — usualmente al día siguiente.

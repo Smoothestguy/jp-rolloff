@@ -1,6 +1,6 @@
 La mayoría de los proyectos en casas de Bowie no son vaciados de toda la vivienda. Son de un cuarto a la vez: la cocina a la que por fin le sacan los gabinetes de los años 60, el techo gastado de un rancher de Belair, una remodelación de dos baños, o una limpieza de sótano antes de que se termine. Ahí es precisamente donde el roll-off de 15 yardas se gana su lugar. Es el tamaño intermedio — un paso arriba del pequeño 10 yardas, todavía lo bastante compacto para vivir en un parqueo, y dimensionado para la renovación de un solo cuarto que define gran parte del trabajo que sucede por todo Bowie ahora mismo.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo. Cuando llamas, hablas con la familia que opera JP Roll-Off, no con un centro de llamadas, y hemos llevado suficientes contenedores a Bowie como para saber cómo se desarrollan de verdad estos trabajos por los vecindarios de la ciudad.
+Somos JP Roll-Off Service, una empresa familiar de acarreo. Cuando llamas, hablas con la familia que opera JP Roll-Off, y hemos llevado suficientes contenedores a Bowie como para saber cómo se desarrollan de verdad estos trabajos por los vecindarios de la ciudad.
 
 ## Qué cabe en un contenedor de 15 yardas
 
@@ -12,7 +12,7 @@ Los cuatro pies de altura de pared son la parte que la gente aprecia una vez que
 
 Bowie, más que cualquier otro pueblo del DMV, es un suburbio Levitt. El núcleo del Bowie residencial es Belair at Bowie, aproximadamente 7,500 casas de mediados de siglo casi idénticas que la firma Levitt construyó entre alrededor de 1960 y 1965 sobre la antigua Belair Estate. Esas casas se vendieron como un puñado de modelos repetidos — el Cape Cod, el Rancher, los Colonials de tres y cuatro recámaras y el Country Clubber — y seis décadas después están en su segunda o tercera ronda de renovaciones. Eso impulsa una oleada constante y sincronizada de exactamente los proyectos que un 15 yardas maneja mejor:
 
-- **Remodelación de cocina.** Sacar gabinetes originales, encimeras, pisos y tablaroca de una sola cocina de Belair llena un 15 yardas más o menos justo sin pagar por espacio que no vas a usar.
+- **Remodelación de cocina.** Sacar gabinetes originales, encimeras, pisos y tablaroca de una sola cocina de Belair llena un 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de asfalto de una sola capa en uno de estos techos de mediados de siglo cabe cómodamente — las tejas pesan, así que dinos que es un trabajo de techo cuando llames y lo cotizaremos según corresponda. Las remociones más pesadas o de varias capas pueden necesitar el siguiente tamaño, y te lo diremos directo.
 - **Vaciado de dos baños.** Azulejo, accesorios, tocadores y contrapiso de un par de baños es una carga de manual para el 15 yardas.
 - **Limpieza de sótano.** Despejar un sótano terminado o de almacenamiento — en las casas más nuevas que los tienen — antes de una remodelación o una venta.
@@ -31,4 +31,4 @@ Dónde va el contenedor depende del vecindario. En las secciones alfabéticas de
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off — no con un centro de llamadas. Dinos tu dirección en Bowie y qué estás emprendiendo, ya sea una cocina en Foxhill, un techo en Tulip Grove, un vaciado de dos baños en Mitchellville o una limpieza de sótano allá en Fairwood, y confirmaremos que el de 15 yardas es el tamaño correcto y te cotizaremos en el momento. Localízanos en el **(301) 252-3586**. Servimos a Bowie y a los códigos postales circundantes del condado de Prince George's — 20715, 20716, 20720 y 20721.
+Cuando llamas, hablas con las personas que de verdad son dueñas y operan JP Roll-Off. Dinos tu dirección en Bowie y qué estás emprendiendo, ya sea una cocina en Foxhill, un techo en Tulip Grove, un vaciado de dos baños en Mitchellville o una limpieza de sótano allá en Fairwood, y confirmaremos que el de 15 yardas es el tamaño correcto y te cotizaremos en el momento. Localízanos en el **(301) 252-3586**. Servimos a Bowie y a los códigos postales circundantes del condado de Prince George's — 20715, 20716, 20720 y 20721.

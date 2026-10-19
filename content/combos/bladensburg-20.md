@@ -1,4 +1,4 @@
-If you're cleaning out a whole house, gutting a few rooms, or tearing off a mid-size roof in Bladensburg, the 20-yard roll-off is almost always the right call. It's one of our most versatile sizes, and it's the one they rarely regret. At JP Roll-Off Service, we're a family-owned hauler, and Bladensburg is a short run for us. When you call, the family that runs JP Roll-Off answers the phone, not a call center.
+If you're cleaning out a whole house, gutting a few rooms, or tearing off a mid-size roof in Bladensburg, the 20-yard roll-off is almost always the right call. It's one of our most versatile sizes, and it's the one they rarely regret. At JP Roll-Off Service, we're a family-owned hauler, and Bladensburg is a short run for us. When you call, the family that runs JP Roll-Off answers the phone.
 
 ## What the 20-yard holds
 
@@ -33,4 +33,4 @@ If it helps to describe your spot by landmark, the Port Towns area, the Anacosti
 
 Bladensburg sits about a mile from the D.C. line, and it's a quick trip for us, so scheduling delivery and pickup is straightforward. We'll talk through where the 20-yard should land before the truck rolls out, so it shows up the first time in a spot that works for your project.
 
-If you're staring down a whole-house cleanout, a multi-room remodel, an estate clearing, or a mid-size roof in Bladensburg, the 20-yard is very likely the size you want. Call JP Roll-Off Service at (301) 252-3586 and one of us, the actual owners, will help you size the job right, walk through placement, and get you a clear price for your material, with delivery, pickup, and a 14-day rental included. No call center, no runaround, just a family business that knows these Port Town streets.
+If you're staring down a whole-house cleanout, a multi-room remodel, an estate clearing, or a mid-size roof in Bladensburg, the 20-yard is very likely the size you want. Call JP Roll-Off Service at (301) 252-3586 and one of us, the actual owners, will help you size the job right, walk through placement, and get you a clear price for your material, with delivery, pickup, and a 14-day rental included. No runaround, just a family business that knows these Port Town streets.

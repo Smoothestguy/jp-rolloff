@@ -1,12 +1,12 @@
 Fairwood is a different kind of Bowie neighborhood, and the 25-yard roll-off is built for a different kind of Fairwood job. While Bowie's older Levitt sections lean toward 60-year-old houses and tear-offs, Fairwood is a mid-2000s master-planned community — most of its homes were built between roughly 2004 and 2010 by NVHomes, Ryan Homes, and Mid-Atlantic Builders on land that was once Fairview, the historic plantation of former Maryland Governor Oden Bowie before The Rouse Company developed the old turf farm and woods. So when a 25-yard rolls out bound for a 20716 address, it is almost never headed to a tired starter home. It is headed to a major build: a home addition behind a brick-and-vinyl Colonial Revival, a whole-house remodel, a large roofing job, or a commercial cleanout. The 25-yard is our major-construction size, and in a neighborhood of large, amenity-rich homes that owners invest in rather than tear down, it earns its place.
 
-We are JP Roll-Off Service, a family-owned hauler, and Fairwood is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone — no call center, no runaround — and we have run enough containers into Bowie's newer master-planned blocks to understand how the big projects out here actually unfold.
+We are JP Roll-Off Service, a family-owned hauler, and Fairwood is an easy run via Route 197 or the BW Parkway. The family that runs JP Roll-Off answers the phone and we have run enough containers into Bowie's newer master-planned blocks to understand how the big projects out here actually unfold.
 
 ## What fits in a 25-yard dumpster
 
 The 25-yard is our major-construction size. It measures 18 ft long by 8 ft wide by 6 ft tall and holds roughly 10.5 pickup-truck loads of debris. Pricing is per material: in Fairwood a 25-yard **includes delivery, pickup on request, and a 14-day rental — priced by material, so call for a quote**. Heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container, and additional days are available for a daily charge.
 
-The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is what keeps a single container on site through a project that would otherwise force a mid-job swap — a whole-house remodel, a substantial addition, a large roof, or a full commercial clearout. The six-foot walls are tall, so for heavier or higher loads a crew may want a ramp, but there is meaningfully more room behind those walls than the mid-size containers offer.
+The jump from a 20-yard is real volume, not just a couple of extra feet of steel. That capacity is sized for a whole-house remodel, a substantial addition, a large roof, or a full commercial clearout. The six-foot walls are tall, so for heavier or higher loads a crew may want a ramp, but there is meaningfully more room behind those walls than the mid-size containers offer.
 
 One piece of advice we give every customer on this size: **measure twice before booking.** Eighteen feet of straight container, plus clearance for the truck and the rear swing door, is a long footprint. That matters more in Fairwood than in older Bowie — more on that below — so it is always worth confirming the spot before delivery day rather than after.
 
@@ -14,12 +14,12 @@ One piece of advice we give every customer on this size: **measure twice before 
 
 Fairwood's housing stock is the story here. The single-family homes are contemporary and Colonial Revival in style, commonly red brick and vinyl, typically on about quarter-acre lots, and nearly every one was delivered with a full basement — walk-out or standard — plus a gourmet kitchen and a deck. Houses this size, only fifteen to twenty years old, do not get gutted out of necessity; they get expanded and upgraded. That is what drives demand for a container this big. These are the jobs the 25-yard is built for:
 
-- **Home additions.** Bumping out the back of a quarter-acre lot or adding a room throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold — more than a smaller box can take without a second haul partway through.
+- **Home additions.** Bumping out the back of a quarter-acre lot or adding a room throws off framing lumber, old siding, and tear-out debris in the volume a 25-yard is meant to hold.
 - **Whole-house remodels.** When an owner modernizes a mid-2000s home top to bottom — kitchen, baths, flooring, and the full basement all at once — the debris adds up fast. Those full walk-out basements are a real driver here: finishing or re-finishing one means drywall, old carpet, framing, and flooring leaving the house in bulk, and a single large container beats two trips.
 - **Large roofing tear-offs.** A bigger roof on a substantial Fairwood Colonial runs heavy, so plan for shingle weight — heavy materials such as shingles are quoted separately because weight matters, and aggregates such as concrete, dirt, and brick go only in a designated 10-, 15-, or 20-yard container.
 - **Commercial cleanouts.** When a larger property or business clearout in the area throws off material in bulk, the 25-yard handles it in one go.
 
-If your Fairwood project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage or basement declutter — a 20-yard or even a 15-yard is usually the smarter spend, and we will tell you so. The 25-yard pays off when the job is genuinely big.
+If your Fairwood project is on the smaller side — a single-room redo, a bathroom refresh, a routine garage or basement declutter — a 20-yard or even a 15-yard is usually the right size, and we will tell you so. The 25-yard is the right size when the job is genuinely big.
 
 ## Local logistics: placement, permits, and drive time
 
@@ -31,4 +31,4 @@ If your Fairwood project is on the smaller side — a single-room redo, a bathro
 
 ## Talk to the family that runs the trucks
 
-When you call, you reach the people who actually own and operate JP Roll-Off, not a call center. Tell us your Fairwood address and what you are tackling — an addition behind a brick Colonial, a whole-house remodel with a full basement coming out, a large roof tear-off, or a bigger commercial cleanout — and we will confirm whether the 25-yard is the right size, talk through placement on a cul-de-sac or townhome driveway, and quote you on the spot. Reach us at **(301) 252-3586**.
+When you call, you reach the people who actually own and operate JP Roll-Off. Tell us your Fairwood address and what you are tackling — an addition behind a brick Colonial, a whole-house remodel with a full basement coming out, a large roof tear-off, or a bigger commercial cleanout — and we will confirm whether the 25-yard is the right size, talk through placement on a cul-de-sac or townhome driveway, and quote you on the spot. Reach us at **(301) 252-3586**.

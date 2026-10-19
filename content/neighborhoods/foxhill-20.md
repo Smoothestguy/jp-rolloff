@@ -1,6 +1,6 @@
 Foxhill is the "F section" of Belair at Bowie, and the street signs tell you so the moment you turn in — every street here begins with the letter F, from Foxhill Lane on out, which is exactly how locals pin down where they live inside the section. It is one of the earliest neighborhoods Levitt and Sons built in the whole Belair development, with its houses going up in the early 1960s and the section finished out by about 1964. That makes these homes 60-plus years old now, and that single fact drives most of the dumpster work we do here. Foxhill is a neighborhood of original Levitt houses coming due for their second or third real renovation — and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Foxhill is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Foxhill is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ Foxhill's homes were drawn from the handful of single-family detached models Lev
 
 Here are the jobs that come up again and again on the F-named streets:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Foxhill Levitt home between owners, or after decades of one family living in it, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing an original Foxhill Levitt home between owners, or after decades of one family living in it, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of bedrooms getting new flooring and drywall, is the classic 20-yard job in a 60-year-old Levitt home on its second or third renovation. Pulling an original Levitt kitchen and a bath or two generates exactly the debris volume a 20 was built for.
 - **Estate cleanouts.** Foxhill has held many of its original-owner families for decades. When one of those longtime homes finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical Belair-era roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

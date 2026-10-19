@@ -1,4 +1,4 @@
-Cuando un trabajo en Idlewild se vuelve lo bastante grande como para que un contenedor más pequeño signifique llamar por un segundo viaje, el roll-off de 30 yardas es la caja que quieres colocada en el parqueo. Es uno de los contenedores más grandes que manejamos —el tamaño que la gente llama la caja "comercial y de demolición"— y está hecho para demoliciones completas, escombros de obra de contratistas, transportes de desechos a granel y limpiezas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de transporte, e Idlewild —la "sección I" de finales de los años 60 del Belair at Bowie de Levitt, en la esquina noreste de la ciudad en el ZIP 20715— queda a un trayecto fácil por la Route 197 (Collington Road) o el BW Parkway. Despachamos cada mañana, con la mayoría de las entregas aquí programadas para entrega al día siguiente si ordenas antes de las 12 PM y una llamada temprana que a veces hace posible un viaje el mismo día.
+Cuando un trabajo en Idlewild se vuelve lo bastante grande como para uno de los contenedores más grandes que manejamos, el roll-off de 30 yardas es la caja que quieres colocada en el parqueo. Es uno de los contenedores más grandes que manejamos —el tamaño que la gente llama la caja "comercial y de demolición"— y está hecho para demoliciones completas, escombros de obra de contratistas, transportes de desechos a granel y limpiezas multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de transporte, e Idlewild —la "sección I" de finales de los años 60 del Belair at Bowie de Levitt, en la esquina noreste de la ciudad en el ZIP 20715— queda a un trayecto fácil por la Route 197 (Collington Road) o el BW Parkway. Despachamos cada mañana, con la mayoría de las entregas aquí programadas para entrega al día siguiente si ordenas antes de las 12 PM y una llamada temprana que a veces hace posible un viaje el mismo día.
 
 ## Qué carga el de 30 yardas
 
@@ -16,12 +16,12 @@ Idlewild también es fácil de encontrar y fácil de despachar, porque cada call
 
 ## Qué trabajos de Idlewild le quedan a este tamaño
 
-- **Demolición completa.** Bajar hasta los montantes un cansado Ardsley Cape o un rancher Buckingham de mediados de los años 60, retirar una ampliación anticuada o despejar un garaje independiente genera mucho más escombro de lo que la mayoría de los dueños espera. El de 30 yardas mantiene a una cuadrilla de demolición avanzando sin detenerse a cambiar contenedores.
+- **Demolición completa.** Bajar hasta los montantes un cansado Ardsley Cape o un rancher Buckingham de mediados de los años 60, retirar una ampliación anticuada o despejar un garaje independiente genera mucho más escombro de lo que la mayoría de los dueños espera. El de 30 yardas mantiene a una cuadrilla de demolición avanzando.
 - **Obra comercial.** Una adecuación o un cambio de inquilino a lo largo del corredor de la Route 50 o la Route 197 cerca de Idlewild genera un flujo continuo de accesorios, rejilla de techo, piso y empaques. Una caja grande mantiene el contenedor fuera de la ruta crítica.
 - **Transportes de desechos a granel.** Una limpieza de casa completa de una casa de Idlewild de dueño original y muchos años —décadas de pertenencias, electrodomésticos viejos y el contenido de un sótano y un garaje de 60 años— se acumula rápido. Catorce cargas de capacidad significan que cargas una vez y nosotros transportamos una vez.
 - **Limpiezas multifamiliares.** Renovar varias unidades a la vez, con alfombra vieja, colchones, electrodomésticos y basura de inquilinos, es exactamente el volumen para el que se hizo el de 30 yardas.
 
-Para una remodelación de una sola habitación, una remoción de techo en un Cape o una limpieza rutinaria de sótano, un 10, 15, 20 o 25 yardas casi siempre es la mejor opción en Idlewild —y en estos lotes Levitt uniformes, la caja más pequeña se asienta más fácil en el parqueo. El de 30 yardas se gana su lugar cuando la capacidad, no el presupuesto, es lo que de otro modo te costaría un segundo viaje.
+Para una remodelación de una sola habitación, una remoción de techo en un Cape o una limpieza rutinaria de sótano, un 10, 15, 20 o 25 yardas casi siempre es la mejor opción en Idlewild —y en estos lotes Levitt uniformes, la caja más pequeña se asienta más fácil en el parqueo. El de 30 yardas se gana su lugar cuando el trabajo pide esa capacidad.
 
 ## Colocación y permisos en Idlewild
 
@@ -33,6 +33,6 @@ Lo único para lo que hay que planear es la caja en sí. El de 30 yardas es un c
 
 ## Habla con la familia antes de reservar
 
-Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera —no un centro de llamadas. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Idlewild, cuánto costará y exactamente cómo lo acomodaremos en tu parqueo de la sección I según la aproximación que permita tu lote.
+Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Idlewild, cuánto costará y exactamente cómo lo acomodaremos en tu parqueo de la sección I según la aproximación que permita tu lote.
 
-Si tienes un trabajo grande en Idlewild y un contenedor más pequeño solo significaría un segundo viaje, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos un 30 yardas y lo despacharemos.
+Si tienes un trabajo grande en Idlewild, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos un 30 yardas y lo despacharemos.

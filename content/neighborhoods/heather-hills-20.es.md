@@ -1,6 +1,6 @@
 Heather Hills es la sección distinta entre las secciones de Belair at Bowie, y esa peculiaridad le da forma a cada contenedor que entregamos aquí. Construida en 1965, es la única parte de la comunidad de Levitt and Sons que queda al sur de la U.S. Route 50 — físicamente separada del resto de Belair, sin ninguna carretera que cruce la autopista y conectada a pie con el resto de Bowie solo por un puente peatonal. Puedes ubicarte con solo leer las señales de las calles: como cada sección de Belair, Heather Hills sigue la convención de Levitt de darle a cada calle la misma primera letra que la sección, así que las calles con "H" te avisan que ya llegaste. Esas casas de 1965 tienen ahora alrededor de 60 años, sobre lotes de aproximadamente un cuarto de acre sombreados por robles, y esa edad es lo que impulsa la mayor parte del trabajo de limpieza y remodelación que hacemos aquí. El contenedor roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo, y Heather Hills nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia dueña de los camiones — no un centro de llamadas, ni un servicio de contestador.
+Somos JP Roll-Off Service, una empresa familiar de acarreo, y Heather Hills nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Heather Hills se construyó sobre el mismo puñado de modelos Levitt que definie
 
 Estos son los trabajos que aparecen una y otra vez en las calles con "H":
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una casa Levitt original de Heather Hills entre dueños, o tras años de acumulación, llena un de 20 yardas justo bien sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una casa Levitt original de Heather Hills entre dueños, o tras años de acumulación, llena un de 20 yardas justo bien.
 - **Remodelaciones de varias habitaciones.** Una demolición de cocina y baños, o una serie de recámaras a las que se les pone piso y panel de yeso nuevos, es el trabajo clásico del de 20 yardas en una casa Levitt en su segunda o tercera renovación. Arrancar una cocina original más uno o dos baños genera exactamente el volumen de escombros para el que se hizo el de 20.
 - **Limpiezas de patrimonio.** Heather Hills ha conservado a muchas de las mismas familias durante décadas. Cuando una de esas casas de toda la vida cambia de dueño, el de 20 yardas maneja muebles, cajas y basura del hogar en un solo contenedor — y en un lote de un cuarto de acre, casi siempre hay lugar para él.
 - **Remociones de techo de tamaño medio.** Una remoción de techo típica de la era de Belair cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

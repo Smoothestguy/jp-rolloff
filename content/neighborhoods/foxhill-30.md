@@ -1,4 +1,4 @@
-When a job in Foxhill gets big enough that a smaller bin would only mean a second haul, the 30-yard roll-off is the box you want on the driveway. It is one of the largest containers we run, the one folks around here call the "commercial and demo" size, and it is built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Foxhill — the original "F-section" of Belair at Bowie, the patch near Foxhill Park and the Belair Mansion where every street starts with the letter F — is an easy run via Route 197 or the BW Parkway. We dispatch every morning, and most drops here are scheduled for next-day delivery when you order by 12 PM, with an early call sometimes still making a same-day run.
+When a job in Foxhill gets big enough for one of the largest containers we run, the 30-yard roll-off is the box you want on the driveway. It is one of the largest containers we run, the one folks around here call the "commercial and demo" size, and it is built for full tear-outs, contractor site debris, bulk waste, and multi-family cleanouts in a single drop and a single pickup. JP Roll-Off Service is a family-owned hauler, and Foxhill — the original "F-section" of Belair at Bowie, the patch near Foxhill Park and the Belair Mansion where every street starts with the letter F — is an easy run via Route 197 or the BW Parkway. We dispatch every morning, and most drops here are scheduled for next-day delivery when you order by 12 PM, with an early call sometimes still making a same-day run.
 
 ## What the 30-yard holds
 
@@ -14,12 +14,12 @@ That history shapes the debris. Levitt built these houses assembly-line style on
 
 ## Which Foxhill jobs suit this size
 
-- **Full demolition.** Taking one of these 60-plus-year-old Levitt ranchers or colonials down to the studs, pulling a long-ago addition, or clearing out a dated original kitchen and bath generates far more debris than most owners expect. On a slab-built house the demo runs wide rather than deep, and it throws off a continuous stream of framing, drywall, plaster, and old cabinetry. The 30-yard keeps a demo crew moving without stopping to swap containers mid-job.
-- **Commercial site work.** A contractor tear-out or tenant turnover near Foxhill produces a steady flow of fixtures, ceiling material, flooring, and packaging. One large box keeps the dumpster off the critical path instead of forcing a second haul partway through.
+- **Full demolition.** Taking one of these 60-plus-year-old Levitt ranchers or colonials down to the studs, pulling a long-ago addition, or clearing out a dated original kitchen and bath generates far more debris than most owners expect. On a slab-built house the demo runs wide rather than deep, and it throws off a continuous stream of framing, drywall, plaster, and old cabinetry. The 30-yard keeps a demo crew moving.
+- **Commercial site work.** A contractor tear-out or tenant turnover near Foxhill produces a steady flow of fixtures, ceiling material, flooring, and packaging. One large box keeps the dumpster off the critical path.
 - **Bulk waste hauls.** A whole-house clear-out of a long-held Foxhill home — decades of belongings, old appliances, and accumulated material from an original-owner property finally turning over — piles up fast. Fourteen truck-loads of capacity means you load once and we haul once.
 - **Multi-family cleanouts.** Turning over several units at once, with old carpet, mattresses, appliances, and tenant debris together, is exactly the volume the 30-yard was built to handle.
 
-For a single-room remodel or a routine garage clear-out in Foxhill, a smaller container is almost always the better fit. The 30-yard earns its keep when capacity — not budget — is the thing that would otherwise cost you a second trip.
+For a single-room remodel or a routine garage clear-out in Foxhill, a smaller container is almost always the better fit. The 30-yard earns its keep when the job calls for that much capacity.
 
 ## Placement on Foxhill's slab-era driveways
 
@@ -31,6 +31,6 @@ One small bonus for our driver: because Belair's streets are arranged by section
 
 ## Talk to the family before you book
 
-Because we are family-owned, the people who answer the phone are the family that runs it — not a call center reading from a script. You can describe your Foxhill project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material — the 14-day rental is included, with heavy material quoted separately by weight and pickup scheduled on request — and exactly how we will fit it onto an original slab-era driveway off one of the F streets.
+Because we are family-owned, the people who answer the phone are the family that runs it. You can describe your Foxhill project — a full Levitt gut job, a contractor tear-out, a bulk haul, or a multi-unit cleanout — and get a straight answer on whether the 30-yard is the right size, what it will cost for your material — the 14-day rental is included, with heavy material quoted separately by weight and pickup scheduled on request — and exactly how we will fit it onto an original slab-era driveway off one of the F streets.
 
-If you have a big job in Foxhill and a smaller bin would only mean a second haul, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.
+If you have a big job in Foxhill, call JP Roll-Off Service at **(301) 252-3586**. We will get a 30-yard scheduled and dispatched in the morning.

@@ -1,6 +1,6 @@
 Fairwood is one of Bowie's newer neighborhoods, a master-planned community built largely between 2004 and 2010 by builders like NVHomes, Ryan Homes, and Mid-Atlantic Builders on the old Fairview land that once belonged to former Maryland Governor Oden Bowie. That history gives Fairwood a distinct identity inside Prince George's County — but for our purposes, the detail that matters most is the construction era. These are mid-2000s homes with full basements, gourmet kitchens, and decks, sitting on quarter-acre lots along sidewalk-lined, cul-de-sac streets. Twenty years on, those homes are now hitting their first big wave of basement finishes and whole-home remodels — and the 20-yard roll-off is the size most of those projects land on.
 
-We are JP Roll-Off Service, a family-owned hauler, and Fairwood is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Fairwood is an easy run for us by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -14,7 +14,7 @@ The single biggest driver of dumpster work in Fairwood is the full basement. Nea
 
 Here are the jobs that come up again and again across Fairwood:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing out a Fairwood home between owners, or before a top-to-bottom refresh, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role — it is even nicknamed the "whole-house cleanout" size. Clearing out a Fairwood home between owners, or before a top-to-bottom refresh, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in a mid-2000s home reaching the age where finishes start to date. Pulling a builder-grade gourmet kitchen and a bath or two generates exactly the debris volume a 20 was built for.
 - **Estate cleanouts.** When a longtime Fairwood home finally changes hands, the 20-yard handles furniture, boxes, and household debris in a single container, basement included.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on one of these contemporary Colonial Revival homes fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

@@ -1,6 +1,6 @@
 Woodmore North es uno de los enclaves más nuevos del norte de Bowie — una subdivisión establecida en el ZIP 20720 que se construyó aproximadamente entre 2002 y 2011, anclada por Woodmore North Boulevard y ligada a la comunidad Stewart's Landing. Son casas unifamiliares grandes, comúnmente en el rango de 5,000 a 8,400 pies cuadrados, con cuatro a seis recámaras, sótanos terminados y parqueos privados largos en lotes que a menudo rondan los tres cuartos de acre. Esa combinación — casas grandes, lotes grandes, una época de construcción de los 2000 que ahora alcanza su primera ola real de renovación — es exactamente la razón por la que el roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de los proyectos aquí.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar, y Woodmore North nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia que es dueña de los camiones — no un centro de llamadas, ni una cadena nacional que envía tu dirección a un desconocido.
+Somos JP Roll-Off Service, un transportista de empresa familiar, y Woodmore North nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te atiende la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Las casas aquí son grandes y ya tienen edad suficiente — más de veinte años
 
 Estos son los trabajos que surgen una y otra vez por todo Woodmore North:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una de estas casas de 5,000 a 8,400 pies cuadrados entre dueños, o antes de una renovación de arriba a abajo, llena un contenedor de 20 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una de estas casas de 5,000 a 8,400 pies cuadrados entre dueños, o antes de una renovación de arriba a abajo, llena un contenedor de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Una actualización de cocina y baños, o una serie de habitaciones que reciben pisos y tablaroca nuevos, es el trabajo clásico de 20 yardas en una casa de los 2000 que llega a la edad en que los acabados de obra empiezan a verse anticuados. Con planos de cuatro a seis baños aquí, una renovación de varias habitaciones genera volumen real.
 - **Limpiezas de patrimonio.** Cuando una casa de Woodmore North de toda la vida finalmente cambia de manos, el de 20 yardas maneja muebles, cajas y basura del hogar en un solo contenedor, sótano terminado incluido.
 - **Remociones de techo de tamaño medio.** Una remoción de techo de asfalto de una sola capa en una de estas casas de varios pisos cabe cómodamente; la renta de 14 días cubre un techo típico de Woodmore North, y como las tejas son densas, avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

@@ -6,7 +6,7 @@ We are JP Roll-Off Service, a family-owned hauler, and Pointer Ridge is an easy 
 
 The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall and holds about seven pickup-truck loads of debris. Pricing is per material — the 15-yard **includes delivery, pickup, and a 14-day rental, priced by what you are throwing out, so call for a quote**. Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters. Pickup is on request — just call to schedule the haul.
 
-We call this the "single-room reno" size, and it earns that name on these P-streets. The 15 is the in-between container — bigger than a 10-yard quick cleanup, but still short and low enough to stay driveway-friendly. That matters less for clearance here than it does in Bowie's tighter townhouse enclaves, because Pointer Ridge homes sit on roughly third-of-an-acre lots with private driveways and room to spare. What the 15 really does on a lot this size is keep you from overpaying: it is sized to one defined project rather than a whole-house overhaul, so you are not renting empty air in a 20- or 30-yard box for a job that fills half of it.
+We call this the "single-room reno" size, and it earns that name on these P-streets. The 15 is the in-between container — bigger than a 10-yard quick cleanup, but still short and low enough to stay driveway-friendly. That matters less for clearance here than it does in Bowie's tighter townhouse enclaves, because Pointer Ridge homes sit on roughly third-of-an-acre lots with private driveways and room to spare. What the 15 really does on a lot this size is match the container to the job: it is sized to one defined project rather than a whole-house overhaul, so a 20- or 30-yard box is more than a job like that needs.
 
 So the 15 fits on the scope, not the squeeze. If you are gutting an entire 1970s rambler down to the studs or clearing a full estate turnover, step up to a 20. For one room, one roof, or one cleanout in a Pointer Ridge home, the 15 is the one we drop most often.
 
@@ -14,7 +14,7 @@ So the 15 fits on the scope, not the squeeze. If you are gutting an entire 1970s
 
 Because the housing stock here is original 1970s and '80s construction — ranches, ramblers, and Colonials now four and five decades old — the work that comes up is aging-home modernization, not new-build debris. These are the homeowners hitting the renovation years all at once, and the 15-yard is sized right for the projects that take on one part of the house at a time:
 
-- **Kitchen remodel.** Tearing out the original cabinets, counters, flooring, and a wall of dated drywall from a Pointer Ridge kitchen fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original cabinets, counters, flooring, and a wall of dated drywall from a Pointer Ridge kitchen fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over a rambler or Colonial roof span sits comfortably in this size — heavy enough that we quote it separately, contained enough to stay in one box.
 - **Two-bath gut.** Pulling tile, vanities, tubs, and subfloor from a pair of bathrooms in a 40-to-50-year-old home is a classic 15-yard job, common as these houses move into their second or third round of updates.
 - **Basement cleanout.** Clearing decades of accumulation, old paneling, and carpet from a lower level lands neatly in a 15 — a frequent need as long-held Pointer Ridge homes change hands or get refreshed.

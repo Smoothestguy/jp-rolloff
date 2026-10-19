@@ -1,6 +1,6 @@
 Belair Town is one of the few dense, shared-wall enclaves inside Levitt and Sons' Belair at Bowie — the firm's fourth and final postwar planned community. While most of Belair filled in with detached ramblers and split-levels, Belair Town went up as roughly 300 townhouse units, built in two phases between 1968 and 1970 and flanking the stores on the north side of Annapolis Road (MD 450). Those townhomes are over 50 years old now, and that is exactly why the 20-yard roll-off is the size most projects here end up needing. It is the dumpster that handles a real renovation or a full cleanout without overwhelming the tight frontages and single assigned parking spaces that define this neighborhood.
 
-We are JP Roll-Off Service, a family-owned hauler, and Belair Town is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks — not a call center, not a dispatcher reading off a script.
+We are JP Roll-Off Service, a family-owned hauler, and Belair Town is an easy run for us by way of Route 197 or the BW Parkway. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -10,16 +10,16 @@ Those four-foot walls matter more than people expect. The walls are low enough t
 
 ## Why the 20-yard fits Belair Town specifically
 
-Belair Town's townhomes are modest by square footage — roughly 918 to 1,538 square feet with two or three bedrooms — but they are now more than 50 years old, and that late-1960s Levitt-era construction is squarely in the window where original kitchens, baths, basements, and roofs all come due at once. When an owner finally takes one of these units down to the studs, or a family clears out a longtime home for turnover, the debris adds up fast even in a smaller footprint. A single-bath swap might only need a 10-yard, but the projects people actually run in Belair Town tend to be bigger than that.
+Belair Town's townhomes are modest by square footage — roughly 918 to 1,538 square feet with two or three bedrooms — but they are now more than 50 years old, and that late-1960s Levitt-era construction is squarely in the window where original kitchens, baths, basements, and roofs all come due at once. When an owner finally takes one of these units down to the studs, or a family clears out a longtime home for turnover, the debris adds up fast even in a smaller footprint. A single-bath remodel might only need a 10-yard, but the projects people actually run in Belair Town tend to be bigger than that.
 
 Here are the jobs that come up again and again on these blocks:
 
-- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing an original Belair Town townhome between owners, or after decades of accumulation, fills a 20-yard about right without paying for space you will not use. Furniture, boxes, old carpet, and household debris all go in one container.
+- **Whole-house cleanouts.** This is the 20-yard's signature role. Clearing an original Belair Town townhome between owners, or after decades of accumulation, fills a 20-yard about right. Furniture, boxes, old carpet, and household debris all go in one container.
 - **Multi-room remodels.** Modernizing a 50-plus-year-old townhome usually means hitting the kitchen and a bath or two in one push. The drywall, tile, cabinetry, and trim debris from a multi-room gut on a 1,000-to-1,500-square-foot unit is exactly the volume a 20 was built to hold.
 - **Estate cleanouts.** Belair Town has held many of the same families since the units were new around 1969 and 1970. When one of those longtime homes changes hands, the 20-yard handles a full clear-out in a single drop.
 - **Mid-size roofing tear-offs.** A single-layer asphalt tear-off on a townhome roof fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly. Because the units share walls, we will talk through staging so the container serves your section cleanly.
 
-If your project is smaller — a single bathroom, a closet purge, a few rooms of flooring — a 15-yard may serve you better and save you a little. If you are combining a gut renovation with a basement clear-out and a roof, we will talk through whether a 30 makes more sense. Tell us the address and the scope and we will steer you straight. We would rather size it right than oversell you.
+If your project is smaller — a single bathroom, a closet purge, a few rooms of flooring — a 15-yard may serve you better. If you are combining a gut renovation with a basement clear-out and a roof, we will talk through whether a 30 makes more sense. Tell us the address and the scope and we will steer you straight. We would rather size it right than oversell you.
 
 ## Placement, permits, and the parking reality
 

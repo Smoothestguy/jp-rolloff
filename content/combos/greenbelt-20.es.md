@@ -1,6 +1,6 @@
 Greenbelt no es un pueblo que puedas leer como un suburbio típico, y eso cambia cómo se coloca un roll-off aquí. El núcleo histórico, Old Greenbelt, es un pueblo del New Deal declarado National Historic Landmark — cerca de 1,600 casas adosadas cooperativas propiedad de Greenbelt Homes, Inc. (GHI), construidas por el gobierno federal a partir de 1936 y 1937, con otra ola de unidades de armazón de madera de la época de defensa en 1941 y 1942. Son casas adosadas dispuestas en hileras de dos a ocho, organizadas alrededor de patios interiores compartidos del "lado jardín", con los estacionamientos, las áreas de basura y los servicios empujados al borde exterior de cada agrupación. El Greenbelt más nuevo es otro mundo de nuevo — los condominios y casas adosadas de los años 1970 a 1990 de Greenbelt East y Greenbriar, y las casas adosadas de Ryan Homes de la década de 2010 de Greenbelt Station. A lo largo de todo ello, la de 20 yardas es el tamaño en el que terminan aterrizando la mayoría de los proyectos de casa completa, y es una de las más versátiles que dejamos aquí.
 
-Somos JP Roll-Off Service, una empresa familiar de transporte, y Greenbelt nos queda a un trayecto corto, así que tu contenedor no anda lejos. Cuando llamas, hablas con la familia que es dueña de los camiones, no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de transporte, y Greenbelt nos queda a un trayecto corto, así que tu contenedor no anda lejos. Cuando llamas, hablas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -12,7 +12,7 @@ Esos cuatro pies de altura de pared son la parte que la gente agradece. La caja 
 
 Este es el tamaño que la gente elige cuando el trabajo es de verdad pero está contenido a una sola casa. Por Greenbelt, eso significa que algunos trabajos surgen una y otra vez:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido de la de 20 yardas. Despejar una casa entre dueños, o tras años de acumulación, llena una de 20 yardas más o menos justo sin que pagues por espacio que no usarás.
+- **Limpiezas de casa completa.** Este es el papel más conocido de la de 20 yardas. Despejar una casa entre dueños, o tras años de acumulación, llena una de 20 yardas más o menos justo.
 - **Remodelaciones de varias habitaciones.** Un vaciado de cocina y baños, o una serie de habitaciones a las que les ponen pisos y panel de yeso nuevos, es el trabajo clásico de la de 20 yardas — sobre todo en las casas adosadas más grandes de Greenbelt Station que terminan un sótano o en un condominio de Greenbriar que se rehace.
 - **Limpiezas de patrimonio.** Cuando una casa familiar de muchos años cambia de manos, la de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción típica de techo unifamiliar o de casa adosada cabe con comodidad; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

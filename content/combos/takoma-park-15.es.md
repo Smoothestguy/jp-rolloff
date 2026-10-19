@@ -1,6 +1,6 @@
 La mayor parte del trabajo que llena un roll-off en Takoma Park no es construcción nueva — es una habitación a la vez dentro de una casa centenaria. La cocina que por fin pierde sus gabinetes de los años 80, un techo desgastado que se remueve hasta la cubierta, un par de baños anticuados destripados hasta los pernos, o un sótano despejado antes de un trabajo de acabado. Ahí es exactamente donde el de 15 yardas se gana su lugar. Es el tamaño intermedio: un paso arriba del pequeño de 10 yardas, todavía lo bastante compacto para vivir en un parqueo, y dimensionado para la renovación de una sola habitación que define gran parte del trabajo que ocurre en este viejo suburbio de tranvía.
 
-Somos JP Roll-Off Service, una empresa familiar. Cuando llamas, hablas con la familia que opera JP Roll-Off, no con un centro de llamadas, y Takoma Park está a un trayecto corto para nosotros — tu contenedor no está muy lejos.
+Somos JP Roll-Off Service, una empresa familiar. Cuando llamas, hablas con la familia que opera JP Roll-Off, y Takoma Park está a un trayecto corto para nosotros — tu contenedor no está muy lejos.
 
 ## Qué cabe en un contenedor de 15 yardas
 
@@ -12,7 +12,7 @@ Cuatro pies de altura de pared es la parte que la gente aprecia una vez que empi
 
 Takoma Park es uno de los suburbios de tranvía planificados más antiguos del área de Washington, fundado en 1883, y su distrito histórico alberga más de 600 edificios contribuyentes que datan de las décadas de 1880 a 1930. El resultado práctico es que los proyectos de roll-off aquí son desproporcionadamente renovaciones y ampliaciones a casas centenarias en lugar de construcciones desde cero. El parque habitacional dominante es de finales del estilo victoriano y de principios del siglo XX — victorianos Queen Anne y Stick/Shingle con carpintería ornamentada y porches al frente, Foursquares de estilo Colonial Revival, y bungalows Craftsman construidos en su mayoría en los años 20 o antes. Esas casas más antiguas generan exactamente el trabajo de una sola habitación para el que está construido el de 15 yardas.
 
-- **Remodelación de cocina.** Sacar gabinetes, encimeras, pisos y yeso o paneles de yeso de una cocina llena un contenedor de 15 yardas más o menos justo, sin pagar por espacio que no usarás.
+- **Remodelación de cocina.** Sacar gabinetes, encimeras, pisos y yeso o paneles de yeso de una cocina llena un contenedor de 15 yardas más o menos justo.
 - **Remoción de techo.** Una remoción de techo de asfalto de una sola capa en una casa típica de Takoma Park cabe cómodamente — las tejas pesan, así que dinos que es un trabajo de techo cuando llames y lo cotizaremos según corresponda. Las remociones más pesadas o de varias capas pueden necesitar el siguiente tamaño, y te lo diremos con franqueza.
 - **Destripado de dos baños.** El azulejo, los accesorios, los tocadores y el subpiso de un par de baños es una carga de libro de texto para el de 15 yardas — y común en casas donde el cableado knob-and-tube y el yeso viejo salen al mismo tiempo.
 - **Limpieza de sótano.** Despejar un nivel inferior de almacenamiento o terminado antes de una remodelación o una venta.
@@ -35,4 +35,4 @@ En **Old Takoma**, el corazón comercial histórico a lo largo de Carroll y Laur
 
 ## Habla con la familia que maneja los camiones
 
-Cuando llamas, hablas con las personas que realmente son dueñas y operan JP Roll-Off — no con un centro de llamadas. Dinos tu dirección en Takoma Park y qué estás enfrentando, ya sea una remodelación de cocina en Old Takoma, una remoción de techo en un victoriano de North Takoma, un destripado de dos baños en Hampshire Knolls, o una limpieza de sótano cerca del corredor de Maple Avenue, y confirmaremos que el de 15 yardas es el tamaño correcto, hablaremos de una colocación segura para los árboles, y te cotizaremos en el momento. Comunícate con nosotros al **(301) 252-3586**.
+Cuando llamas, hablas con las personas que realmente son dueñas y operan JP Roll-Off. Dinos tu dirección en Takoma Park y qué estás enfrentando, ya sea una remodelación de cocina en Old Takoma, una remoción de techo en un victoriano de North Takoma, un destripado de dos baños en Hampshire Knolls, o una limpieza de sótano cerca del corredor de Maple Avenue, y confirmaremos que el de 15 yardas es el tamaño correcto, hablaremos de una colocación segura para los árboles, y te cotizaremos en el momento. Comunícate con nosotros al **(301) 252-3586**.

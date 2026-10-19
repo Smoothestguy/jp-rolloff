@@ -15,7 +15,7 @@ This container shines on the projects that come up most often in this town's old
 - **Two-bath gut.** Tile, vanities, tubs, subfloor, and the old plaster walls behind them are exactly the volume this can was built for.
 - **Basement cleanout.** Clearing out a finished or storage basement, including old paneling, carpet, and accumulated contents, is a clean fit.
 
-Many of the homes in the Riverdale Park Historic District, listed on the National Register in 2002, are larger 2.5-story wood-frame houses, Queen Annes, Colonial Revivals, and Craftsman homes. Those generate bigger interior tear-out volumes than you'd guess from the curb. If your project is one of those full-house jobs, it's worth a quick conversation about whether the 15 or the next size up is the better value.
+Many of the homes in the Riverdale Park Historic District, listed on the National Register in 2002, are larger 2.5-story wood-frame houses, Queen Annes, Colonial Revivals, and Craftsman homes. Those generate bigger interior tear-out volumes than you'd guess from the curb. If your project is one of those full-house jobs, it's worth a quick conversation about whether the 15 or the next size up is the right fit.
 
 ## The flood-cleanout reality here
 
@@ -29,7 +29,7 @@ Placement is the first thing to sort out. If the dumpster goes on your own drive
 
 Driveway space is worth thinking through ahead of time given how the town is built. Lots in the original sections tend to have narrow, consistent frontages and shorter driveways, and parts of town near the Anacostia floodplain butt up against reserved parkland and the Northeast Branch Trail, which limits how lots are arranged. We've dropped cans all over Riverdale Park, from the historic blocks around the Riversdale Mansion to the newer townhomes and apartments near The Station at Riverdale Park development by the Whole Foods and the MARC stop, so if you're unsure where the can will fit, tell us about the spot and we'll help you plan it.
 
-The good news on timing: we're close. Riverdale Park sits just inside the Beltway, so most addresses are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. Being family-owned and local means we're not routing your job through a regional call center; you're talking to the people who actually run the trucks.
+The good news on timing: we're close. Riverdale Park sits just inside the Beltway, so most addresses are scheduled for next-day delivery when you order by 12 PM, and an early call may still make a same-day run. Being family-owned and local means you're talking to the people who actually run the trucks.
 
 ## Ready when you are
 

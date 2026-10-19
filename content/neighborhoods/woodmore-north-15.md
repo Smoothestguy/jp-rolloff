@@ -8,13 +8,13 @@ The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall and holds about seven 
 
 We call this the "single-room reno" size, and it is the in-between container — bigger than a 10-yard quick cleanup, but still short and low enough to stay driveway-friendly. In a neighborhood like Woodmore North, that driveway question is almost always an easy one. With lots around three-quarters of an acre and frequent long private driveways, a 15-yard stages on your own pad with room to spare — no need to put it anywhere near a city street. The compact 16-foot footprint also means it leaves plenty of the driveway open for contractor trucks and daily comings and goings, which matters on a home where the renovation may run for weeks.
 
-So the 15 fits on two counts: it swallows a contained, one-room project inside one of these large homes, and it stages cleanly on the kind of driveway Woodmore North homes have. If you are taking on a whole-house gut or clearing an entire estate at once, you may want to step up to a 25 or 30, which these big lots have no trouble accommodating. But for a single defined project, the 15 is the right-sized tool — you are not paying for air on a container half-full.
+So the 15 fits on two counts: it swallows a contained, one-room project inside one of these large homes, and it stages cleanly on the kind of driveway Woodmore North homes have. If you are taking on a whole-house gut or clearing an entire estate at once, you may want to step up to a 25 or 30, which these big lots have no trouble accommodating. But for a single defined project, the 15 is the right-sized tool.
 
 ## Which Woodmore North projects suit the 15-yard
 
 Because Woodmore North homes are large and now twenty-plus years into their lifespan, the work here tends to be the first serious round of updates on homes that were high-spec to begin with. A 15-yard is built for exactly that: the larger debris of one part of a big house at a time.
 
-- **Kitchen remodel.** Tearing out the original early-2000s cabinets, counters, and flooring from a Woodmore North kitchen — drywall included — fills a 15-yard about right, without paying for space you will not use.
+- **Kitchen remodel.** Tearing out the original early-2000s cabinets, counters, and flooring from a Woodmore North kitchen — drywall included — fills a 15-yard about right.
 - **Roofing tear-off.** A single-layer asphalt tear-off over one of these multi-story homes sits comfortably in this size.
 - **Two-bath gut.** With four to six baths in many of these homes, pulling tile, vanities, tubs, and subfloor from a pair of them is a classic 15-yard job on a home getting its first real refresh.
 - **Basement cleanout.** This is a natural Woodmore North driver. Nearly every home here has a finished basement, and clearing or reworking one — old carpet, framing, drywall, accumulated storage — lands neatly in a 15.

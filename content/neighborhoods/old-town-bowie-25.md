@@ -13,7 +13,7 @@ This size makes sense for the larger projects that the district's aging frame ho
 - **Large roofing tear-offs** — multiple layers of shingles stripped off a steep-pitched older roof, which gets heavy quickly (shingle weight is quoted separately because weight matters).
 - **Commercial cleanouts** — tenant turnovers and building clear-outs along the 9th Street commercial spine.
 
-If your job is smaller — a single room, a bathroom, a one-layer roof, or a garage purge — we'd rather steer you toward a 10-, 15-, or 20-yard can so you're not paying for air. The honest answer in this neighborhood is to measure twice before booking the big one. Call us and describe the project, and we'll tell you straight whether the 25 is the right fit.
+If your job is smaller — a single room, a bathroom, a one-layer roof, or a garage purge — we'd rather steer you toward a 10-, 15-, or 20-yard can. The honest answer in this neighborhood is to measure twice before booking the big one. Call us and describe the project, and we'll tell you straight whether the 25 is the right fit.
 
 ## Tight lots and narrow streets: placement here matters
 
@@ -33,4 +33,4 @@ It's also worth noting the district is on the upswing. A city-backed revitalizat
 
 We dispatch every morning, and Old Town Bowie is an easy run up Route 197 or the BW Parkway. Because we're close, most addresses here are scheduled for next-day delivery when you order by 12 PM — and if you call early and we have a container free, an early call may still make a same-day run. We dropped the cookie-cutter approach a long time ago: every quote is for your specific lot and your specific project.
 
-Being family-owned means when you call, you reach the people who actually own the trucks. No call center, no runaround — just a straight answer about size, price, and where the box should go. If you're planning an addition, a whole-house remodel, a big roofing job, or a commercial cleanout in Old Town Bowie and you think the 25-yard is your size, give us a ring at **(301) 252-3586**. We'll help you confirm it fits your lot, give you the per-material price, and get it dropped — usually the next day.
+Being family-owned means when you call, you reach the people who actually own the trucks. Just a straight answer about size, price, and where the box should go. If you're planning an addition, a whole-house remodel, a big roofing job, or a commercial cleanout in Old Town Bowie and you think the 25-yard is your size, give us a ring at **(301) 252-3586**. We'll help you confirm it fits your lot, give you the per-material price, and get it dropped — usually the next day.

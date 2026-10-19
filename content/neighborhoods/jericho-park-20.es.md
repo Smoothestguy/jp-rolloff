@@ -1,6 +1,6 @@
 Jericho Park se encuentra en el extremo norte de Bowie, construido alrededor de un parque municipal de más de 60 acres y flanqueado por casas suburbanas de mediados de siglo y construcciones más nuevas estilo farmhouse cerca de Bowie State University. Es un tipo de Bowie distinto al de las subdivisiones Levitt apretadas del sur: aquí los lotes son grandes, los parqueos son largos, y el vecindario se funde con las áreas naturales a lo largo del río Patuxent. En parcelas como estas, con casas más viejas y espacio para trabajar, el roll-off de 20 yardas es el tamaño en el que la mayoría de los proyectos terminan aterrizando. Es el contenedor que se traga una limpieza de casa completa o una verdadera remodelación de varias habitaciones sin abrumar un parqueo, y es uno de nuestros tamaños más versátiles, y uno que rara vez cuestionan.
 
-Somos JP Roll-Off Service, un transportista de empresa familiar, y Jericho Park nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te comunicas con la familia que es dueña de los camiones, no con un call center ni con un despachador leyendo un guion.
+Somos JP Roll-Off Service, un transportista de empresa familiar, y Jericho Park nos queda a un trayecto fácil por la Route 197 o la BW Parkway. Cuando llamas, te comunicas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,12 +14,12 @@ El inventario de vivienda de Jericho Park es una mezcla de casas unifamiliares d
 
 Estos son los trabajos que surgen una y otra vez en estas cuadras:
 
-- **Limpiezas de casa completa.** Este es el papel insignia del de 20 yardas. Vaciar una casa de mediados de siglo en Jericho Park entre dueños, o tras décadas de una sola familia viviendo en ella, llena un 20 yardas casi a la medida sin pagar por espacio que no usarás. Muebles, cajas, alfombra vieja y basura del hogar van todos en un solo contenedor.
+- **Limpiezas de casa completa.** Este es el papel insignia del de 20 yardas. Vaciar una casa de mediados de siglo en Jericho Park entre dueños, o tras décadas de una sola familia viviendo en ella, llena un 20 yardas casi a la medida. Muebles, cajas, alfombra vieja y basura del hogar van todos en un solo contenedor.
 - **Remodelaciones de varias habitaciones.** Actualizar una casa de mediados de siglo normalmente significa atacar la cocina y uno o dos baños de una vez. La tablaroca, el azulejo, los gabinetes y los escombros de molduras de un destripe de varias habitaciones es exactamente el volumen que un 20 fue hecho para aguantar.
 - **Limpiezas de patrimonio.** Muchas casas de Jericho Park han albergado a las mismas familias por mucho tiempo. Cuando una de esas propiedades de toda la vida cambia de dueño, el de 20 yardas maneja un vaciado completo (casa y a menudo garaje) en una sola entrega.
 - **Remociones de techo de tamaño medio.** Una remoción de asfalto de una sola capa en un techo típico de mediados de siglo cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.
 
-Si tu proyecto es más pequeño (un solo baño, una purga de clóset, unas cuantas habitaciones de piso), un 15 yardas puede servirte mejor y ahorrarte un poco. Y como Jericho Park tiene los lotes grandes y las casas más viejas y personalizadas que generan trabajo más pesado, muchos proyectos aquí superan al 20: una renovación de destripe combinada con un vaciado de sótano, una ampliación de la casa, o una limpieza completa de terreno y lote a menudo apunta hacia un 25 o un 30 yardas. Dinos la dirección y el alcance y te orientaremos bien. Preferimos darte el tamaño correcto que venderte de más.
+Si tu proyecto es más pequeño (un solo baño, una purga de clóset, unas cuantas habitaciones de piso), un 15 yardas puede servirte mejor. Y como Jericho Park tiene los lotes grandes y las casas más viejas y personalizadas que generan trabajo más pesado, muchos proyectos aquí superan al 20: una renovación de destripe combinada con un vaciado de sótano, una ampliación de la casa, o una limpieza completa de terreno y lote a menudo apunta hacia un 25 o un 30 yardas. Dinos la dirección y el alcance y te orientaremos bien. Preferimos darte el tamaño correcto que venderte de más.
 
 ## Colocación, permisos y la ventaja del parqueo largo
 

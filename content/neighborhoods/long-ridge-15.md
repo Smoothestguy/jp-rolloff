@@ -1,12 +1,12 @@
 If you are taking apart one room of a Long Ridge home — a kitchen, a pair of baths, a basement — the 15-yard roll-off is usually the right call. It is the in-between size: bigger than a 10 but still driveway-friendly for most houses. That matters here, because Long Ridge is not a typical Bowie section. It is one of the last "L"-lettered sections Levitt & Sons finished in Belair at Bowie, built around 1964 to 1965, and it was constructed almost entirely with one model — the Country Clubber, Levitt's largest and most expensive Bowie house. So while the homes are big, the work usually arrives one room at a time, and the 15-yard is built for exactly that rhythm.
 
-We are JP Roll-Off Service, a family-owned hauler, and Long Ridge is an easy run by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks — the family answers the phone, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and Long Ridge is an easy run by way of Route 197 or the BW Parkway. When you call, you get the family that owns the trucks.
 
 ## What fits in a 15-yard dumpster
 
 The 15-yard measures 16 ft long by 8 ft wide by 4 ft tall and holds roughly seven pickup-truck loads of debris. Pricing is per material — construction debris in a 15-yard includes delivery, pickup on request, and a **14-day rental** — priced by material, so call for a quote (other materials are priced separately, and aggregates are only available in the 10, 15, and 20). Additional days are available for a daily charge, and dense or heavy materials such as concrete, dirt, brick and shingles are quoted separately because weight matters.
 
-The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters when you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to finish a real single-room job. That is why the 15 is known as the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 would leave you paying for air.
+The four-foot wall height is the quiet advantage of this size. The sides are low enough to pitch debris over the rail without a ramp, which matters when you are carrying load after load out of a kitchen or up from a basement. But there is still enough volume to finish a real single-room job. That is why the 15 is known as the "single-room reno" size — the one to reach for when a 10-yard feels a touch tight but a 20 is more than the job needs.
 
 A word of honesty, though, specific to this section: because Long Ridge is wall-to-wall Country Clubbers, a lot of the work here is *not* single-room. Whole-house and multi-room renovations of these big two-story Colonials are common, and those skew toward a 20 or a 30. We will say so if that is your situation. The 15 is the right tool when you are disciplined about one room or one system at a time.
 

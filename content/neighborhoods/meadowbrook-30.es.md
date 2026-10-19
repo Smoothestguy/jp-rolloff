@@ -1,4 +1,4 @@
-Cuando un trabajo en Meadowbrook se vuelve lo bastante grande como para que un contenedor más pequeño signifique llamar por un segundo viaje, el roll-off de 30 yardas es la caja que quieres en el parqueo. Es uno de los contenedores más grandes que manejamos — el que la gente llama el tamaño "comercial y de demolición" — y está hecho para demoliciones completas, escombros de obra de contratistas, desperdicio en volumen y limpiezas de multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de transporte, y Meadowbrook — la "sección M" de mediados de los años 60 del Belair at Bowie de Levitt, al norte de la Route 197 (Collington Road) en el código postal 20716 — queda a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos cada mañana, y la mayoría de las direcciones de aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM, con una llamada temprana logrando a veces una entrega el mismo día.
+Cuando un trabajo en Meadowbrook se vuelve lo bastante grande como para uno de los contenedores más grandes que manejamos, el roll-off de 30 yardas es la caja que quieres en el parqueo. Es uno de los contenedores más grandes que manejamos — el que la gente llama el tamaño "comercial y de demolición" — y está hecho para demoliciones completas, escombros de obra de contratistas, desperdicio en volumen y limpiezas de multifamiliares en una sola entrega y una sola recogida. JP Roll-Off Service es una empresa familiar de transporte, y Meadowbrook — la "sección M" de mediados de los años 60 del Belair at Bowie de Levitt, al norte de la Route 197 (Collington Road) en el código postal 20716 — queda a un trayecto fácil por la Route 197 o la BW Parkway. Despachamos cada mañana, y la mayoría de las direcciones de aquí se programan para entrega al día siguiente si ordenas antes de las 12 PM, con una llamada temprana logrando a veces una entrega el mismo día.
 
 ## Qué sostiene el de 30 yardas
 
@@ -14,12 +14,12 @@ Meadowbrook es fácil de encontrar y fácil de despachar porque cada calle de la
 
 ## Qué trabajos de Meadowbrook le quedan a este tamaño
 
-- **Demolición completa.** Bajar una Cape o Rancher cansada de los años 60 hasta los travesaños, quitar una ampliación anticuada, o despejar una cochera independiente genera muchos más escombros de los que la mayoría de los dueños espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento sin detenerse a cambiar contenedores.
+- **Demolición completa.** Bajar una Cape o Rancher cansada de los años 60 hasta los travesaños, quitar una ampliación anticuada, o despejar una cochera independiente genera muchos más escombros de los que la mayoría de los dueños espera. El de 30 yardas mantiene a una cuadrilla de demolición en movimiento.
 - **Obra comercial.** Una construcción o cambio de inquilino en el corredor de la Route 197 cerca de Meadowbrook genera un flujo continuo de accesorios, rejilla de techo, pisos y empaques. Una caja grande mantiene el contenedor fuera del camino crítico.
 - **Acarreos de desperdicio en volumen.** Una limpieza de casa completa de una casa de Meadowbrook conservada por mucho tiempo, de dueño original — décadas de pertenencias, electrodomésticos viejos, y el contenido de un sótano y cochera de 60 años — se acumula rápido. Catorce cargas de camioneta de capacidad significan que cargas una vez y nosotros acarreamos una vez.
 - **Limpiezas de multifamiliares.** Cambiar varias unidades a la vez, con alfombra vieja, colchones, electrodomésticos y escombros de inquilinos, es exactamente el volumen para el que está hecho el de 30 yardas.
 
-Para una remodelación de una sola habitación, una remoción de techo en una Cape, o una limpieza rutinaria de sótano, un 10, 15, 20 o 25 yardas casi siempre es la mejor opción en Meadowbrook — y en estos lotes compactos, la caja más pequeña también es más fácil de acomodar en un parqueo. El de 30 yardas se gana su lugar cuando la capacidad, no el presupuesto, es lo que de otro modo te costaría un segundo viaje.
+Para una remodelación de una sola habitación, una remoción de techo en una Cape, o una limpieza rutinaria de sótano, un 10, 15, 20 o 25 yardas casi siempre es la mejor opción en Meadowbrook — y en estos lotes compactos, la caja más pequeña también es más fácil de acomodar en un parqueo. El de 30 yardas se gana su lugar cuando el trabajo pide esa capacidad.
 
 ## Colocación y permisos en Meadowbrook
 
@@ -31,6 +31,6 @@ Lo único que hay que planear es la caja misma. El de 30 yardas es un contenedor
 
 ## Habla con la familia antes de reservar
 
-Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera — no un centro de llamadas. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Meadowbrook, cuánto costará, y exactamente cómo lo acomodaremos en tu parqueo de la sección M según la pista de aproximación que permita tu lote.
+Como somos una empresa familiar, las personas que contestan el teléfono son la familia que la opera. Puedes describir tu demolición, tu obra o tu limpieza y obtener una respuesta directa sobre si el de 30 yardas es el adecuado para tu trabajo en Meadowbrook, cuánto costará, y exactamente cómo lo acomodaremos en tu parqueo de la sección M según la pista de aproximación que permita tu lote.
 
-Si tienes un trabajo grande en Meadowbrook y un contenedor más pequeño solo significaría un segundo acarreo, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos y despacharemos un 30 yardas.
+Si tienes un trabajo grande en Meadowbrook, llama a JP Roll-Off Service al **(301) 252-3586**. Programaremos y despacharemos un 30 yardas.

@@ -1,6 +1,6 @@
 Rockledge es la "sección R" de la comunidad Belair de Bowie, construida por Levitt — el vecindario donde, según el viejo esquema de señalización del desarrollador, cada nombre de calle empieza con la letra R. Rockledge Drive y Reston Lane son los ejemplos confirmados, y los residentes de mucho tiempo todavía identifican su parte de Bowie por esa peculiaridad aliterada. La sección se construyó como una de las fases posteriores de Belair-at-Bowie, junto con Whitehall, Overbrook y Yorktown, durante el tramo de mediados a finales de los años sesenta de la amplia construcción de Levitt que se extendió aproximadamente de 1964 a 1968. Eso hace que estas casas unifamiliares independientes tengan unos 60 años en 2026 — y esa edad es lo que impulsa la mayor parte del trabajo de contenedores que hacemos aquí. El roll-off de 20 yardas es el tamaño en el que aterrizan la mayoría de esos proyectos.
 
-Somos JP Roll-Off Service, una empresa familiar de acarreo, y Rockledge nos queda a un trayecto fácil por la Route 197 o el BW Parkway. Cuando llamas, hablas con la familia que es dueña de los camiones — no con un centro de llamadas.
+Somos JP Roll-Off Service, una empresa familiar de acarreo, y Rockledge nos queda a un trayecto fácil por la Route 197 o el BW Parkway. Cuando llamas, hablas con la familia que es dueña de los camiones.
 
 ## Qué cabe en un contenedor de 20 yardas
 
@@ -14,7 +14,7 @@ Rockledge es un terreno uniforme de casas unifamiliares independientes de Levitt
 
 Estos son los trabajos que aparecen una y otra vez en Rockledge:
 
-- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una casa Levitt original de Rockledge entre dueños, o después de años de acumulación, llena un 20 yardas justo a la medida sin pagar por espacio que no vas a usar.
+- **Limpiezas de casa completa.** Este es el papel más conocido del de 20 yardas. Vaciar una casa Levitt original de Rockledge entre dueños, o después de años de acumulación, llena un 20 yardas justo a la medida.
 - **Remodelaciones de varias habitaciones.** Arrancar la gabinetería de cocina original de los años sesenta, los accesorios de baño y los acabados de un par de habitaciones a la vez es el trabajo clásico de 20 yardas aquí. Los escombros de panel de yeso, yeso, gabinetes y azulejo de una demolición de varias habitaciones en una casa Levitt independiente son exactamente el volumen para el que se construyó un 20.
 - **Limpiezas de patrimonio.** Rockledge ha albergado a muchas de las mismas familias desde que las casas eran nuevas. Cuando una de esas casas de toda la vida cambia de manos, el de 20 yardas maneja muebles, cajas y escombros del hogar en un solo contenedor.
 - **Remociones de techo de tamaño medio.** Una remoción de techo de asfalto de una sola capa en una de estas casas cabe cómodamente; las tejas son densas, así que avísanos que es un trabajo de techo y lo cotizaremos como corresponde.

@@ -1,4 +1,4 @@
-When you've got a single-room project in Riverdale Park and don't want to pay for a bin you'll never fill, the 10-yard roll-off is the size to ask for. It's the smallest container we run at JP Roll-Off Service, and it's built for exactly the kind of work that comes up most in this town: clearing out one room, tearing out one bathroom, hauling away yard debris, or downsizing a parent's house. We're a family-owned hauler, and when you call, the family that runs JP Roll-Off picks up. No call center, no runaround. Riverdale Park is an easy run for us, and we know these streets and these driveways well.
+When you've got a single-room project in Riverdale Park, the 10-yard roll-off is the size to ask for. It's the smallest container we run at JP Roll-Off Service, and it's built for exactly the kind of work that comes up most in this town: clearing out one room, tearing out one bathroom, hauling away yard debris, or downsizing a parent's house. We're a family-owned hauler, and when you call, the family that runs JP Roll-Off picks up. Riverdale Park is an easy run for us, and we know these streets and these driveways well.
 
 ## What fits in a 10-yard dumpster
 
@@ -8,7 +8,7 @@ Pricing is per material, so call us for a quote on your specific load. The price
 
 ## Which Riverdale Park jobs suit this size
 
-People around here call the 10-yard the "garage cleanout" size, and that's no accident. It's sized for the four jobs that fill it without leaving you with empty space you paid for:
+People around here call the 10-yard the "garage cleanout" size, and that's no accident. It's sized for the four jobs that fill it:
 
 - **Garage cleanout.** Decades of stored boxes, old bikes, broken furniture, and lawn equipment fit neatly in a 10-yard, and the low walls mean you're not heaving heavy items up over your head.
 - **Bathroom remodel.** Riverdale Park's housing stock is genuinely old, with a median build year of 1943 and homes going back to the 1890s. That means most projects here are renovations rather than new builds, and a single bathroom gut, old tile, vanity, tub, and torn-out plaster, lands right in the 10-yard's wheelhouse.
@@ -17,7 +17,7 @@ People around here call the 10-yard the "garage cleanout" size, and that's no ac
 
 There's one more job that comes up here more than in most towns: flood cleanout. Riverdale Park is one of the most flood-prone communities in the area. The Northeast Branch of the Anacostia River runs straight through it, and heavy storms have repeatedly pushed water into basements and ground floors. When that happens, you're suddenly dealing with soaked drywall, ruined flooring, and water-damaged furniture and appliances that have to go fast. A 10-yard is often the right call for clearing out a single flooded basement or ground-floor room, keeping the cleanup moving so the drying and rebuilding can start.
 
-Because so many of these homes are pre-WWII wood-frame houses, renovation work here tends to mean tear-out: old plaster, knob-and-tube-era materials, lath, and original fixtures coming out before anything new goes in. If your project is bigger than one room, a 20-yard might serve you better, and we're happy to talk it through rather than oversell you. But for a contained, one-room scope, the 10-yard keeps your cost down and your driveway clear.
+Because so many of these homes are pre-WWII wood-frame houses, renovation work here tends to mean tear-out: old plaster, knob-and-tube-era materials, lath, and original fixtures coming out before anything new goes in. If your project is bigger than one room, a 20-yard might serve you better, and we're happy to talk it through rather than oversell you. But for a contained, one-room scope, the 10-yard keeps your driveway clear.
 
 ## Local logistics, permits, and drive time
 
@@ -29,6 +29,6 @@ A couple of practical notes for these older blocks. We'll need a clear, level sp
 
 ## Ready when you are
 
-Whether it's a garage you've been meaning to clear for years, a bathroom you're finally redoing in one of Riverdale Park's century-old houses, a yard full of storm debris, or a basement that took on water after the last hard rain, the 10-yard roll-off is a straightforward, affordable way to get it hauled off. We'll tell you honestly whether it's the right size for your load and get the bin to you fast.
+Whether it's a garage you've been meaning to clear for years, a bathroom you're finally redoing in one of Riverdale Park's century-old houses, a yard full of storm debris, or a basement that took on water after the last hard rain, the 10-yard roll-off is a straightforward way to get it hauled off. We'll tell you honestly whether it's the right size for your load and get the bin to you fast.
 
 Give us a call at (301) 252-3586. You'll reach the family that runs the trucks, not an answering service, and we'll get your Riverdale Park 10-yard scheduled.

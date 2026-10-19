@@ -1,6 +1,6 @@
 College Park is a city built around the University of Maryland, and that one fact shapes almost everything about a dumpster's life here. The campus sits at the heart of town, the Route 1 corridor running past it is in the middle of a multi-billion-dollar redevelopment wave, and the neighborhoods wrapped around both — Old Town, Berwyn, Hollywood, Calvert Hills — are full of old houses on narrow lots in their second, third, or fourth round of renovation. For the homeowner clearing out a whole house, gutting a few rooms, settling an estate, or tearing off a tired roof, the 20-yard roll-off is almost always the size that fits the job. It is one of the most versatile sizes we drop in College Park.
 
-We are JP Roll-Off Service, a family-owned hauler, and most College Park addresses are a quick run down Route 1 for us. When you call, you reach the family that owns the trucks, not a call center.
+We are JP Roll-Off Service, a family-owned hauler, and most College Park addresses are a quick run down Route 1 for us. When you call, you reach the family that owns the trucks.
 
 ## What fits in a 20-yard dumpster
 
@@ -12,7 +12,7 @@ The four-foot walls are the part people underestimate. They are low enough that 
 
 This is the size people reach for when the work is real but still contained to one home. Around College Park, a handful of jobs come up again and again:
 
-- **Whole-house cleanouts.** This is the 20-yard's best-known role. College Park's housing stock skews old and varied — most homes were built between roughly 1940 and 1969, with Old Town and Berwyn holding houses over a century old — and clearing one of those homes between owners, or after years of accumulation, fills a 20-yard about right without paying for space you will not use.
+- **Whole-house cleanouts.** This is the 20-yard's best-known role. College Park's housing stock skews old and varied — most homes were built between roughly 1940 and 1969, with Old Town and Berwyn holding houses over a century old — and clearing one of those homes between owners, or after years of accumulation, fills a 20-yard about right.
 - **Multi-room remodels.** A kitchen-and-two-baths gut, or a run of rooms getting new flooring and drywall, is the classic 20-yard job in these pre-WWII frame houses, mid-century Cape Cods, ranches, and split-levels that are on their second or third renovation.
 - **Estate cleanouts.** When a longtime family home in Old Town's historic district — nearly 300 buildings ranging from early-1900s Victorians and Queen Annes to Colonial Revivals and Arts & Crafts bungalows — changes hands, the 20-yard handles furniture, boxes, and household debris in a single container.
 - **Mid-size roofing tear-offs.** A typical single-family roof tear-off fits comfortably; shingles are dense, so let us know it is a roofing job and we will quote it accordingly.

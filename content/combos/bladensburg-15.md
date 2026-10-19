@@ -1,4 +1,4 @@
-When a single-room project in Bladensburg outgrows a pile of contractor bags but doesn't quite need a 20-yard box, the 15-yard roll-off is the size that fits. It's the in-between bin: bigger than a 10 so you're not paying for a second haul, yet still compact enough to sit in the kind of short, narrow driveway that's the norm on a one-square-mile town packed with mid-century homes. We're JP Roll-Off Service, a family-owned hauler, and the 15 is the dumpster we drop most often when a Bladensburg homeowner is gutting one room and wants to be done in a week.
+When a single-room project in Bladensburg outgrows a pile of contractor bags but doesn't quite need a 20-yard box, the 15-yard roll-off is the size that fits. It's the in-between bin: bigger than a 10, yet still compact enough to sit in the kind of short, narrow driveway that's the norm on a one-square-mile town packed with mid-century homes. We're JP Roll-Off Service, a family-owned hauler, and the 15 is the dumpster we drop most often when a Bladensburg homeowner is gutting one room and wants to be done in a week.
 
 ## What fits in a 15-yard dumpster
 
@@ -15,7 +15,7 @@ Bladensburg's housing stock is what drives most 15-yard calls. The bulk of homes
 - **Two-bath gut** — pulling tile, tubs, vanities, and subfloor from two bathrooms is a classic 15-yard load.
 - **Basement cleanout** — clearing out a finished or storage basement, the kind of decades-deep accumulation common in these older homes.
 
-The oldest blocks in town, the Decatur Heights sections platted in 1914 and 1917 on the grid north and south of Annapolis Road, are full of early-20th-century bungalows, and the 1947 Sunnybrook subdivision added more single-family homes. Those are the houses where a 15 is often the largest bin that will realistically fit the driveway, which makes choosing it over a bigger box a practical decision, not just a budget one.
+The oldest blocks in town, the Decatur Heights sections platted in 1914 and 1917 on the grid north and south of Annapolis Road, are full of early-20th-century bungalows, and the 1947 Sunnybrook subdivision added more single-family homes. Those are the houses where a 15 is often the largest bin that will realistically fit the driveway, which makes choosing it over a bigger box a practical decision.
 
 ## Placement: the real question in Bladensburg
 
@@ -29,7 +29,7 @@ Two local quirks shape where the bin can actually sit. First, this is flood coun
 
 Bladensburg is a short run for us, so getting a 15 to you, swapping it, or hauling it on pickup day is straightforward. The town sits about a mile from the D.C. line, with Annapolis Road (MD Route 450) as the main spine and the residential blocks fanning out east of it — a compact layout we know well.
 
-Because we're family-owned, the family answers the phone. There's no call center between you and the people who actually drive the truck and set the box. That matters on a tight Bladensburg lot, where a two-minute conversation about your driveway width, your ground surface, and whether you're near the floodplain can save a headache on delivery day.
+Because we're family-owned, you're talking directly with the people who actually drive the truck and set the box. That matters on a tight Bladensburg lot, where a two-minute conversation about your driveway width, your ground surface, and whether you're near the floodplain can save a headache on delivery day.
 
 ## Ready when you are
 
