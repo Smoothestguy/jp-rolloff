@@ -20,7 +20,7 @@ export default async function handler(req, res) {
 
     if (req.method === "GET") {
       const { rows } = await getPool().query(
-        "SELECT id, name, phone, email, address, size, source, notes, status, created_at FROM leads ORDER BY created_at DESC LIMIT 500"
+        "SELECT id, name, phone, email, address, size, material, source, notes, status, created_at FROM leads ORDER BY created_at DESC LIMIT 500"
       );
       const counts = rows.reduce((acc, r) => ((acc[r.status] = (acc[r.status] || 0) + 1), acc), {});
       return res.status(200).json({ leads: rows, counts, total: rows.length });

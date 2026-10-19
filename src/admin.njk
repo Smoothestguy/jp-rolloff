@@ -78,7 +78,7 @@ eleventyExcludeFromCollections: true
     <div class="ad-tablewrap">
       <table>
         <thead>
-          <tr><th>Received</th><th>Name</th><th>Phone</th><th>Email</th><th>Address</th><th>Size</th><th>Status</th></tr>
+          <tr><th>Received</th><th>Name</th><th>Phone</th><th>Email</th><th>Address</th><th>Size</th><th>Material</th><th>Status</th></tr>
         </thead>
         <tbody id="ad-rows"></tbody>
       </table>
@@ -134,6 +134,7 @@ eleventyExcludeFromCollections: true
             "<td>" + (email ? "<a href='mailto:" + email + "'>" + email + "</a>" : "") + "</td>" +
             "<td>" + esc(l.address) + "</td>" +
             "<td>" + esc(l.size) + "</td>" +
+            "<td>" + esc(l.material || "") + "</td>" +
             "<td>" + statusSelect(l) + "</td>" +
           "</tr>";
         }).join("");

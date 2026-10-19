@@ -11,9 +11,9 @@ const esc = (s) => String(s == null ? "" : s).replace(/[&<>]/g, (c) => ({ "&": "
 async function saveLead(lead) {
   await ensureSchema();
   await getPool().query(
-    `INSERT INTO leads (name, phone, email, address, size, source, notes)
-     VALUES ($1, $2, $3, $4, $5, $6, $7)`,
-    [lead.name, lead.phone, lead.email, lead.address, lead.size, lead.source, lead.notes]
+    `INSERT INTO leads (name, phone, email, address, size, material, source, notes)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
+    [lead.name, lead.phone, lead.email, lead.address, lead.size, lead.material, lead.source, lead.notes]
   );
 }
 
@@ -24,7 +24,7 @@ async function emailLead(lead) {
   const to = (process.env.LEADS_TO || "Office@jprolloff.net").split(",").map((s) => s.trim());
   const rows = [
     ["Name", lead.name], ["Phone", lead.phone], ["Email", lead.email],
-    ["Service address", lead.address], ["Dumpster size", lead.size],
+    ["Service address", lead.address], ["Dumpster size", lead.size], ["Material", lead.material],
     ["Source", lead.source], ["Notes", lead.notes],
   ];
   const html =
@@ -58,6 +58,7 @@ export default async function handler(req, res) {
     email: clip(body.email, 200),
     address: clip(body.address, 300),
     size: clip(body.size, 50),
+    material: clip(body.material, 100),
     source: clip(body.source, 50) || "web",
     notes: clip(body.notes, 2000),
   };

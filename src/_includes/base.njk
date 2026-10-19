@@ -136,7 +136,20 @@
 
       {# Step 3 — address #}
       <div class="qm-step" data-qm-step="3">
-        <h2 data-en="Where are we delivering?" data-es="¿A dónde entregamos?">Where are we delivering?</h2>
+        <h2 data-en="A little about the job" data-es="Un poco sobre el trabajo">A little about the job</h2>
+        <div class="field">
+          <label for="qm-material" data-en="What are you disposing of?" data-es="¿Qué vas a desechar?">What are you disposing of?</label>
+          <select id="qm-material">
+            <option value="" data-en="Select material type" data-es="Selecciona el tipo de material">Select material type</option>
+            <option value="Household junk and cleanout debris" data-en="Household junk and cleanout debris" data-es="Basura del hogar y escombros de limpieza">Household junk and cleanout debris</option>
+            <option value="Construction and remodeling debris" data-en="Construction and remodeling debris" data-es="Escombros de construcción y remodelación">Construction and remodeling debris</option>
+            <option value="Roofing shingles" data-en="Roofing shingles" data-es="Tejas de techo">Roofing shingles</option>
+            <option value="Yard waste and brush" data-en="Yard waste and brush" data-es="Desechos de jardín y ramas">Yard waste and brush</option>
+            <option value="Concrete, dirt, brick, asphalt (aggregates)" data-en="Concrete, dirt, brick, asphalt (aggregates)" data-es="Concreto, tierra, ladrillo, asfalto (agregados)">Concrete, dirt, brick, asphalt (aggregates)</option>
+            <option value="Mixed or other (describe in project details)" data-en="Mixed or other (describe in project details)" data-es="Mezclado u otro (descríbelo en los detalles)">Mixed or other (describe in project details)</option>
+          </select>
+          <p class="qm-error" data-qm-error-material hidden data-en="Please choose a material type." data-es="Por favor elige el tipo de material.">Please choose a material type.</p>
+        </div>
         <div class="field">
           <label for="qm-address" data-en="Service address" data-es="Dirección de servicio">Service address</label>
           <input id="qm-address" type="text" autocomplete="street-address" />

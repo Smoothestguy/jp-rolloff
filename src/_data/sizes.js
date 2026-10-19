@@ -579,8 +579,8 @@ export default [
       { en: "Multi-family cleanout", es: "Limpieza multifamiliar" }
     ],
     why: {
-      en: "Our most popular size — big capacity for jobs where a smaller bin would mean a second haul. Needs a long run-up to place.",
-      es: "Nuestro tamaño más popular — gran capacidad para trabajos donde un contenedor más pequeño significaría un segundo viaje. Requiere espacio largo para colocar."
+      en: "Our most popular size — big capacity for demolition and large cleanouts. Needs a long run-up to place.",
+      es: "Nuestro tamaño más popular — gran capacidad para demoliciones y limpiezas grandes. Requiere espacio largo para colocar."
     },
     servicesBlurb: {
       en: "22 ft × 8 ft × 6 ft · ~14 pickup loads. Our most popular size — high volume. Full demolitions, commercial sites, bulk waste hauls, multi-family cleanouts. Needs a long run-up to place — call us if you're not sure it fits.",

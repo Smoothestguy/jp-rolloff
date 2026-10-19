@@ -29,12 +29,13 @@ export function ensureSchema() {
         email       TEXT,
         address     TEXT,
         size        TEXT,
+        material    TEXT,
         source      TEXT,
         notes       TEXT,
         status      TEXT NOT NULL DEFAULT 'new',
         created_at  TIMESTAMPTZ NOT NULL DEFAULT now()
       );
-    `);
+    `).then(() => getPool().query("ALTER TABLE leads ADD COLUMN IF NOT EXISTS material TEXT"));
   }
   return schemaReady;
 }

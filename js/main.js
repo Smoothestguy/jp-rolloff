@@ -127,7 +127,7 @@
       fetch('/api/lead', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: data.name, phone: data.phone, email: data.email, address: data.address, size: data.size, notes: notes, source: 'site-form' })
+        body: JSON.stringify({ name: data.name, phone: data.phone, email: data.email, address: data.address, size: data.size, material: data.material, notes: notes, source: 'site-form' })
       }).then((r) => {
         if (!r.ok) throw new Error('save failed');
         if (btn) btn.textContent = 'Request sent ✓';
@@ -140,6 +140,7 @@
           `Email: ${data.email || ''}\n` +
           `Service Address: ${data.address || ''}\n` +
           `Dumpster Size: ${data.size || ''}\n` +
+          `Material: ${data.material || ''}\n` +
           `Delivery Date: ${data.date || ''}\n` +
           `Project Details: ${data.notes || ''}\n`
         );
@@ -409,7 +410,7 @@
     const steps = qm.querySelectorAll('[data-qm-step]');
     const bar = qm.querySelector('.qm-progress-bar');
     const FORM_STEPS = 4; // steps before the thank-you screen
-    const lead = { size: '', address: '', name: '', phone: '', email: '' };
+    const lead = { size: '', material: '', aggregate: false, address: '', name: '', phone: '', email: '' };
     let lastFocus = null;
     let scrollLockY = 0;
 
@@ -523,7 +524,8 @@
     if (aggBtn) aggBtn.addEventListener('click', () => go('2c'));
     qm.querySelectorAll('[data-qm-aggsize]').forEach((b) => b.addEventListener('click', () => {
       lead.size = b.getAttribute('data-qm-aggsize');
-      lead.material = 'aggregate';
+      lead.aggregate = true;
+      const ms = qm.querySelector('#qm-material'); if (ms) ms.value = 'Concrete, dirt, brick, asphalt (aggregates)';
       go(3);
     }));
     qm.querySelectorAll('[data-qm-rec]').forEach((b) => b.addEventListener('click', () => {
@@ -549,7 +551,12 @@
     // Step 3 — address → continue
     const addrInput = qm.querySelector('#qm-address');
     const addrErr = qm.querySelector('[data-qm-error-address]');
+    const matSel = qm.querySelector('#qm-material');
+    const matErr = qm.querySelector('[data-qm-error-material]');
     qm.querySelector('[data-qm-next]').addEventListener('click', () => {
+      if (matSel && !matSel.value) { if (matErr) matErr.hidden = false; matSel.focus(); return; }
+      if (matErr) matErr.hidden = true;
+      lead.material = matSel ? matSel.value : '';
       if (!addrInput.value.trim()) { addrErr.hidden = false; addrInput.focus(); return; }
       addrErr.hidden = true;
       lead.address = addrInput.value.trim();
@@ -564,7 +571,7 @@
       if (!lead.name || !lead.phone || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) { contactErr.hidden = false; return; }
       contactErr.hidden = true;
       const sizeLabel = (lead.size === 'not-sure' ? 'Not sure — needs help picking' : lead.size + ' Yard')
-        + (lead.material === 'aggregate' ? ' (Aggregate)' : '');
+        + (lead.aggregate ? ' (Aggregate)' : '');
 
       // Save the lead first; only show the thank-you once the server confirms.
       // If sending fails, tell the visitor and open a prefilled email as a fallback.
@@ -575,12 +582,13 @@
       fetch('/api/lead', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: lead.name, phone: lead.phone, email: lead.email, address: lead.address, size: sizeLabel, source: 'quote-wizard' })
+        body: JSON.stringify({ name: lead.name, phone: lead.phone, email: lead.email, address: lead.address, size: sizeLabel, material: lead.material, source: 'quote-wizard' })
       }).then((r) => { if (!r.ok) throw new Error('save failed'); go(5); }).catch(() => {
         if (sendErr) sendErr.hidden = false;
         const body = encodeURIComponent(
           'New quote request from the website:\n\n' +
           'Dumpster: ' + sizeLabel + '\n' +
+          'Material: ' + (lead.material || '—') + '\n' +
           'Service address: ' + lead.address + '\n' +
           'Name: ' + lead.name + '\n' +
           'Phone: ' + lead.phone + '\n' +
